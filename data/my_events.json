@@ -1,15 +1,5 @@
 [
   {
-    "date": "Wed, Dec 2",
-    "artists": "Bryce Alakai, IOTA, Raedy Lex",
-    "venue": "Majestic Theatre Detroit",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/bryce-alakai-iota-554475",
-    "event_id": "554475",
-    "venue_detail": ""
-  },
-  {
     "date": "Thu, Dec 3",
     "artists": "AHEE, Mport",
     "venue": "The Intersection",
@@ -278,6 +268,16 @@
     "url": "https://edmtrain.com/grand-rapids-mi/spag-547825",
     "event_id": "547825",
     "venue_detail": "Stache at The Intersection"
+  },
+  {
+    "date": "Fri, Feb 5",
+    "artists": "SIDEQUEST",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/sidequest-556827",
+    "event_id": "556827",
+    "venue_detail": ""
   },
   {
     "date": "Sat, Feb 6",

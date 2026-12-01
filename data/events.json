@@ -1,14 +1,5 @@
 [
   {
-    "date": "Wed, Dec 2",
-    "artists": "Bryce Alakai, IOTA, Raedy Lex",
-    "venue": "Majestic Theatre Detroit",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/bryce-alakai-iota-554475",
-    "event_id": "554475"
-  },
-  {
     "date": "Thu, Dec 3",
     "artists": "AHEE, Mport",
     "venue": "Elevation at The Intersection",
@@ -307,6 +298,15 @@
   },
   {
     "date": "Thu, Dec 31",
+    "artists": "Reptant, Pearson Sound, Roman Fl\u00fcgel, DJ Pierre, mirepoix, Eddie Fowlkes, Norm Talley, Whodat",
+    "venue": "Marble Bar",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/reptant-pearson-sound-551344",
+    "event_id": "551344"
+  },
+  {
+    "date": "Thu, Dec 31",
     "artists": "Joshwa, ARCS, Nayt",
     "venue": "Magic Stick",
     "city": "Detroit, MI",
@@ -322,15 +322,6 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
     "event_id": "543373"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Reptant, Pearson Sound, Roman Fl\u00fcgel, DJ Pierre, mirepoix, Eddie Fowlkes, Norm Talley, Whodat",
-    "venue": "Marble Bar",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/reptant-pearson-sound-551344",
-    "event_id": "551344"
   },
   {
     "date": "Fri, Jan 1",
@@ -502,6 +493,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/contra-abstrakt-sonance-531902",
     "event_id": "531902"
+  },
+  {
+    "date": "Fri, Feb 5",
+    "artists": "SIDEQUEST",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/sidequest-556827",
+    "event_id": "556827"
   },
   {
     "date": "Sat, Feb 6",
