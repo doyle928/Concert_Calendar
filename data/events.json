@@ -28,15 +28,6 @@
   },
   {
     "date": "Fri, Dec 4",
-    "artists": "RAVECLUB",
-    "venue": "Orchid Theatre",
-    "city": "Ferndale, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/raveclub-548423",
-    "event_id": "548423"
-  },
-  {
-    "date": "Fri, Dec 4",
     "artists": "DJ Hyperactive, M\u00c6DON, Father Dukes",
     "venue": "Marble Bar",
     "city": "Detroit, MI",
@@ -118,6 +109,15 @@
   },
   {
     "date": "Fri, Dec 11",
+    "artists": "RAVECLUB",
+    "venue": "Orchid Theatre",
+    "city": "Ferndale, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/raveclub-548423",
+    "event_id": "548423"
+  },
+  {
+    "date": "Fri, Dec 11",
     "artists": "The Nightmare Before GRiZMAS: GRiZ",
     "venue": "Russell Industrial Center",
     "city": "Detroit, MI",
@@ -142,6 +142,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/grand-rapids-mi/deep-dark-and-dangerous-truth-554515",
     "event_id": "554515"
+  },
+  {
+    "date": "Fri, Dec 11",
+    "artists": "OG's Present - BASS BRATZ",
+    "venue": "Papa Pete's",
+    "city": "Kalamazoo, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/ogs-present-bass-bratz-557077",
+    "event_id": "557077"
   },
   {
     "date": "Sat, Dec 12",
@@ -367,6 +376,15 @@
     "age": "",
     "url": "https://edmtrain.com/grand-rapids-mi/buku-550405",
     "event_id": "550405"
+  },
+  {
+    "date": "Fri, Jan 15",
+    "artists": "Shrek Rave",
+    "venue": "Saint Andrew's Hall",
+    "city": "Detroit, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/shrek-rave-557556",
+    "event_id": "557556"
   },
   {
     "date": "Sat, Jan 16",
@@ -666,6 +684,15 @@
     "event_id": "544266"
   },
   {
+    "date": "Fri, Mar 12",
+    "artists": "Electric Feels - Indie Rock + Electronic Dance Party",
+    "venue": "The Intersection",
+    "city": "Grand Rapids, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/grand-rapids-mi/electric-feels-indie-rock-electronic-dance-party-557641",
+    "event_id": "557641"
+  },
+  {
     "date": "Thu, Mar 18",
     "artists": "Sullivan King, TYNAN, Benda",
     "venue": "The Intersection",
@@ -709,6 +736,15 @@
     "age": "All Ages",
     "url": "https://edmtrain.com/detroit-mi/tiffany-day-552307",
     "event_id": "552307"
+  },
+  {
+    "date": "Sat, Mar 27",
+    "artists": "Wubz Shop presents Knight Club - A Renaissance Faire Night Club Experience: *DK, Jibsdubz, Gossamer, BlueJay b2b S'moores",
+    "venue": "The Pyramid Scheme",
+    "city": "Grand Rapids, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/grand-rapids-mi/wubz-shop-presents-knight-club-a-renaissance-faire-night-club-experience-dk-557107",
+    "event_id": "557107"
   },
   {
     "date": "Fri, Apr 2",
