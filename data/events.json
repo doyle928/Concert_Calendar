@@ -1,14 +1,5 @@
 [
   {
-    "date": "Thu, Dec 3",
-    "artists": "AHEE, Mport",
-    "venue": "Elevation at The Intersection",
-    "city": "Grand Rapids, MI",
-    "age": "",
-    "url": "https://edmtrain.com/grand-rapids-mi/ahee-mport-528497",
-    "event_id": "528497"
-  },
-  {
     "date": "Fri, Dec 4",
     "artists": "LAYZ, Kozmoz, Herdizzle, DeathRae, Devon Rexx",
     "venue": "Elektricity",
@@ -261,6 +252,15 @@
     "event_id": "555387"
   },
   {
+    "date": "Sat, Dec 19",
+    "artists": "Nocturnal Nights: Gettoblaster",
+    "venue": "Nocturnal Bloom Brewing",
+    "city": "Traverse City, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/nocturnal-nights-gettoblaster-557962",
+    "event_id": "557962"
+  },
+  {
     "date": "Sun, Dec 20",
     "artists": "Industry Sundays: Nikkie Nocturnal",
     "venue": "Garden Bowl",
@@ -331,6 +331,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
     "event_id": "543373"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "Wenzday",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
+    "event_id": "557891"
   },
   {
     "date": "Fri, Jan 1",
@@ -412,6 +421,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555859",
     "event_id": "555859"
+  },
+  {
+    "date": "Sat, Jan 16",
+    "artists": "ATLiens, Hostage Situation",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/atliens-hostage-situation-557820",
+    "event_id": "557820"
   },
   {
     "date": "Fri, Jan 22",
@@ -817,6 +835,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/marsh-553839",
     "event_id": "553839"
+  },
+  {
+    "date": "Sat, Jun 12",
+    "artists": "Forever Grey",
+    "venue": "Small's Hamtramck",
+    "city": "Hamtramck, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/forever-grey-557988",
+    "event_id": "557988"
   },
   {
     "date": "Thu, Jun 24",

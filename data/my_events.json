@@ -1,15 +1,5 @@
 [
   {
-    "date": "Thu, Dec 3",
-    "artists": "AHEE, Mport",
-    "venue": "The Intersection",
-    "city": "Grand Rapids, MI",
-    "age": "",
-    "url": "https://edmtrain.com/grand-rapids-mi/ahee-mport-528497",
-    "event_id": "528497",
-    "venue_detail": "Elevation at The Intersection"
-  },
-  {
     "date": "Fri, Dec 4",
     "artists": "LAYZ, Kozmoz, Herdizzle, DeathRae, Devon Rexx",
     "venue": "Elektricity",
@@ -188,6 +178,16 @@
     "url": "https://edmtrain.com/grand-rapids-mi/dirt-monkey-551372",
     "event_id": "551372",
     "venue_detail": "Stache at The Intersection"
+  },
+  {
+    "date": "Sat, Jan 16",
+    "artists": "ATLiens, Hostage Situation",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/atliens-hostage-situation-557820",
+    "event_id": "557820",
+    "venue_detail": ""
   },
   {
     "date": "Fri, Jan 22",
