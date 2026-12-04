@@ -1,32 +1,5 @@
 [
   {
-    "date": "Fri, Dec 4",
-    "artists": "LAYZ, Kozmoz, Herdizzle, DeathRae, Devon Rexx",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/layz-kozmoz-533822",
-    "event_id": "533822"
-  },
-  {
-    "date": "Fri, Dec 4",
-    "artists": "SIDEPIECE",
-    "venue": "Expo Hall at Russell Industrial Center",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/sidepiece-539043",
-    "event_id": "539043"
-  },
-  {
-    "date": "Fri, Dec 4",
-    "artists": "DJ Hyperactive, M\u00c6DON, Father Dukes",
-    "venue": "Marble Bar",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/dj-hyperactive-m-don-555389",
-    "event_id": "555389"
-  },
-  {
     "date": "Sat, Dec 5",
     "artists": "MashBit",
     "venue": "Magic Stick",
@@ -144,6 +117,15 @@
     "event_id": "557077"
   },
   {
+    "date": "Fri, Dec 11",
+    "artists": "Andrew S., Project 313, The AM/AMX, KARUTH, Nick Burgess",
+    "venue": "8850 Joseph Campau Ave",
+    "city": "Hamtramck, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/andrew-s-project-313-558156",
+    "event_id": "558156"
+  },
+  {
     "date": "Sat, Dec 12",
     "artists": "RIOT, VLCN, C.A.M, Pandalicious, RE:CVLEBRVTE",
     "venue": "Elektricity",
@@ -154,11 +136,11 @@
   },
   {
     "date": "Sat, Dec 12",
-    "artists": "HEYZ",
+    "artists": "HEYZ, Jiqui",
     "venue": "Elevation at The Intersection",
     "city": "Grand Rapids, MI",
     "age": "",
-    "url": "https://edmtrain.com/grand-rapids-mi/heyz-535696",
+    "url": "https://edmtrain.com/grand-rapids-mi/heyz-jiqui-535696",
     "event_id": "535696"
   },
   {
@@ -205,6 +187,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/dj-swisha-dru-allan-556023",
     "event_id": "556023"
+  },
+  {
+    "date": "Sat, Dec 12",
+    "artists": "Drift Signal Presents - Static Signal",
+    "venue": "Old Dog Tavern",
+    "city": "Kalamazoo, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136",
+    "event_id": "558136"
   },
   {
     "date": "Sun, Dec 13",
@@ -295,6 +286,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/santa-rave-the-saunderson-brothers-550718",
     "event_id": "550718"
+  },
+  {
+    "date": "Sat, Dec 26",
+    "artists": "ANAYA",
+    "venue": "ORA Detroit",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/anaya-558055",
+    "event_id": "558055"
   },
   {
     "date": "Sun, Dec 27",
@@ -682,6 +682,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108",
     "event_id": "545108"
+  },
+  {
+    "date": "Fri, Mar 5",
+    "artists": "Taiki Nulight, Nash Rly",
+    "venue": "Magic Stick",
+    "city": "Detroit, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198",
+    "event_id": "558198"
   },
   {
     "date": "Sat, Mar 6",

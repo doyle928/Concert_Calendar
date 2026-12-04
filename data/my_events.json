@@ -1,25 +1,5 @@
 [
   {
-    "date": "Fri, Dec 4",
-    "artists": "LAYZ, Kozmoz, Herdizzle, DeathRae, Devon Rexx",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/layz-kozmoz-533822",
-    "event_id": "533822",
-    "venue_detail": ""
-  },
-  {
-    "date": "Fri, Dec 4",
-    "artists": "SIDEPIECE",
-    "venue": "Russell Industrial Center",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/sidepiece-539043",
-    "event_id": "539043",
-    "venue_detail": "Expo Hall at Russell Industrial Center"
-  },
-  {
     "date": "Sat, Dec 5",
     "artists": "Thrashed Tour: Codd Dubz, HE$H, DAGGUR, Melt, 3DEN Dubz, Makoyi, Tap Dubz",
     "venue": "Elektricity",
@@ -71,11 +51,11 @@
   },
   {
     "date": "Sat, Dec 12",
-    "artists": "HEYZ",
+    "artists": "HEYZ, Jiqui",
     "venue": "The Intersection",
     "city": "Grand Rapids, MI",
     "age": "",
-    "url": "https://edmtrain.com/grand-rapids-mi/heyz-535696",
+    "url": "https://edmtrain.com/grand-rapids-mi/heyz-jiqui-535696",
     "event_id": "535696",
     "venue_detail": "Elevation at The Intersection"
   },
