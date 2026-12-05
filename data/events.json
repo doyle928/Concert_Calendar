@@ -1,59 +1,5 @@
 [
   {
-    "date": "Sat, Dec 5",
-    "artists": "MashBit",
-    "venue": "Magic Stick",
-    "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/mashbit-530019",
-    "event_id": "530019"
-  },
-  {
-    "date": "Sat, Dec 5",
-    "artists": "Smoakland",
-    "venue": "El Club",
-    "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/smoakland-541416",
-    "event_id": "541416"
-  },
-  {
-    "date": "Sat, Dec 5",
-    "artists": "Paxahau Presents: Mija, BeatLoaf, Psy-chick",
-    "venue": "The Lincoln Factory",
-    "city": "Detroit, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/paxahau-presents-mija-541713",
-    "event_id": "541713"
-  },
-  {
-    "date": "Sat, Dec 5",
-    "artists": "Thrashed Tour: Codd Dubz, HE$H, DAGGUR, Melt, 3DEN Dubz, Makoyi, Tap Dubz",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/thrashed-tour-codd-dubz-544806",
-    "event_id": "544806"
-  },
-  {
-    "date": "Sat, Dec 5",
-    "artists": "Detroit, Brooklyn, And Everywhere The Groove Takes You: Toribio, sillygirlcarmen, Meftah",
-    "venue": "TV Lounge",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/detroit-brooklyn-and-everywhere-the-groove-takes-you-toribio-545703",
-    "event_id": "545703"
-  },
-  {
-    "date": "Sat, Dec 5",
-    "artists": "House Specific Vol 3: Dantiez, Illuminosity, hot pxl, J T, Damselfly, b l u s h, Adrian Mason, K-Lala, N8, Cheque, POCKET PRESENCE, MelBeatz, Smith & Reckless",
-    "venue": "The Old Shillelagh",
-    "city": "Detroit, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/house-specific-vol-3-dantiez-552142",
-    "event_id": "552142"
-  },
-  {
     "date": "Sun, Dec 6",
     "artists": "Industry Sundays: Nikkie Nocturnal",
     "venue": "Garden Bowl",
@@ -198,6 +144,15 @@
     "event_id": "558136"
   },
   {
+    "date": "Sat, Dec 12",
+    "artists": "Fiesta House",
+    "venue": "The Lincoln Factory",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/fiesta-house-558465",
+    "event_id": "558465"
+  },
+  {
     "date": "Sun, Dec 13",
     "artists": "Industry Sundays: Nikkie Nocturnal",
     "venue": "Garden Bowl",
@@ -223,6 +178,15 @@
     "age": "16+",
     "url": "https://edmtrain.com/detroit-mi/grizmas-sippy-538830",
     "event_id": "538830"
+  },
+  {
+    "date": "Fri, Dec 18",
+    "artists": "NO SERVICE w/ Houseparty",
+    "venue": "Deluxx Fluxx Detroit",
+    "city": "Detroit, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/no-service-w-houseparty-558342",
+    "event_id": "558342"
   },
   {
     "date": "Sat, Dec 19",
@@ -340,6 +304,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
     "event_id": "557891"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
+    "venue": "Tangent Gallery & Hastings",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/ccl-octo-octa-558454",
+    "event_id": "558454"
   },
   {
     "date": "Fri, Jan 1",
