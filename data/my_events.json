@@ -370,6 +370,16 @@
     "venue_detail": ""
   },
   {
+    "date": "Fri, Mar 12",
+    "artists": "underscores",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/underscores-558930",
+    "event_id": "558930",
+    "venue_detail": ""
+  },
+  {
     "date": "Thu, Mar 18",
     "artists": "Sullivan King, TYNAN, Benda",
     "venue": "The Intersection",
@@ -440,11 +450,21 @@
     "venue_detail": ""
   },
   {
+    "date": "Fri, Apr 30",
+    "artists": "Hippie Sabotage",
+    "venue": "The Intersection",
+    "city": "Grand Rapids, MI",
+    "age": "",
+    "url": "https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076",
+    "event_id": "559076",
+    "venue_detail": ""
+  },
+  {
     "date": "Sat, May 1",
     "artists": "Trixie Mattel, Avery Cochrane",
     "venue": "Royal Oak Theatre",
     "city": "Royal Oak, MI",
-    "age": "",
+    "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598",
     "event_id": "558598",
     "venue_detail": ""
