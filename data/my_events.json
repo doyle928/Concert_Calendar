@@ -1,7 +1,7 @@
 [
   {
     "date": "Fri, Dec 11",
-    "artists": "The Nightmare Before GRiZMAS: GRiZ",
+    "artists": "The Nightmare Before GRiZMAS: GRiZ, HerShe",
     "venue": "Russell Industrial Center",
     "city": "Detroit, MI",
     "age": "18+",
@@ -340,6 +340,16 @@
     "venue_detail": ""
   },
   {
+    "date": "Fri, Mar 5",
+    "artists": "Bommer, YUNIT.",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/bommer-yunit-558619",
+    "event_id": "558619",
+    "venue_detail": ""
+  },
+  {
     "date": "Fri, Mar 12",
     "artists": "ALLEYCVT, YDG, MACHAKI",
     "venue": "Detroit Masonic Temple",
@@ -427,6 +437,16 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/flux-pavilion-555833",
     "event_id": "555833",
+    "venue_detail": ""
+  },
+  {
+    "date": "Sat, May 1",
+    "artists": "Trixie Mattel, Avery Cochrane",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598",
+    "event_id": "558598",
     "venue_detail": ""
   },
   {

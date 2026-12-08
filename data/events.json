@@ -1,14 +1,5 @@
 [
   {
-    "date": "Thu, Dec 10",
-    "artists": "The Occasional Thursday Party: S.P.Y, The Chancellor",
-    "venue": "Marble Bar",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/the-occasional-thursday-party-s-p-y-547565",
-    "event_id": "547565"
-  },
-  {
     "date": "Fri, Dec 11",
     "artists": "RAVECLUB",
     "venue": "Orchid Theatre",
@@ -19,7 +10,7 @@
   },
   {
     "date": "Fri, Dec 11",
-    "artists": "The Nightmare Before GRiZMAS: GRiZ",
+    "artists": "The Nightmare Before GRiZMAS: GRiZ, HerShe",
     "venue": "Russell Industrial Center",
     "city": "Detroit, MI",
     "age": "18+",
@@ -63,6 +54,15 @@
     "event_id": "558156"
   },
   {
+    "date": "Fri, Dec 11",
+    "artists": "Panic! At The Last Minute / Emo Night DJs: Obi-Wan Shinobi, Defect-51n, Mortala.",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/panic-at-the-last-minute-emo-night-djs-obi-wan-shinobi-558526",
+    "event_id": "558526"
+  },
+  {
     "date": "Sat, Dec 12",
     "artists": "RIOT, VLCN, C.A.M, Pandalicious, RE:CVLEBRVTE",
     "venue": "Elektricity",
@@ -100,30 +100,12 @@
   },
   {
     "date": "Sat, Dec 12",
-    "artists": "House Werk 001: Joshua Tree, K-Lala, Werkout Plan, DJ Girl Wunder, FOOD FIGHT",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358",
-    "event_id": "552358"
-  },
-  {
-    "date": "Sat, Dec 12",
     "artists": "Powder - A Winter Apr\u00e8s-Ski Party",
     "venue": "Brooklyn Detroit",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858",
     "event_id": "555858"
-  },
-  {
-    "date": "Sat, Dec 12",
-    "artists": "DJ Swisha, Dru Allan, AK",
-    "venue": "Northern Lights Lounge",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/dj-swisha-dru-allan-556023",
-    "event_id": "556023"
   },
   {
     "date": "Sat, Dec 12",
@@ -142,6 +124,33 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/fiesta-house-558465",
     "event_id": "558465"
+  },
+  {
+    "date": "Sat, Dec 12",
+    "artists": "Club Rave",
+    "venue": "The Green Door Lansing",
+    "city": "Lansing, MI",
+    "age": "",
+    "url": "https://edmtrain.com/michigan/club-rave-558529",
+    "event_id": "558529"
+  },
+  {
+    "date": "Sat, Dec 12",
+    "artists": "House Werk 001: Joshua Tree, K-Lala, Werkout Plan, DJ Girl Wunder, FOOD FIGHT",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358",
+    "event_id": "552358"
+  },
+  {
+    "date": "Sat, Dec 12",
+    "artists": "DJ Swisha, Dru Allan, AK",
+    "venue": "Northern Lights Lounge",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/dj-swisha-dru-allan-556023",
+    "event_id": "556023"
   },
   {
     "date": "Sun, Dec 13",
@@ -657,6 +666,15 @@
     "event_id": "558198"
   },
   {
+    "date": "Fri, Mar 5",
+    "artists": "Bommer, YUNIT.",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/bommer-yunit-558619",
+    "event_id": "558619"
+  },
+  {
     "date": "Sat, Mar 6",
     "artists": "Femtronica Music & Arts Festival",
     "venue": "The Loft Lansing",
@@ -790,6 +808,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/flux-pavilion-555833",
     "event_id": "555833"
+  },
+  {
+    "date": "Sat, May 1",
+    "artists": "Trixie Mattel, Avery Cochrane",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598",
+    "event_id": "558598"
   },
   {
     "date": "Fri, May 21",
