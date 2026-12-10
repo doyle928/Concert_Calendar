@@ -198,6 +198,15 @@
     "event_id": "558918"
   },
   {
+    "date": "Fri, Dec 18",
+    "artists": "A BIG A** PARTY: Dastardly Kids, Disc Jockey George, Duck Trash, mirepoix, misss.mamasss",
+    "venue": "TV Lounge",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/a-big-a-party-dastardly-kids-559593",
+    "event_id": "559593"
+  },
+  {
     "date": "Sat, Dec 19",
     "artists": "GRiZ, Ravenscoon, JiLLi",
     "venue": "Detroit Masonic Temple",
@@ -232,6 +241,24 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551664",
     "event_id": "551664"
+  },
+  {
+    "date": "Sun, Dec 20",
+    "artists": "Tammy Lakkis, Shigeto",
+    "venue": "El Club",
+    "city": "Detroit, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/tammy-lakkis-shigeto-559343",
+    "event_id": "559343"
+  },
+  {
+    "date": "Tue, Dec 22",
+    "artists": "Dilemma, Perish, Garrison XR, Sinistarr, Ronin Selecta, Milan Ariel Atkins, Jason Kendig",
+    "venue": "TV Lounge",
+    "city": "Detroit, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/dilemma-perish-559594",
+    "event_id": "559594"
   },
   {
     "date": "Sat, Dec 26",
@@ -333,6 +360,15 @@
     "event_id": "553552"
   },
   {
+    "date": "Fri, Jan 1",
+    "artists": "Fiesta House",
+    "venue": "The Pyramid Scheme",
+    "city": "Grand Rapids, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/grand-rapids-mi/fiesta-house-559568",
+    "event_id": "559568"
+  },
+  {
     "date": "Fri, Jan 8",
     "artists": "DnB vs Dubstep Showdown: Zubstep, Anomali",
     "venue": "Amplify",
@@ -414,6 +450,15 @@
     "event_id": "557820"
   },
   {
+    "date": "Sat, Jan 16",
+    "artists": "TDJ, Cult Member",
+    "venue": "El Club",
+    "city": "Detroit, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/tdj-cult-member-559788",
+    "event_id": "559788"
+  },
+  {
     "date": "Fri, Jan 22",
     "artists": "AYYBO",
     "venue": "Russell Industrial Center",
@@ -451,11 +496,11 @@
   },
   {
     "date": "Fri, Jan 29",
-    "artists": "Plural, DJ Krazy, Viswar",
+    "artists": "Deeper Impact!: Plural, DJ Krazy, Viswar",
     "venue": "Paris Bar",
     "city": "Hamtramck, MI",
     "age": "",
-    "url": "https://edmtrain.com/detroit-mi/plural-dj-krazy-detroit-559223",
+    "url": "https://edmtrain.com/detroit-mi/deeper-impact-plural-559223",
     "event_id": "559223"
   },
   {
@@ -541,11 +586,11 @@
   },
   {
     "date": "Sat, Feb 6",
-    "artists": "Lil Texas",
+    "artists": "Lil Texas, E*Tank, Arlee, Andromeda Colt",
     "venue": "Magic Stick",
     "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/lil-texas-559188",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/lil-texas-e-tank-559188",
     "event_id": "559188"
   },
   {
@@ -612,6 +657,15 @@
     "event_id": "555860"
   },
   {
+    "date": "Sat, Feb 13",
+    "artists": "NO LOVE LOST: noyse, Degen, Pol!, Homisui, Toxic Reality, Claumatic, Sergaveli",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/no-love-lost-noyse-559736",
+    "event_id": "559736"
+  },
+  {
     "date": "Thu, Feb 18",
     "artists": "Chelsea Cutler",
     "venue": "Saint Andrew's Hall",
@@ -675,6 +729,15 @@
     "event_id": "555861"
   },
   {
+    "date": "Sat, Feb 27",
+    "artists": "D\u00d8MINA",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/domina-559790",
+    "event_id": "559790"
+  },
+  {
     "date": "Fri, Mar 5",
     "artists": "Femtronica Music & Arts Festival: Ganja Girl, K-Lala",
     "venue": "The Loft Lansing",
@@ -715,7 +778,7 @@
     "artists": "Silva Bumpa",
     "venue": "Magic Stick",
     "city": "Detroit, MI",
-    "age": "",
+    "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/silva-bumpa-559063",
     "event_id": "559063"
   },
@@ -859,9 +922,18 @@
     "artists": "Hippie Sabotage",
     "venue": "The Intersection",
     "city": "Grand Rapids, MI",
-    "age": "",
+    "age": "All Ages",
     "url": "https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076",
     "event_id": "559076"
+  },
+  {
+    "date": "Sat, May 1",
+    "artists": "Hippie Sabotage",
+    "venue": "Saint Andrew's Hall",
+    "city": "Detroit, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/hippie-sabotage-559078",
+    "event_id": "559078"
   },
   {
     "date": "Sat, May 1",
@@ -873,13 +945,13 @@
     "event_id": "558598"
   },
   {
-    "date": "Sat, May 1",
-    "artists": "Hippie Sabotage",
-    "venue": "Saint Andrew's Hall",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/hippie-sabotage-559078",
-    "event_id": "559078"
+    "date": "Fri, May 7",
+    "artists": "Port Zero Tour: INFEKT, Warlord",
+    "venue": "Elevation at The Intersection",
+    "city": "Grand Rapids, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/grand-rapids-mi/port-zero-tour-infekt-559674",
+    "event_id": "559674"
   },
   {
     "date": "Fri, May 21",
@@ -891,6 +963,33 @@
     "event_id": "551675"
   },
   {
+    "date": "Sat, May 29",
+    "artists": "Movement Music Festival: Carl Craig, &ME, Adam Beyer, Cloonee, Seth Troxler, Amelie Lens, DJ Minx, Honey Dijon, Beltran, Richie Hawtin, KETTAMA, DJ_Dave, Yanamaste, R\u00f8dh\u00e5d, Fatima Hajji, Interplanetary Criminal, Kevin Saunderson, MK, Takuya Nakamura",
+    "venue": "Hart Plaza",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/movement-music-festival-559385",
+    "event_id": "559385"
+  },
+  {
+    "date": "Sun, May 30",
+    "artists": "Movement Music Festival",
+    "venue": "Hart Plaza",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/movement-music-festival-559386",
+    "event_id": "559386"
+  },
+  {
+    "date": "Mon, May 31",
+    "artists": "Movement Music Festival",
+    "venue": "Hart Plaza",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/movement-music-festival-559387",
+    "event_id": "559387"
+  },
+  {
     "date": "Fri, Jun 4",
     "artists": "Marsh",
     "venue": "El Club",
@@ -898,6 +997,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/marsh-553839",
     "event_id": "553839"
+  },
+  {
+    "date": "Fri, Jun 4",
+    "artists": "INFEKT, MAD DUBZ, Otsukare",
+    "venue": "Crofoot Ballroom",
+    "city": "Pontiac, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/infekt-mad-dubz-559677",
+    "event_id": "559677"
   },
   {
     "date": "Sat, Jun 12",
