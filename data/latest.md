@@ -64,11 +64,11 @@ Michigan
 
 [Texts](https://edmtrain.com/michigan)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/feature/2736.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/feature/2635.webp?v=2)\
 \
-Unplugs Hearing Protection. Click to protect, click to chat!](https://edmtrain.com/?feature=2736)
+Unplugs Hearing Protection. Click to protect, click to chat!](https://edmtrain.com/?feature=2635)
 
-[See Details](https://edmtrain.com/?feature=2736)
+[See Details](https://edmtrain.com/?feature=2635)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/feature/1754.webp?v=2)\
 \
@@ -79,6 +79,22 @@ Rave healthy. Trusted by 100,000+ EDM lovers around the world. Your body will th
 Recently Added
 
 [Candlelight](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/560250-large.webp?v=1)\
+\
+Carl Craig, Stacey Pullen\
+\
+The Lincoln Factory\
+\
+Thu, Dec 31](https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/560101-large.webp?v=1)\
+\
+THURSDAY CONFIDENTIAL: J!MM b2b Steel\
+\
+Level Two Bar & Rooftop\
+\
+Thu, Dec 17](https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/559855-large.webp?v=1)\
 \
@@ -304,22 +320,6 @@ Magic Stick\
 \
 Fri, Mar 5](https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)\
-\
-Andrew S., Project 313, The AM/AMX, KARUTH, Nick Burgess\
-\
-8850 Joseph Campau Ave\
-\
-Fri, Dec 11](https://edmtrain.com/detroit-mi/andrew-s-project-313-558156)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/558136-large.webp?v=2)\
-\
-Drift Signal Presents - Static Signal\
-\
-Old Dog Tavern\
-\
-Sat, Dec 12](https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136)
-
 Jan
 
 Feb
@@ -334,29 +334,7 @@ May
 
 [Share Likes](https://edmtrain.com/michigan) [Sync Calendar](https://edmtrain.com/michigan)
 
-Thu, Dec 10[Grid view](https://edmtrain.com/michigan "Grid view")[List view](https://edmtrain.com/michigan "List view")
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/artist/699.webp?v=3)\
-\
-The Occasional Thursday Party: S.P.Y, The Chancellor\
-\
-Marble Bar \- Detroit, MI\
-\
-\
-Edited by\
-robsekay377](https://edmtrain.com/detroit-mi/the-occasional-thursday-party-s-p-y-547565)
-
-[Get Tickets](https://edmtrain.com/detroit-mi/the-occasional-thursday-party-s-p-y-547565?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/547565&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F547565%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/the-occasional-thursday-party-s-p-y-547565?get=stubhub)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/artist/699.webp?v=3)](https://edmtrain.com/tours/s-p-y-699)
-
-[S.P.Y](https://edmtrain.com/tours/s-p-y-699)
-
-[drum and bass](https://open.spotify.com/playlist/18b0DBiqVtRuj34OKPCgj6) [jungle](https://open.spotify.com/playlist/35Ezi6bCni1zwVOW2rOWDj) [liquid funk](https://open.spotify.com/playlist/5mu96o6F1pWzA5C9R8LAOm)
-
-Fri, Dec 11
+Fri, Dec 11[Grid view](https://edmtrain.com/michigan "Grid view")[List view](https://edmtrain.com/michigan "List view")
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/548423.webp?v=2)\
 \
@@ -380,7 +358,7 @@ Edited by\
 jimlahey1,925\
 \
 Edited by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/the-nightmare-before-grizmas-griz-552220)
+funkmeup792,185](https://edmtrain.com/detroit-mi/the-nightmare-before-grizmas-griz-552220)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552220-large.webp?v=3)
 
@@ -462,10 +440,7 @@ Papa Pete's \- Kalamazoo, MI21+](https://edmtrain.com/michigan/ogs-present-bass
 \
 Andrew S., Project 313, The AM/AMX, KARUTH, Nick Burgess\
 \
-8850 Joseph Campau Ave \- Hamtramck, MI\
-\
-\
-new](https://edmtrain.com/detroit-mi/andrew-s-project-313-558156)
+8850 Joseph Campau Ave \- Hamtramck, MI](https://edmtrain.com/detroit-mi/andrew-s-project-313-558156)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/andrew-s-project-313-558156?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558156&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558156%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -492,7 +467,7 @@ $15/$20 Doors 21+ Emo Night Hits\
 Amplify \- Hamtramck, MI21+\
 \
 Added by\
-amplify840\
+amplify854\
 \
 new](https://edmtrain.com/detroit-mi/panic-at-the-last-minute-emo-night-djs-obi-wan-shinobi-558526)
 
@@ -516,7 +491,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Edited by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/riot-vlcn-529393)
+funkmeup792,185](https://edmtrain.com/detroit-mi/riot-vlcn-529393)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/529393-large.webp?v=1)
 
@@ -550,7 +525,7 @@ Elevation at The Intersection \- Grand Rapids, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/heyz-jiqui-535696)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/heyz-jiqui-535696)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/535696-large.webp?v=1)
 
@@ -608,70 +583,6 @@ TV Lounge \- Detroit, MI21+](https://edmtrain.com/detroit-mi/jacques-greene-mat
 
 idm [minimal techno](https://open.spotify.com/playlist/68uxlFAvnITCyQs0U8qr6n)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/555858.webp?v=1)\
-\
-Powder - A Winter Après-Ski Party\
-\
-Brooklyn Detroit \- Detroit, MI](https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/555858-large.webp?v=1)
-
-[Get Tickets](https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/555858&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F555858%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/558136.webp?v=2)\
-\
-Drift Signal Presents - Static Signal\
-\
-Valid ID required.\
-\
-Old Dog Tavern \- Kalamazoo, MI18+\
-\
-Added by\
-driftsignal79\
-\
-new](https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/558136-large.webp?v=2)
-
-[Get Tickets](https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558136&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558136%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0) [trap](https://open.spotify.com/playlist/60SHtDyagDjPnUpC7x1UD9)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/558465.webp?v=1)\
-\
-Fiesta House\
-\
-The Lincoln Factory \- Detroit, MI\
-\
-\
-new](https://edmtrain.com/detroit-mi/fiesta-house-558465)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/558465-large.webp?v=1)
-
-[Get Tickets](https://edmtrain.com/detroit-mi/fiesta-house-558465?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558465&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558465%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)\
-\
-Club Rave\
-\
-The Green Door Lansing \- Lansing, MI\
-\
-\
-Added by\
-itstucc503,664\
-\
-new](https://edmtrain.com/michigan/club-rave-558529)
-
-[Get Tickets](https://edmtrain.com/michigan/club-rave-558529?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558529&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558529%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/552358.webp?v=1)\
 \
 House Werk 001: Joshua Tree, K-Lala, Werkout Plan, DJ Girl Wunder, FOOD FIGHT\
@@ -682,7 +593,7 @@ Amplify \- Hamtramck, MI\
 \
 \
 Added by\
-werkoutplan622](https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358)
+werkoutplan627](https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552358-large.webp?v=1)
 
@@ -708,6 +619,49 @@ FOOD FIGHT
 
 [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0) [tech house](https://open.spotify.com/playlist/7HxEKL4NF7ZKakfTZiekTr)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/555858.webp?v=1)\
+\
+Powder - A Winter Après-Ski Party\
+\
+Brooklyn Detroit \- Detroit, MI](https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/555858-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/555858&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F555858%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/558465.webp?v=1)\
+\
+Fiesta House\
+\
+The Lincoln Factory \- Detroit, MI\
+\
+\
+new](https://edmtrain.com/detroit-mi/fiesta-house-558465)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/558465-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/fiesta-house-558465?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558465&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558465%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)\
+\
+Club Rave\
+\
+The Green Door Lansing \- Lansing, MI\
+\
+\
+Added by\
+itstucc503,911\
+\
+new](https://edmtrain.com/michigan/club-rave-558529)
+
+[Get Tickets](https://edmtrain.com/michigan/club-rave-558529?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558529&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558529%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/artist/25027.webp?v=1)\
 \
 DJ Swisha, Dru Allan, AK\
@@ -724,6 +678,25 @@ Northern Lights Lounge \- Detroit, MI](https://edmtrain.com/detroit-mi/dj-swish
 
 baltimore club [breakbeat](https://open.spotify.com/playlist/1yckyfEZtFkkq7UPXHbLwi) [footwork](https://open.spotify.com/playlist/2TGq3rEqYHLaHh8cFyg8vm) [jersey club](https://open.spotify.com/playlist/0MwWDReLQ2CbFF4RNV7p2J) [miami bass](https://open.spotify.com/playlist/6eYnoJVvfS5mnh53jWRcVC)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/558136.webp?v=2)\
+\
+Drift Signal Presents - Static Signal\
+\
+Valid ID required.\
+\
+Old Dog Tavern \- Kalamazoo, MI18+\
+\
+Added by\
+driftsignal80](https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/558136-large.webp?v=2)
+
+[Get Tickets](https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558136&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558136%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0) [trap](https://open.spotify.com/playlist/60SHtDyagDjPnUpC7x1UD9)
+
 More Events ↓
 
 Sun, Dec 13
@@ -738,7 +711,7 @@ Garden Bowl \- Detroit, MI\
 \
 \
 Added by\
-nikkienocturnal6,196](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551663)
+nikkienocturnal6,201](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551663)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551663-large.webp?v=1)
 
@@ -760,7 +733,7 @@ El Club \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/griz-and-friends-552090)
+funkmeup792,185](https://edmtrain.com/detroit-mi/griz-and-friends-552090)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552090-large.webp?v=1)
 
@@ -774,6 +747,29 @@ funkmeup783,896](https://edmtrain.com/detroit-mi/griz-and-friends-552090)
 
 [dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [edm](https://open.spotify.com/playlist/3pDxuMpz94eDs7WFqudTbZ)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/560101.webp?v=1)\
+\
+THURSDAY CONFIDENTIAL: J!MM b2b Steel\
+\
+Level Two Bar & Rooftop \- Detroit, MI21+\
+\
+Added by\
+jimm0\
+\
+new](https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/560101-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/560101&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F560101%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+J!MM
+
+[house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0)
+
 Fri, Dec 18
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/538830.webp?v=1)\
@@ -783,7 +779,7 @@ GRiZMAS: SIPPY, Noetika, GRiZ\
 Detroit Masonic Temple \- Detroit, MI16+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/grizmas-sippy-538830)
+funkmeup792,185](https://edmtrain.com/detroit-mi/grizmas-sippy-538830)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/538830-large.webp?v=1)
 
@@ -875,7 +871,7 @@ Detroit Masonic Temple \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/griz-ravenscoon-538831)
+funkmeup792,185](https://edmtrain.com/detroit-mi/griz-ravenscoon-538831)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/538831-large.webp?v=1)
 
@@ -945,7 +941,7 @@ Garden Bowl \- Detroit, MI\
 \
 \
 Added by\
-nikkienocturnal6,196](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551664)
+nikkienocturnal6,201](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551664)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551664-large.webp?v=1)
 
@@ -1029,7 +1025,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-elektricity2,463](https://edmtrain.com/detroit-mi/jantsen-star-monster-550492)
+elektricity2,472](https://edmtrain.com/detroit-mi/jantsen-star-monster-550492)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/jantsen-star-monster-550492?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/550492&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F550492%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/jantsen-star-monster-550492?get=stubhub)
 
@@ -1067,7 +1063,7 @@ Cannons \- Detroit, MI\
 \
 \
 Added by\
-wookpackpresent2,048](https://edmtrain.com/detroit-mi/dept-of-the-disco-drop-catch-549040)
+wookpackpresent2,060](https://edmtrain.com/detroit-mi/dept-of-the-disco-drop-catch-549040)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/549040-large.webp?v=1)
 
@@ -1090,7 +1086,7 @@ Early Black Friday Deals happening now until Sunday, Dec 6!\
 Diamondback Music Hall \- Belleville, MI18+\
 \
 Added by\
-diamondbackmi3,583](https://edmtrain.com/detroit-mi/santa-rave-the-saunderson-brothers-550718)
+diamondbackmi3,586](https://edmtrain.com/detroit-mi/santa-rave-the-saunderson-brothers-550718)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/550718-large.webp?v=4)
 
@@ -1108,10 +1104,7 @@ diamondbackmi3,583](https://edmtrain.com/detroit-mi/santa-rave-the-saunderson-br
 \
 ANAYA\
 \
-ORA Detroit \- Detroit, MI\
-\
-\
-new](https://edmtrain.com/detroit-mi/anaya-558055)
+ORA Detroit \- Detroit, MI](https://edmtrain.com/detroit-mi/anaya-558055)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/anaya-558055?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558055&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558055%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -1135,7 +1128,7 @@ Garden Bowl \- Detroit, MI\
 \
 \
 Added by\
-nikkienocturnal6,196](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551665)
+nikkienocturnal6,201](https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551665)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551665-large.webp?v=1)
 
@@ -1221,10 +1214,10 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-exodusenter17,481\
+exodusenter17,515\
 \
 Edited by\
-elektricity2,463](https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373)
+elektricity2,472](https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/543373-large.webp?v=4)
 
@@ -1275,6 +1268,31 @@ Amplify \- Hamtramck, MI21+](https://edmtrain.com/detroit-mi/wenzday-557891)
 [Wenzday](https://edmtrain.com/tours/wenzday-8391)
 
 [bass house](https://open.spotify.com/playlist/5ITCoz5fDeGlbKyNmwKXoG) [g-house](https://open.spotify.com/playlist/2Ndst9OYUnoYIIrIc8TaVR)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/560250.webp?v=1)\
+\
+Carl Craig, Stacey Pullen\
+\
+The Lincoln Factory \- Detroit, MI\
+\
+\
+new](https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/560250-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/560250&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F560250%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250?get=stubhub)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/744.webp?v=3)](https://edmtrain.com/tours/carl-craig-744)
+
+[Carl Craig](https://edmtrain.com/tours/carl-craig-744)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/1442.webp?v=3)](https://edmtrain.com/tours/stacey-pullen-1442)
+
+[Stacey Pullen](https://edmtrain.com/tours/stacey-pullen-1442)
+
+[chicago house](https://open.spotify.com/playlist/6Wel9lJLvOpiZHBJNF19jn)electronic classicalidm [minimal techno](https://open.spotify.com/playlist/68uxlFAvnITCyQs0U8qr6n) [techno](https://open.spotify.com/playlist/50kZecUV5pY2SuJv3Ie0vy)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/artist/10309.webp?v=1)\
 \
@@ -1373,7 +1391,7 @@ Amplify \- Hamtramck, MI\
 \
 \
 Added by\
-eclipseent135](https://edmtrain.com/detroit-mi/dnb-vs-dubstep-showdown-zubstep-548229)
+eclipseent136](https://edmtrain.com/detroit-mi/dnb-vs-dubstep-showdown-zubstep-548229)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/548229-large.webp?v=1)
 
@@ -1398,7 +1416,7 @@ AA\
 Crofoot Ballroom \- Pontiac, MIAll Ages\
 \
 Added by\
-hiatus6,025](https://edmtrain.com/detroit-mi/the-dark-harvest-ii-phaseone-545104)
+hiatus6,031](https://edmtrain.com/detroit-mi/the-dark-harvest-ii-phaseone-545104)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/545104-large.webp?v=4)
 
@@ -1449,7 +1467,7 @@ Richard Finger, Daggz, Thew\
 Majestic Theatre Detroit \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/richard-finger-daggz-535291)
+funkmeup792,185](https://edmtrain.com/detroit-mi/richard-finger-daggz-535291)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/535291-large.webp?v=1)
 
@@ -1479,7 +1497,7 @@ The Intersection \- Grand Rapids, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/buku-550405)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/buku-550405)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/550405-large.webp?v=1)
 
@@ -1515,7 +1533,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/krewella-535254)
+funkmeup792,185](https://edmtrain.com/detroit-mi/krewella-535254)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/535254-large.webp?v=1)
 
@@ -1554,7 +1572,7 @@ ATLiens, Hostage Situation\
 Royal Oak Theatre \- Royal Oak, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/atliens-hostage-situation-557820)
+funkmeup792,185](https://edmtrain.com/detroit-mi/atliens-hostage-situation-557820)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/557820-large.webp?v=1)
 
@@ -1614,7 +1632,7 @@ Russell Industrial Center \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/ayybo-544270)
+funkmeup792,185](https://edmtrain.com/detroit-mi/ayybo-544270)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/ayybo-544270?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/544270&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F544270%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/ayybo-544270?get=stubhub)
 
@@ -1633,7 +1651,7 @@ Boogie T, Maddy O'Neal, SHOSH\
 Majestic Theatre Detroit \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/boogie-t-maddy-oneal-551280)
+funkmeup792,185](https://edmtrain.com/detroit-mi/boogie-t-maddy-oneal-551280)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551280-large.webp?v=1)
 
@@ -1665,7 +1683,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-elektricity2,463](https://edmtrain.com/detroit-mi/spooky-riddim-returns-hi-im-ghost-550493)
+elektricity2,472](https://edmtrain.com/detroit-mi/spooky-riddim-returns-hi-im-ghost-550493)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/spooky-riddim-returns-hi-im-ghost-550493?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/550493&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F550493%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/spooky-riddim-returns-hi-im-ghost-550493?get=stubhub)
 
@@ -1696,7 +1714,7 @@ Hiatus x Wub Street Present BLOSSM: BLOSSM, WHOiSEE, Skeemuh, ROYALFLU$H\
 Pike Room at Crofoot \- Pontiac, MIAll Ages\
 \
 Added by\
-hiatus6,025](https://edmtrain.com/detroit-mi/hiatus-x-wub-street-present-blossm-blossm-540490)
+hiatus6,031](https://edmtrain.com/detroit-mi/hiatus-x-wub-street-present-blossm-blossm-540490)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/540490-large.webp?v=2)
 
@@ -1732,7 +1750,7 @@ Paris Bar \- Hamtramck, MI\
 \
 \
 Added by\
-connectedd97\
+connectedd98\
 \
 new](https://edmtrain.com/detroit-mi/deeper-impact-plural-559223)
 
@@ -1814,7 +1832,7 @@ Russell Industrial Center \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/zingara-gardella-547801)
+funkmeup792,185](https://edmtrain.com/detroit-mi/zingara-gardella-547801)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/zingara-gardella-547801?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/547801&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F547801%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/zingara-gardella-547801?get=stubhub)
 
@@ -1845,7 +1863,7 @@ CYCLOPS, St. Mary, RØNAN, Fludder\
 Elevation at The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 Edited by\
 r0nan1,793](https://edmtrain.com/grand-rapids-mi/cyclops-st-mary-544981)
@@ -1879,7 +1897,7 @@ D.O.D\
 Royal Oak Theatre \- Royal Oak, MI18+\
 \
 Added by\
-rotisserie315,756](https://edmtrain.com/detroit-mi/d-o-d-545871)
+rotisserie317,315](https://edmtrain.com/detroit-mi/d-o-d-545871)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/545871-large.webp?v=1)
 
@@ -1900,7 +1918,7 @@ SPAG\
 Stache at The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/spag-547825)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/spag-547825)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/547825-large.webp?v=1)
 
@@ -1947,7 +1965,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/sidequest-556827)
+funkmeup792,185](https://edmtrain.com/detroit-mi/sidequest-556827)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/sidequest-556827?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/556827&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F556827%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -1966,7 +1984,7 @@ Effin, Nikita the Wicked, AYCH\
 Majestic Theatre Detroit \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/effin-nikita-the-wicked-546304)
+funkmeup792,185](https://edmtrain.com/detroit-mi/effin-nikita-the-wicked-546304)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/546304-large.webp?v=1)
 
@@ -1995,7 +2013,7 @@ Lil Texas, E\*Tank, Arlee, Andromeda Colt\
 Magic Stick \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/detroit-mi/lil-texas-e-tank-559188)
 
@@ -2028,7 +2046,7 @@ Fri, Feb 12
 Detroit Masonic Temple \- Detroit, MIAll Ages\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/2hollis-lucy-bedroque-547061)
+funkmeup792,185](https://edmtrain.com/detroit-mi/2hollis-lucy-bedroque-547061)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/547061-large.webp?v=1)
 
@@ -2053,7 +2071,7 @@ HOL!, Izzy Vadim, HEXX\
 Majestic Theatre Detroit \- Detroit, MI18+\
 \
 Edited by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/hol-izzy-vadim-554533)
+funkmeup792,185](https://edmtrain.com/detroit-mi/hol-izzy-vadim-554533)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/554533-large.webp?v=1)
 
@@ -2083,7 +2101,7 @@ Stache at The Intersection \- Grand Rapids, MI\
 \
 \
 Added by\
-itstucc503,664](https://edmtrain.com/grand-rapids-mi/kawaii-rave-552264)
+itstucc503,911](https://edmtrain.com/grand-rapids-mi/kawaii-rave-552264)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552264-large.webp?v=1)
 
@@ -2100,7 +2118,7 @@ Kayzo, hhunter, Raedy Lex\
 Magic Stick \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/kayzo-hhunter-551757)
+funkmeup792,185](https://edmtrain.com/detroit-mi/kayzo-hhunter-551757)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551757-large.webp?v=1)
 
@@ -2132,7 +2150,7 @@ Elevation at The Intersection \- Grand Rapids, MI\
 \
 \
 Added by\
-synovamusic52,289](https://edmtrain.com/grand-rapids-mi/2000s-rave-542245)
+synovamusic52,372](https://edmtrain.com/grand-rapids-mi/2000s-rave-542245)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/542245-large.webp?v=1)
 
@@ -2182,7 +2200,7 @@ Amplify \- Hamtramck, MI\
 \
 \
 Added by\
-vx3presents687\
+vx3presents693\
 \
 new](https://edmtrain.com/detroit-mi/no-love-lost-noyse-559736)
 
@@ -2216,7 +2234,7 @@ Saint Andrew's Hall \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/chelsea-cutler-541516)
+funkmeup792,185](https://edmtrain.com/detroit-mi/chelsea-cutler-541516)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/chelsea-cutler-541516?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/541516&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F541516%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/chelsea-cutler-541516?get=stubhub)
 
@@ -2237,7 +2255,7 @@ LEVEL UP, Costa, Z3LLA, Tazu\
 Royal Oak Theatre \- Royal Oak, MIAll Ages\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/level-up-costa-dc-542205)
+funkmeup792,185](https://edmtrain.com/detroit-mi/level-up-costa-dc-542205)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/542205-large.webp?v=1)
 
@@ -2272,7 +2290,7 @@ BARELY ALIVE\
 Elevation at The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/barely-alive-554624)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/barely-alive-554624)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/554624-large.webp?v=1)
 
@@ -2296,7 +2314,7 @@ Russell Industrial Center \- Detroit, MI\
 \
 \
 Added by\
-rotisserie315,756](https://edmtrain.com/detroit-mi/swimming-paul-545268)
+rotisserie317,315](https://edmtrain.com/detroit-mi/swimming-paul-545268)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/swimming-paul-545268?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/545268&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F545268%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/swimming-paul-545268?get=stubhub)
 
@@ -2315,7 +2333,7 @@ Liquid Stranger, Sully, TWOPERCENT, CHOZEN\
 The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/liquid-stranger-sully-us-549648)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/liquid-stranger-sully-us-549648)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/549648-large.webp?v=1)
 
@@ -2350,7 +2368,7 @@ Beautiful People Tour: Buku, SLOTH, Farrero, Solarus, Nebula\
 Amplify \- Hamtramck, MI21+\
 \
 Added by\
-amplify840](https://edmtrain.com/detroit-mi/beautiful-people-tour-buku-550482)
+amplify854](https://edmtrain.com/detroit-mi/beautiful-people-tour-buku-550482)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/550482-large.webp?v=1)
 
@@ -2400,7 +2418,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Edited by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/detroit-mi/domina-capozzi-559790)
 
@@ -2424,38 +2442,11 @@ Raedy Lex
 
 Fri, Mar 5
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/545108.webp?v=1)\
-\
-Femtronica Music & Arts Festival: Ganja Girl, K-Lala\
-\
-International Women's Day Weekend\
-\
-The Loft Lansing \- Lansing, MI21+\
-\
-Added by\
-ganjagirl648](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/545108-large.webp?v=1)
-
-[Get Tickets](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/545108&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F545108%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
-
-Ganja Girl
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
-
-K-Lala
-
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/558198.webp?v=1)\
 \
 Taiki Nulight, Nash Rly\
 \
-Magic Stick \- Detroit, MI18+\
-\
-new](https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198)
+Magic Stick \- Detroit, MI18+](https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/558198-large.webp?v=1)
 
@@ -2473,6 +2464,31 @@ new](https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198)
 
 [bass house](https://open.spotify.com/playlist/5ITCoz5fDeGlbKyNmwKXoG) [bassline](https://open.spotify.com/playlist/6FOwXg5jZLFmTSokaSrPRb) [g-house](https://open.spotify.com/playlist/2Ndst9OYUnoYIIrIc8TaVR) [uk garage](https://open.spotify.com/playlist/62PxpGVt45pYZ8O66VVZWP)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/545108.webp?v=1)\
+\
+Femtronica Music & Arts Festival: Ganja Girl, K-Lala\
+\
+International Women's Day Weekend\
+\
+The Loft Lansing \- Lansing, MI21+\
+\
+Added by\
+ganjagirl649](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/545108-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/545108&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F545108%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+Ganja Girl
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+K-Lala
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/artist/2849.webp?v=4)\
 \
 Bommer, YUNIT.\
@@ -2481,7 +2497,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/detroit-mi/bommer-yunit-558619)
 
@@ -2510,7 +2526,7 @@ International Women's Day Weekend\
 The Loft Lansing \- Lansing, MI21+\
 \
 Added by\
-ganjagirl648](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109)
+ganjagirl649](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/545109-large.webp?v=1)
 
@@ -2525,7 +2541,7 @@ Silva Bumpa\
 Magic Stick \- Detroit, MI18+\
 \
 Added by\
-rotisserie315,756\
+rotisserie317,315\
 \
 new](https://edmtrain.com/detroit-mi/silva-bumpa-559063)
 
@@ -2550,7 +2566,7 @@ ALLEYCVT, YDG, MACHAKI\
 Detroit Masonic Temple \- Detroit, MI16+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/alleycvt-ydg-544266)
+funkmeup792,185](https://edmtrain.com/detroit-mi/alleycvt-ydg-544266)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/544266-large.webp?v=1)
 
@@ -2613,7 +2629,7 @@ Sullivan King, TYNAN, Benda\
 The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/sullivan-king-tynan-552597)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/sullivan-king-tynan-552597)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552597-large.webp?v=1)
 
@@ -2644,7 +2660,7 @@ Sullivan King, TYNAN, Benda\
 Royal Oak Theatre \- Royal Oak, MI16+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/sullivan-king-tynan-552599)
+funkmeup792,185](https://edmtrain.com/detroit-mi/sullivan-king-tynan-552599)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552599-large.webp?v=1)
 
@@ -2674,7 +2690,7 @@ Magic Stick \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/hills-554383)
+funkmeup792,185](https://edmtrain.com/detroit-mi/hills-554383)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/hills-554383?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/554383&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F554383%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -2695,7 +2711,7 @@ LSDREAM, Distinct Motive, Steller, Fossils\
 Detroit Masonic Temple \- Detroit, MI16+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/lsdream-distinct-motive-550093)
+funkmeup792,185](https://edmtrain.com/detroit-mi/lsdream-distinct-motive-550093)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/550093-large.webp?v=1)
 
@@ -2730,7 +2746,7 @@ Tiffany Day\
 Royal Oak Theatre \- Royal Oak, MIAll Ages\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/tiffany-day-552307)
+funkmeup792,185](https://edmtrain.com/detroit-mi/tiffany-day-552307)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/552307-large.webp?v=2)
 
@@ -2798,7 +2814,7 @@ Magic Stick \- Detroit, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/twofaced-554346)
+funkmeup792,185](https://edmtrain.com/detroit-mi/twofaced-554346)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/twofaced-554346?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/554346&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F554346%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -2822,7 +2838,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-exodusenter17,481](https://edmtrain.com/detroit-mi/detroits-inferno-iv-samplifire-510887)
+exodusenter17,515](https://edmtrain.com/detroit-mi/detroits-inferno-iv-samplifire-510887)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/510887-large.webp?v=3)
 
@@ -2848,7 +2864,7 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-exodusenter17,481](https://edmtrain.com/detroit-mi/detroits-inferno-iv-modal-nodes-510888)
+exodusenter17,515](https://edmtrain.com/detroit-mi/detroits-inferno-iv-modal-nodes-510888)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/510888-large.webp?v=3)
 
@@ -2892,10 +2908,10 @@ Elektricity \- Pontiac, MI\
 \
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 Edited by\
-exodusenter17,481](https://edmtrain.com/detroit-mi/flux-pavilion-555833)
+exodusenter17,515](https://edmtrain.com/detroit-mi/flux-pavilion-555833)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/555833-large.webp?v=1)
 
@@ -2916,7 +2932,7 @@ Hippie Sabotage\
 The Intersection \- Grand Rapids, MIAll Ages\
 \
 Added by\
-drdance66,927\
+drdance66,957\
 \
 new](https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076)
 
@@ -2939,7 +2955,7 @@ Hippie Sabotage\
 Saint Andrew's Hall \- Detroit, MIAll Ages\
 \
 Added by\
-drdance66,927\
+drdance66,957\
 \
 new](https://edmtrain.com/detroit-mi/hippie-sabotage-559078)
 
@@ -2960,7 +2976,7 @@ Trixie Mattel, Avery Cochrane\
 Royal Oak Theatre \- Royal Oak, MI18+\
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598)
 
@@ -2987,13 +3003,13 @@ INFEKT, Warlord\
 Elevation at The Intersection \- Grand Rapids, MI18+\
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/grand-rapids-mi/infekt-warlord-559674)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/559674-large.webp?v=2)
 
-[Get Tickets](https://edmtrain.com/grand-rapids-mi/infekt-warlord-559674?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559674&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559674%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+[Get Tickets](https://edmtrain.com/grand-rapids-mi/infekt-warlord-559674?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559674&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559674%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/grand-rapids-mi/infekt-warlord-559674?get=stubhub)
 
 [Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
 
@@ -3038,7 +3054,7 @@ Two Friends\
 Detroit Masonic Temple \- Detroit, MI16+\
 \
 Added by\
-rotisserie315,756](https://edmtrain.com/detroit-mi/two-friends-551675)
+rotisserie317,315](https://edmtrain.com/detroit-mi/two-friends-551675)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/551675-large.webp?v=1)
 
@@ -3188,7 +3204,7 @@ Marsh\
 El Club \- Detroit, MI18+\
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/detroit-mi/marsh-553839)
+funkmeup792,185](https://edmtrain.com/detroit-mi/marsh-553839)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/553839-large.webp?v=1)
 
@@ -3209,7 +3225,7 @@ INFEKT, MAD DUBZ, Otsukare\
 Crofoot Ballroom \- Pontiac, MIAll Ages\
 \
 Added by\
-funkmeup783,896\
+funkmeup792,185\
 \
 new](https://edmtrain.com/detroit-mi/infekt-mad-dubz-559677)
 
@@ -3263,7 +3279,7 @@ Double JJ Ranch \- New Era, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/michigan/electric-forest-555456)
+funkmeup792,185](https://edmtrain.com/michigan/electric-forest-555456)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/555456-large.webp?v=1)
 
@@ -3317,7 +3333,7 @@ Double JJ Ranch \- New Era, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/michigan/electric-forest-555457)
+funkmeup792,185](https://edmtrain.com/michigan/electric-forest-555457)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/555457-large.webp?v=1)
 
@@ -3335,7 +3351,7 @@ Double JJ Ranch \- New Era, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/michigan/electric-forest-555458)
+funkmeup792,185](https://edmtrain.com/michigan/electric-forest-555458)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/555458-large.webp?v=1)
 
@@ -3353,7 +3369,7 @@ Double JJ Ranch \- New Era, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/michigan/electric-forest-555459)
+funkmeup792,185](https://edmtrain.com/michigan/electric-forest-555459)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/555459-large.webp?v=1)
 
@@ -3371,7 +3387,7 @@ Belknap Park \- Grand Rapids, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/breakaway-michigan-553875)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/breakaway-michigan-553875)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/553875-large.webp?v=1)
 
@@ -3389,7 +3405,7 @@ Belknap Park \- Grand Rapids, MI\
 \
 \
 Added by\
-funkmeup783,896](https://edmtrain.com/grand-rapids-mi/breakaway-michigan-553876)
+funkmeup792,185](https://edmtrain.com/grand-rapids-mi/breakaway-michigan-553876)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/553876-large.webp?v=1)
 
@@ -3403,49 +3419,52 @@ Like artists by connecting your music, browsing popular artists, and looking up 
 
 Latest News
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18126043846941632-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18106382894430901-small.webp)\
 \
-Welcome to the rock show 🤘🤘](https://www.instagram.com/reel/Dgp5z8QPA7X/)
+The stage is set. JohnSummit is gearing up for two massive nights at the LA Coliseum this weekend. W](https://www.instagram.com/reel/Dg0yPUKvKa4/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18142318864643284-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/c6b7f132-e685-4667-8d91-82c48d2ef0e5-small.webp?v=2)\
 \
-The Forest is calling! 🌳 Electric Forest has officially unveiled its 2027 lineup featuring Martin G](https://www.instagram.com/p/Dgp_1rXJYoo/)
+NO IDEA nightlife brand by Teksupport founder to debut in New York City on New Year's Day](https://edmtrain.com/news/no-idea-nightlife-brand-by-teksupport-founder-to-debut-in-new-york-city-on-new-years-day-1043)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18657424546049465-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/cbc6e11a-b1d9-4bdb-a648-5e88ff43a3be-small.webp?v=1)\
 \
-Abuela has officially entered her raver era. 😭❤️\
-\
-anaespinosatv took her grandmother to ClubSpace f](https://www.instagram.com/p/Dgs_gM0pdsT/)
+Tiësto to headline the opening of United Heritage Hall in Austin](https://edmtrain.com/news/tiesto-to-headline-the-opening-of-united-heritage-hall-in-austin-1040)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/cf44bf96-91ef-4eea-b871-490e06302b80-small.webp?v=1)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18121010546024701-small.webp)\
 \
-MAD DUBZ and Automhate reunite for new dubstep collaboration 'FELLOWSHIP'](https://edmtrain.com/news/mad-dubz-and-automhate-reunite-for-new-dubstep-collaboration-fellowship-1037)
+We are taking bets 😝](https://www.instagram.com/p/Dg1MpIcP2vD/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/17939185806422313-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18405213346200445-small.webp)\
 \
-JUST ANNOUNCED: solomun is heading Under the K Bridge in Brooklyn on Saturday, May 29 for a massive](https://www.instagram.com/p/DgvGt_LpWir/)
+History in the making. 🤯\
+\
+johnsummit is set to become just the sixth artist ever to headline multip](https://www.instagram.com/p/DgyM1YdCbbQ/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18402924751164780-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18141860758733381-small.webp)\
 \
-DUBSTEP FANS, WE MIGHT BE SO BACK. 😭\
-\
-SKisM and Trampa took to Instagram with a cryptic post captio](https://www.instagram.com/p/Dgs0FdrpQma/)
+NEW MUSIC FRIDAY PART 2\
+12/11 \
+.\
+Comment ‘New Music’ or ‘NMF’ To Get The Playlists Sent To You! \
+.\
+1](https://www.instagram.com/p/Dg0OEcfmLOA/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/045432b6-72cc-4679-9e3c-b71d19d3837e-small.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18132915122512579-small.webp)\
 \
-INTERVIEW: How DEVAULT builds his cinematic world beyond the dancefloor](https://edmtrain.com/news/interview-how-devault-builds-his-cinematic-world-beyond-the-dancefloor-1038)
+subtronics Night 333!!👁️ closing out Cyclops Cove 4 with arguably one of the most insane sets Subtr](https://www.instagram.com/p/Dgvbv6nGYpc/)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/712b862d-7698-493c-9b72-8884f806584d-small.webp?v=1)\
 \
 UX Arena to open in Tulum jungle on December 31 alongside Zamna's 10th anniversary season](https://edmtrain.com/news/ux-arena-to-open-in-tulum-jungle-on-december-31-alongside-zamnas-10th-anniversary-season-1033)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18120523817010330-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/56aec2ad-48ae-4539-8897-d5cb95d64929-small.webp?v=2)\
 \
-Sullivan King spoke with Edmtrain at the opening show of his Anthems of the Afterlife album tour, gi](https://www.instagram.com/reel/Dgq2565BD0c/)
+Formula makes the jump from drum & bass to dubstep with new EP 'Throttle Job'](https://edmtrain.com/news/formula-makes-the-jump-from-drum-and-bass-to-dubstep-with-new-ep-throttle-job-1041)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7f345d5f-5847-456a-9617-9d6bb0465b61-small.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/17939185806422313-small.webp)\
 \
-Field Day returns on New Year's Day 2027 with Mall Grab, Major Lazer and more](https://edmtrain.com/news/field-day-returns-on-new-years-day-2027-with-mall-grab-major-lazer-and-more-1042)
+JUST ANNOUNCED: solomun is heading Under the K Bridge in Brooklyn on Saturday, May 29 for a massive](https://www.instagram.com/p/DgvGt_LpWir/)
 
 No matching posts found
 
@@ -3455,75 +3474,87 @@ No matching articles found
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
+Added Carl Craig, J!MM
+
+today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
+
+Added HO HO HO! Big Pink..
+
+today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
 Added The Hellp, INFEKT, TDJ, noyse, DØMINA
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Boosie Badazz
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: ELEVATION, Movement Music Festival, Groove Cruise Miami 2028, Freaky Deaky New Orleans, Austin City Limits
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Movement Music Festival, Hippie Sabotage, Lil Texas, Silva Bumpa, Plural, Dilemma, Dastardly Kids, Tammy Lakkis, Fiesta House
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Switch Angel
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
 
 Added Festivals: Great South Bay, Borderland Festival, Winnipeg Folk Festival
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added underscores, Trixie Mattel, Bommer, BMG
 
-3d ago
+4d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Creed, Currents
 
-3d ago
+4d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Obi-Wan Shinobi, Club Rave
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: Hospitality On The Beach, Day Zero Tulum, THE GRID
 
-5d ago
+6d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added CCL, Fiesta House, NO SERVICE w/ Houseparty
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added All Time Low, BlaaqGold
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -3627,75 +3658,60 @@ Added Audiojack
 
 2w ago
 
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
-
-Added MontyCler
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
-
-Added Tribute to Queen and.., Tribute to Chris Cornell, Neo-Soul Favorites ft..., Tribute to Michael.., Tribute to Queen, Featuring Vivaldi's.., The Best of Hans Zimmer, Best of Joe Hisaishi, Tribute to Drake, Peaky Blinders
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
-
-Added Festivals: Igloofest Edmonton, Lookout Lounge at.., Zoolu, Trance Classics Vinyl.., Ultra Australia, Ultra Beach Gold Coast, Showcation, Operators Music Festival, Breakaway Michigan, Breakaway Mass, Breakaway Carolina, Breakaway Utah, Get Freaky
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
-
-Added Festivals: When We Were Young, Coca-Cola Sips & Sounds, Minnesota Country Club, Rise & Vibes Music.., Strange Creek Campout, Point Break Music..
-
-2w ago
-
 Latest News
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18141860758733381-small.webp)\
+\
+NEW MUSIC FRIDAY PART 2\
+12/11 \
+.\
+Comment ‘New Music’ or ‘NMF’ To Get The Playlists Sent To You! \
+.\
+1](https://www.instagram.com/p/Dg0OEcfmLOA/)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/post/18132915122512579-small.webp)\
 \
 subtronics Night 333!!👁️ closing out Cyclops Cove 4 with arguably one of the most insane sets Subtr](https://www.instagram.com/p/Dgvbv6nGYpc/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18402924751164780-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/21b7f52c-4316-437c-b14b-b3082620e9a2-small.webp?v=5)\
 \
-DUBSTEP FANS, WE MIGHT BE SO BACK. 😭\
-\
-SKisM and Trampa took to Instagram with a cryptic post captio](https://www.instagram.com/p/Dgs0FdrpQma/)
+TroyBoi drops 'Hear2Move Vol. 1' EP rooted in his signature left-field trap](https://edmtrain.com/news/troyboi-drops-hear2move-vol-1-ep-rooted-in-his-signature-left-field-trap-1039)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18095143676305800-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18123423701095347-small.webp)\
 \
-Your 2027 festival season just got a little easier. 👀\
-\
-By strategically planning your PTO around fe](https://www.instagram.com/p/DgwL7Y8JdGZ/)
+The end of an era. 💔 After 17 years of shaping music video culture and giving us some of the most i](https://www.instagram.com/reel/Dgz8-KXPyUf/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/712b862d-7698-493c-9b72-8884f806584d-small.webp?v=1)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7f345d5f-5847-456a-9617-9d6bb0465b61-small.webp?v=2)\
 \
-UX Arena to open in Tulum jungle on December 31 alongside Zamna's 10th anniversary season](https://edmtrain.com/news/ux-arena-to-open-in-tulum-jungle-on-december-31-alongside-zamnas-10th-anniversary-season-1033)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/cbc6e11a-b1d9-4bdb-a648-5e88ff43a3be-small.webp?v=1)\
-\
-Tiësto to headline the opening of United Heritage Hall in Austin](https://edmtrain.com/news/tiesto-to-headline-the-opening-of-united-heritage-hall-in-austin-1040)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18344429542273336-small.webp)\
-\
-Miami is not a real place…. 🫠 unkommonevents thisisframework](https://www.instagram.com/reel/DgsoeBXPCZ-/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18142318864643284-small.webp)\
-\
-The Forest is calling! 🌳 Electric Forest has officially unveiled its 2027 lineup featuring Martin G](https://www.instagram.com/p/Dgp_1rXJYoo/)
+Field Day returns on New Year's Day 2027 with Mall Grab, Major Lazer and more](https://edmtrain.com/news/field-day-returns-on-new-years-day-2027-with-mall-grab-major-lazer-and-more-1042)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/0c95c2ff-8c82-4740-9b7d-0260915ee8fd-small.webp?v=2)\
 \
 INTERVIEW: HNTR speaks at Seismic Dance Event 9.0 on finding his sound and creative evolution](https://edmtrain.com/news/interview-hntr-speaks-at-seismic-dance-event-9-0-on-finding-his-sound-and-creative-evolution-1035)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18126043846941632-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18017071676768968-small.webp)\
 \
-Welcome to the rock show 🤘🤘](https://www.instagram.com/reel/Dgp5z8QPA7X/)
+NEW MUSIC FRIDAY\
+12/11 \
+. \
+Comment ‘New Music’ or ‘NMF’ To Get The Playlists Sent To You!\
+. \
+1\. WAX](https://www.instagram.com/p/DgzwqUIJVab/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/cf44bf96-91ef-4eea-b871-490e06302b80-small.webp?v=1)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18120583079039167-small.webp)\
 \
-MAD DUBZ and Automhate reunite for new dubstep collaboration 'FELLOWSHIP'](https://edmtrain.com/news/mad-dubz-and-automhate-reunite-for-new-dubstep-collaboration-fellowship-1037)
+Ending the year with a little madness😈\
+Layton Giordani’s MADMINDS imprint closes out its breakout s](https://www.instagram.com/p/Dg08NFqk91l/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/cbc6e11a-b1d9-4bdb-a648-5e88ff43a3be-small.webp?v=1)\
+\
+Tiësto to headline the opening of United Heritage Hall in Austin](https://edmtrain.com/news/tiesto-to-headline-the-opening-of-united-heritage-hall-in-austin-1040)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18405213346200445-small.webp)\
+\
+History in the making. 🤯\
+\
+johnsummit is set to become just the sixth artist ever to headline multip](https://www.instagram.com/p/DgyM1YdCbbQ/)
 
 Close
 
@@ -3705,75 +3721,87 @@ PushTexts
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
+Added Carl Craig, J!MM
+
+today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
+
+Added HO HO HO! Big Pink..
+
+today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
 Added The Hellp, INFEKT, TDJ, noyse, DØMINA
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Boosie Badazz
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: ELEVATION, Movement Music Festival, Groove Cruise Miami 2028, Freaky Deaky New Orleans, Austin City Limits
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Movement Music Festival, Hippie Sabotage, Lil Texas, Silva Bumpa, Plural, Dilemma, Dastardly Kids, Tammy Lakkis, Fiesta House
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Switch Angel
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
 
 Added Festivals: Great South Bay, Borderland Festival, Winnipeg Folk Festival
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added underscores, Trixie Mattel, Bommer, BMG
 
-3d ago
+4d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Creed, Currents
 
-3d ago
+4d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Obi-Wan Shinobi, Club Rave
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: Hospitality On The Beach, Day Zero Tulum, THE GRID
 
-5d ago
+6d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added CCL, Fiesta House, NO SERVICE w/ Houseparty
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added All Time Low, BlaaqGold
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -3877,41 +3905,17 @@ Added Audiojack
 
 2w ago
 
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
-
-Added MontyCler
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
-
-Added Tribute to Queen and.., Tribute to Chris Cornell, Neo-Soul Favorites ft..., Tribute to Michael.., Tribute to Queen, Featuring Vivaldi's.., The Best of Hans Zimmer, Best of Joe Hisaishi, Tribute to Drake, Peaky Blinders
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
-
-Added Festivals: Igloofest Edmonton, Lookout Lounge at.., Zoolu, Trance Classics Vinyl.., Ultra Australia, Ultra Beach Gold Coast, Showcation, Operators Music Festival, Breakaway Michigan, Breakaway Mass, Breakaway Carolina, Breakaway Utah, Get Freaky
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
-
-Added Festivals: When We Were Young, Coca-Cola Sips & Sounds, Minnesota Country Club, Rise & Vibes Music.., Strange Creek Campout, Point Break Music..
-
-2w ago
-
 Top Michigan Members
 
 |     |     |     |
 | --- | --- | --- |
 | [1.](https://edmtrain.com/members/rlosey13) | [rlosey13](https://edmtrain.com/members/rlosey13) | [82,690](https://edmtrain.com/members/rlosey13) |
 | [2.](https://edmtrain.com/members/jack-peltz) | [jack-peltz](https://edmtrain.com/members/jack-peltz) | [62,645](https://edmtrain.com/members/jack-peltz) |
-| [3.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [34,800](https://edmtrain.com/members/funkmeup) |
+| [3.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [35,086](https://edmtrain.com/members/funkmeup) |
 | [4.](https://edmtrain.com/members/sectionchad) | [sectionchad](https://edmtrain.com/members/sectionchad) | [32,858](https://edmtrain.com/members/sectionchad) |
 | [5.](https://edmtrain.com/members/hydrastic) | [hydrastic](https://edmtrain.com/members/hydrastic) | [24,923](https://edmtrain.com/members/hydrastic) |
-| [6.](https://edmtrain.com/members/exodusenter) | [exodusenter](https://edmtrain.com/members/exodusenter) | [17,194](https://edmtrain.com/members/exodusenter) |
-| [7.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [14,192](https://edmtrain.com/members/itstucc) |
+| [6.](https://edmtrain.com/members/exodusenter) | [exodusenter](https://edmtrain.com/members/exodusenter) | [17,228](https://edmtrain.com/members/exodusenter) |
+| [7.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [14,195](https://edmtrain.com/members/itstucc) |
 | [8.](https://edmtrain.com/members/dddd) | [dddd](https://edmtrain.com/members/dddd) | [12,802](https://edmtrain.com/members/dddd) |
 | [9.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [11,208](https://edmtrain.com/members/basslineboston) |
 | [10.](https://edmtrain.com/members/bassfacecolle) | [bassfacecolle](https://edmtrain.com/members/bassfacecolle) | [10,009](https://edmtrain.com/members/bassfacecolle) |
@@ -3921,9 +3925,9 @@ Top Michigan Members
 | [14.](https://edmtrain.com/members/s0phf) | [s0phf](https://edmtrain.com/members/s0phf) | [7,100](https://edmtrain.com/members/s0phf) |
 | [15.](https://edmtrain.com/members/jbarrio11) | [jbarrio11](https://edmtrain.com/members/jbarrio11) | [6,907](https://edmtrain.com/members/jbarrio11) |
 | [16.](https://edmtrain.com/members/pojoe) | [pojoe](https://edmtrain.com/members/pojoe) | [5,903](https://edmtrain.com/members/pojoe) |
-| [17.](https://edmtrain.com/members/nikkienocturnal) | [nikkienocturnal](https://edmtrain.com/members/nikkienocturnal) | [5,658](https://edmtrain.com/members/nikkienocturnal) |
-| [18.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [5,492](https://edmtrain.com/members/rotisserie) |
-| [19.](https://edmtrain.com/members/hiatus) | [hiatus](https://edmtrain.com/members/hiatus) | [5,309](https://edmtrain.com/members/hiatus) |
+| [17.](https://edmtrain.com/members/nikkienocturnal) | [nikkienocturnal](https://edmtrain.com/members/nikkienocturnal) | [5,663](https://edmtrain.com/members/nikkienocturnal) |
+| [18.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [5,524](https://edmtrain.com/members/rotisserie) |
+| [19.](https://edmtrain.com/members/hiatus) | [hiatus](https://edmtrain.com/members/hiatus) | [5,315](https://edmtrain.com/members/hiatus) |
 | [20.](https://edmtrain.com/members/mikesummit) | [mikesummit](https://edmtrain.com/members/mikesummit) | [5,226](https://edmtrain.com/members/mikesummit) |
 | [21.](https://edmtrain.com/members/szhou22) | [szhou22](https://edmtrain.com/members/szhou22) | [4,933](https://edmtrain.com/members/szhou22) |
 | [22.](https://edmtrain.com/members/indigo) | [indigo](https://edmtrain.com/members/indigo) | [4,683](https://edmtrain.com/members/indigo) |
@@ -3935,106 +3939,106 @@ Top Members
 
 |     |     |     |
 | --- | --- | --- |
-| [1.](https://edmtrain.com/members/gio-dev) | [gio-dev](https://edmtrain.com/members/gio-dev) | [2,068,269](https://edmtrain.com/members/gio-dev) |
-| [2.](https://edmtrain.com/members/texasedmc) | [texasedmc](https://edmtrain.com/members/texasedmc) | [1,505,899](https://edmtrain.com/members/texasedmc) |
-| [3.](https://edmtrain.com/members/ravewavenyc) | [ravewavenyc](https://edmtrain.com/members/ravewavenyc) | [1,012,386](https://edmtrain.com/members/ravewavenyc) |
+| [1.](https://edmtrain.com/members/gio-dev) | [gio-dev](https://edmtrain.com/members/gio-dev) | [2,068,525](https://edmtrain.com/members/gio-dev) |
+| [2.](https://edmtrain.com/members/texasedmc) | [texasedmc](https://edmtrain.com/members/texasedmc) | [1,506,258](https://edmtrain.com/members/texasedmc) |
+| [3.](https://edmtrain.com/members/ravewavenyc) | [ravewavenyc](https://edmtrain.com/members/ravewavenyc) | [1,012,507](https://edmtrain.com/members/ravewavenyc) |
 | [4.](https://edmtrain.com/members/270yanks) | [270yanks](https://edmtrain.com/members/270yanks) | [996,852](https://edmtrain.com/members/270yanks) |
-| [5.](https://edmtrain.com/members/ditto) | [ditto](https://edmtrain.com/members/ditto) | [965,121](https://edmtrain.com/members/ditto) |
-| [6.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [783,896](https://edmtrain.com/members/funkmeup) |
+| [5.](https://edmtrain.com/members/ditto) | [ditto](https://edmtrain.com/members/ditto) | [965,169](https://edmtrain.com/members/ditto) |
+| [6.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [792,185](https://edmtrain.com/members/funkmeup) |
 | [7.](https://edmtrain.com/members/housecatnyc) | [housecatnyc](https://edmtrain.com/members/housecatnyc) | [674,177](https://edmtrain.com/members/housecatnyc) |
-| [8.](https://edmtrain.com/members/adoboraves) | [adoboraves](https://edmtrain.com/members/adoboraves) | [561,378](https://edmtrain.com/members/adoboraves) |
-| [9.](https://edmtrain.com/members/renz32) | [renz32](https://edmtrain.com/members/renz32) | [548,730](https://edmtrain.com/members/renz32) |
-| [10.](https://edmtrain.com/members/eppe-pen) | [eppe-pen](https://edmtrain.com/members/eppe-pen) | [530,600](https://edmtrain.com/members/eppe-pen) |
-| [11.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [503,664](https://edmtrain.com/members/itstucc) |
-| [12.](https://edmtrain.com/members/hannahrose) | [hannahrose](https://edmtrain.com/members/hannahrose) | [341,399](https://edmtrain.com/members/hannahrose) |
+| [8.](https://edmtrain.com/members/adoboraves) | [adoboraves](https://edmtrain.com/members/adoboraves) | [562,058](https://edmtrain.com/members/adoboraves) |
+| [9.](https://edmtrain.com/members/renz32) | [renz32](https://edmtrain.com/members/renz32) | [548,856](https://edmtrain.com/members/renz32) |
+| [10.](https://edmtrain.com/members/eppe-pen) | [eppe-pen](https://edmtrain.com/members/eppe-pen) | [530,772](https://edmtrain.com/members/eppe-pen) |
+| [11.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [503,911](https://edmtrain.com/members/itstucc) |
+| [12.](https://edmtrain.com/members/hannahrose) | [hannahrose](https://edmtrain.com/members/hannahrose) | [341,524](https://edmtrain.com/members/hannahrose) |
 | [13.](https://edmtrain.com/members/dj-oliver) | [dj-oliver](https://edmtrain.com/members/dj-oliver) | [318,046](https://edmtrain.com/members/dj-oliver) |
-| [14.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [315,756](https://edmtrain.com/members/rotisserie) |
-| [15.](https://edmtrain.com/members/topiarysound) | [topiarysound](https://edmtrain.com/members/topiarysound) | [310,359](https://edmtrain.com/members/topiarysound) |
+| [14.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [317,315](https://edmtrain.com/members/rotisserie) |
+| [15.](https://edmtrain.com/members/topiarysound) | [topiarysound](https://edmtrain.com/members/topiarysound) | [310,632](https://edmtrain.com/members/topiarysound) |
 | [16.](https://edmtrain.com/members/s0phf) | [s0phf](https://edmtrain.com/members/s0phf) | [305,374](https://edmtrain.com/members/s0phf) |
 | [17.](https://edmtrain.com/members/tauruspixie) | [tauruspixie](https://edmtrain.com/members/tauruspixie) | [277,819](https://edmtrain.com/members/tauruspixie) |
-| [18.](https://edmtrain.com/members/thisislorex) | [thisislorex](https://edmtrain.com/members/thisislorex) | [265,312](https://edmtrain.com/members/thisislorex) |
+| [18.](https://edmtrain.com/members/thisislorex) | [thisislorex](https://edmtrain.com/members/thisislorex) | [266,274](https://edmtrain.com/members/thisislorex) |
 | [19.](https://edmtrain.com/members/jbarrio11) | [jbarrio11](https://edmtrain.com/members/jbarrio11) | [245,335](https://edmtrain.com/members/jbarrio11) |
-| [20.](https://edmtrain.com/members/tannathost) | [tannathost](https://edmtrain.com/members/tannathost) | [219,322](https://edmtrain.com/members/tannathost) |
-| [21.](https://edmtrain.com/members/kittygarfunkle) | [kittygarfunkle](https://edmtrain.com/members/kittygarfunkle) | [216,920](https://edmtrain.com/members/kittygarfunkle) |
+| [20.](https://edmtrain.com/members/tannathost) | [tannathost](https://edmtrain.com/members/tannathost) | [219,747](https://edmtrain.com/members/tannathost) |
+| [21.](https://edmtrain.com/members/kittygarfunkle) | [kittygarfunkle](https://edmtrain.com/members/kittygarfunkle) | [217,029](https://edmtrain.com/members/kittygarfunkle) |
 | [22.](https://edmtrain.com/members/indigo) | [indigo](https://edmtrain.com/members/indigo) | [216,004](https://edmtrain.com/members/indigo) |
-| [23.](https://edmtrain.com/members/devinphilly) | [devinphilly](https://edmtrain.com/members/devinphilly) | [215,432](https://edmtrain.com/members/devinphilly) |
-| [24.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [209,299](https://edmtrain.com/members/basslineboston) |
-| [25.](https://edmtrain.com/members/johnnypopperss) | [johnnypopperss](https://edmtrain.com/members/johnnypopperss) | [195,987](https://edmtrain.com/members/johnnypopperss) |
-| [26.](https://edmtrain.com/members/akatlas) | [akatlas](https://edmtrain.com/members/akatlas) | [189,346](https://edmtrain.com/members/akatlas) |
+| [23.](https://edmtrain.com/members/devinphilly) | [devinphilly](https://edmtrain.com/members/devinphilly) | [215,448](https://edmtrain.com/members/devinphilly) |
+| [24.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [209,456](https://edmtrain.com/members/basslineboston) |
+| [25.](https://edmtrain.com/members/johnnypopperss) | [johnnypopperss](https://edmtrain.com/members/johnnypopperss) | [196,111](https://edmtrain.com/members/johnnypopperss) |
+| [26.](https://edmtrain.com/members/akatlas) | [akatlas](https://edmtrain.com/members/akatlas) | [189,358](https://edmtrain.com/members/akatlas) |
 | [27.](https://edmtrain.com/members/hughmungus) | [hughmungus](https://edmtrain.com/members/hughmungus) | [187,966](https://edmtrain.com/members/hughmungus) |
 | [28.](https://edmtrain.com/members/blnkcnvspres) | [blnkcnvspres](https://edmtrain.com/members/blnkcnvspres) | [168,382](https://edmtrain.com/members/blnkcnvspres) |
 | [29.](https://edmtrain.com/members/pojoe) | [pojoe](https://edmtrain.com/members/pojoe) | [159,661](https://edmtrain.com/members/pojoe) |
-| [30.](https://edmtrain.com/members/nextlvlevent) | [nextlvlevent](https://edmtrain.com/members/nextlvlevent) | [156,155](https://edmtrain.com/members/nextlvlevent) |
+| [30.](https://edmtrain.com/members/nextlvlevent) | [nextlvlevent](https://edmtrain.com/members/nextlvlevent) | [156,287](https://edmtrain.com/members/nextlvlevent) |
 | [31.](https://edmtrain.com/members/mikesummit) | [mikesummit](https://edmtrain.com/members/mikesummit) | [155,715](https://edmtrain.com/members/mikesummit) |
-| [32.](https://edmtrain.com/members/peterdimov) | [peterdimov](https://edmtrain.com/members/peterdimov) | [150,033](https://edmtrain.com/members/peterdimov) |
-| [33.](https://edmtrain.com/members/ikicksg) | [ikicksg](https://edmtrain.com/members/ikicksg) | [146,055](https://edmtrain.com/members/ikicksg) |
-| [34.](https://edmtrain.com/members/mamasan) | [mamasan](https://edmtrain.com/members/mamasan) | [140,617](https://edmtrain.com/members/mamasan) |
+| [32.](https://edmtrain.com/members/peterdimov) | [peterdimov](https://edmtrain.com/members/peterdimov) | [150,644](https://edmtrain.com/members/peterdimov) |
+| [33.](https://edmtrain.com/members/ikicksg) | [ikicksg](https://edmtrain.com/members/ikicksg) | [146,075](https://edmtrain.com/members/ikicksg) |
+| [34.](https://edmtrain.com/members/mamasan) | [mamasan](https://edmtrain.com/members/mamasan) | [140,739](https://edmtrain.com/members/mamasan) |
 | [35.](https://edmtrain.com/members/sarasbrodir) | [sarasbrodir](https://edmtrain.com/members/sarasbrodir) | [133,842](https://edmtrain.com/members/sarasbrodir) |
-| [36.](https://edmtrain.com/members/mat120) | [mat120](https://edmtrain.com/members/mat120) | [129,447](https://edmtrain.com/members/mat120) |
-| [37.](https://edmtrain.com/members/webelonghere) | [webelonghere](https://edmtrain.com/members/webelonghere) | [128,489](https://edmtrain.com/members/webelonghere) |
+| [36.](https://edmtrain.com/members/mat120) | [mat120](https://edmtrain.com/members/mat120) | [129,570](https://edmtrain.com/members/mat120) |
+| [37.](https://edmtrain.com/members/webelonghere) | [webelonghere](https://edmtrain.com/members/webelonghere) | [128,695](https://edmtrain.com/members/webelonghere) |
 | [38.](https://edmtrain.com/members/nichoffm) | [nichoffm](https://edmtrain.com/members/nichoffm) | [110,810](https://edmtrain.com/members/nichoffm) |
-| [39.](https://edmtrain.com/members/bozus) | [bozus](https://edmtrain.com/members/bozus) | [107,307](https://edmtrain.com/members/bozus) |
-| [40.](https://edmtrain.com/members/fullgrindtexas) | [fullgrindtexas](https://edmtrain.com/members/fullgrindtexas) | [105,942](https://edmtrain.com/members/fullgrindtexas) |
+| [39.](https://edmtrain.com/members/bozus) | [bozus](https://edmtrain.com/members/bozus) | [107,440](https://edmtrain.com/members/bozus) |
+| [40.](https://edmtrain.com/members/fullgrindtexas) | [fullgrindtexas](https://edmtrain.com/members/fullgrindtexas) | [106,028](https://edmtrain.com/members/fullgrindtexas) |
 | [41.](https://edmtrain.com/members/cicada) | [cicada](https://edmtrain.com/members/cicada) | [105,368](https://edmtrain.com/members/cicada) |
 | [42.](https://edmtrain.com/members/jdubs) | [jdubs](https://edmtrain.com/members/jdubs) | [103,903](https://edmtrain.com/members/jdubs) |
-| [43.](https://edmtrain.com/members/biglexthaplug) | [biglexthaplug](https://edmtrain.com/members/biglexthaplug) | [102,306](https://edmtrain.com/members/biglexthaplug) |
+| [43.](https://edmtrain.com/members/biglexthaplug) | [biglexthaplug](https://edmtrain.com/members/biglexthaplug) | [102,312](https://edmtrain.com/members/biglexthaplug) |
 | [44.](https://edmtrain.com/members/rlosey13) | [rlosey13](https://edmtrain.com/members/rlosey13) | [102,159](https://edmtrain.com/members/rlosey13) |
 | [45.](https://edmtrain.com/members/manman) | [manman](https://edmtrain.com/members/manman) | [98,989](https://edmtrain.com/members/manman) |
-| [46.](https://edmtrain.com/members/k-mart) | [k-mart](https://edmtrain.com/members/k-mart) | [96,360](https://edmtrain.com/members/k-mart) |
-| [47.](https://edmtrain.com/members/jessbob) | [jessbob](https://edmtrain.com/members/jessbob) | [85,308](https://edmtrain.com/members/jessbob) |
+| [46.](https://edmtrain.com/members/k-mart) | [k-mart](https://edmtrain.com/members/k-mart) | [96,365](https://edmtrain.com/members/k-mart) |
+| [47.](https://edmtrain.com/members/jessbob) | [jessbob](https://edmtrain.com/members/jessbob) | [85,547](https://edmtrain.com/members/jessbob) |
 | [48.](https://edmtrain.com/members/ian) | [ian](https://edmtrain.com/members/ian) | [80,022](https://edmtrain.com/members/ian) |
 | [49.](https://edmtrain.com/members/tyla) | [tyla](https://edmtrain.com/members/tyla) | [73,636](https://edmtrain.com/members/tyla) |
 | [50.](https://edmtrain.com/members/blindmaniacc) | [blindmaniacc](https://edmtrain.com/members/blindmaniacc) | [73,414](https://edmtrain.com/members/blindmaniacc) |
-| [51.](https://edmtrain.com/members/vibesense) | [vibesense](https://edmtrain.com/members/vibesense) | [71,350](https://edmtrain.com/members/vibesense) |
+| [51.](https://edmtrain.com/members/vibesense) | [vibesense](https://edmtrain.com/members/vibesense) | [71,419](https://edmtrain.com/members/vibesense) |
 | [52.](https://edmtrain.com/members/katiebass) | [katiebass](https://edmtrain.com/members/katiebass) | [68,450](https://edmtrain.com/members/katiebass) |
-| [53.](https://edmtrain.com/members/jammon) | [jammon](https://edmtrain.com/members/jammon) | [68,079](https://edmtrain.com/members/jammon) |
-| [54.](https://edmtrain.com/members/defiantpresents) | [defiantpresents](https://edmtrain.com/members/defiantpresents) | [67,656](https://edmtrain.com/members/defiantpresents) |
-| [55.](https://edmtrain.com/members/drdance) | [drdance](https://edmtrain.com/members/drdance) | [66,927](https://edmtrain.com/members/drdance) |
-| [56.](https://edmtrain.com/members/knyghts) | [knyghts](https://edmtrain.com/members/knyghts) | [66,549](https://edmtrain.com/members/knyghts) |
+| [53.](https://edmtrain.com/members/jammon) | [jammon](https://edmtrain.com/members/jammon) | [68,179](https://edmtrain.com/members/jammon) |
+| [54.](https://edmtrain.com/members/defiantpresents) | [defiantpresents](https://edmtrain.com/members/defiantpresents) | [67,730](https://edmtrain.com/members/defiantpresents) |
+| [55.](https://edmtrain.com/members/drdance) | [drdance](https://edmtrain.com/members/drdance) | [66,957](https://edmtrain.com/members/drdance) |
+| [56.](https://edmtrain.com/members/knyghts) | [knyghts](https://edmtrain.com/members/knyghts) | [66,619](https://edmtrain.com/members/knyghts) |
 | [57.](https://edmtrain.com/members/stephstarr) | [stephstarr](https://edmtrain.com/members/stephstarr) | [65,722](https://edmtrain.com/members/stephstarr) |
 | [58.](https://edmtrain.com/members/jack-peltz) | [jack-peltz](https://edmtrain.com/members/jack-peltz) | [62,948](https://edmtrain.com/members/jack-peltz) |
-| [59.](https://edmtrain.com/members/moeoeop) | [moeoeop](https://edmtrain.com/members/moeoeop) | [60,396](https://edmtrain.com/members/moeoeop) |
-| [60.](https://edmtrain.com/members/spaceyacht) | [spaceyacht](https://edmtrain.com/members/spaceyacht) | [60,119](https://edmtrain.com/members/spaceyacht) |
-| [61.](https://edmtrain.com/members/am215) | [am215](https://edmtrain.com/members/am215) | [59,895](https://edmtrain.com/members/am215) |
+| [59.](https://edmtrain.com/members/moeoeop) | [moeoeop](https://edmtrain.com/members/moeoeop) | [60,452](https://edmtrain.com/members/moeoeop) |
+| [60.](https://edmtrain.com/members/spaceyacht) | [spaceyacht](https://edmtrain.com/members/spaceyacht) | [60,123](https://edmtrain.com/members/spaceyacht) |
+| [61.](https://edmtrain.com/members/am215) | [am215](https://edmtrain.com/members/am215) | [60,030](https://edmtrain.com/members/am215) |
 | [62.](https://edmtrain.com/members/djlazarus) | [djlazarus](https://edmtrain.com/members/djlazarus) | [59,266](https://edmtrain.com/members/djlazarus) |
 | [63.](https://edmtrain.com/members/eastcoast-udm) | [eastcoast-udm](https://edmtrain.com/members/eastcoast-udm) | [57,638](https://edmtrain.com/members/eastcoast-udm) |
 | [64.](https://edmtrain.com/members/sacredhive) | [sacredhive](https://edmtrain.com/members/sacredhive) | [55,735](https://edmtrain.com/members/sacredhive) |
-| [65.](https://edmtrain.com/members/uepresents) | [uepresents](https://edmtrain.com/members/uepresents) | [52,887](https://edmtrain.com/members/uepresents) |
+| [65.](https://edmtrain.com/members/uepresents) | [uepresents](https://edmtrain.com/members/uepresents) | [52,904](https://edmtrain.com/members/uepresents) |
 | [66.](https://edmtrain.com/members/tropicalcharles) | [tropicalcharles](https://edmtrain.com/members/tropicalcharles) | [52,519](https://edmtrain.com/members/tropicalcharles) |
-| [67.](https://edmtrain.com/members/chrisandres23) | [chrisandres23](https://edmtrain.com/members/chrisandres23) | [52,296](https://edmtrain.com/members/chrisandres23) |
-| [68.](https://edmtrain.com/members/synovamusic) | [synovamusic](https://edmtrain.com/members/synovamusic) | [52,289](https://edmtrain.com/members/synovamusic) |
+| [67.](https://edmtrain.com/members/synovamusic) | [synovamusic](https://edmtrain.com/members/synovamusic) | [52,372](https://edmtrain.com/members/synovamusic) |
+| [68.](https://edmtrain.com/members/chrisandres23) | [chrisandres23](https://edmtrain.com/members/chrisandres23) | [52,296](https://edmtrain.com/members/chrisandres23) |
 | [69.](https://edmtrain.com/members/acg06c) | [acg06c](https://edmtrain.com/members/acg06c) | [52,180](https://edmtrain.com/members/acg06c) |
-| [70.](https://edmtrain.com/members/gorseevents420) | [gorseevents420](https://edmtrain.com/members/gorseevents420) | [52,105](https://edmtrain.com/members/gorseevents420) |
+| [70.](https://edmtrain.com/members/gorseevents420) | [gorseevents420](https://edmtrain.com/members/gorseevents420) | [52,130](https://edmtrain.com/members/gorseevents420) |
 | [71.](https://edmtrain.com/members/benzqoa) | [benzqoa](https://edmtrain.com/members/benzqoa) | [51,514](https://edmtrain.com/members/benzqoa) |
 | [72.](https://edmtrain.com/members/mordy311) | [mordy311](https://edmtrain.com/members/mordy311) | [51,133](https://edmtrain.com/members/mordy311) |
 | [73.](https://edmtrain.com/members/shibashan) | [shibashan](https://edmtrain.com/members/shibashan) | [50,617](https://edmtrain.com/members/shibashan) |
-| [74.](https://edmtrain.com/members/eddiewrg) | [eddiewrg](https://edmtrain.com/members/eddiewrg) | [49,957](https://edmtrain.com/members/eddiewrg) |
-| [75.](https://edmtrain.com/members/onlyoneantidote) | [onlyoneantidote](https://edmtrain.com/members/onlyoneantidote) | [49,754](https://edmtrain.com/members/onlyoneantidote) |
-| [76.](https://edmtrain.com/members/anakin) | [anakin](https://edmtrain.com/members/anakin) | [44,653](https://edmtrain.com/members/anakin) |
-| [77.](https://edmtrain.com/members/djchenofficial) | [djchenofficial](https://edmtrain.com/members/djchenofficial) | [43,737](https://edmtrain.com/members/djchenofficial) |
+| [74.](https://edmtrain.com/members/eddiewrg) | [eddiewrg](https://edmtrain.com/members/eddiewrg) | [50,005](https://edmtrain.com/members/eddiewrg) |
+| [75.](https://edmtrain.com/members/onlyoneantidote) | [onlyoneantidote](https://edmtrain.com/members/onlyoneantidote) | [49,836](https://edmtrain.com/members/onlyoneantidote) |
+| [76.](https://edmtrain.com/members/anakin) | [anakin](https://edmtrain.com/members/anakin) | [44,701](https://edmtrain.com/members/anakin) |
+| [77.](https://edmtrain.com/members/djchenofficial) | [djchenofficial](https://edmtrain.com/members/djchenofficial) | [43,740](https://edmtrain.com/members/djchenofficial) |
 | [78.](https://edmtrain.com/members/edmpunk) | [edmpunk](https://edmtrain.com/members/edmpunk) | [42,610](https://edmtrain.com/members/edmpunk) |
 | [79.](https://edmtrain.com/members/tlkeller) | [tlkeller](https://edmtrain.com/members/tlkeller) | [42,491](https://edmtrain.com/members/tlkeller) |
-| [80.](https://edmtrain.com/members/sick6) | [sick6](https://edmtrain.com/members/sick6) | [42,091](https://edmtrain.com/members/sick6) |
+| [80.](https://edmtrain.com/members/sick6) | [sick6](https://edmtrain.com/members/sick6) | [42,097](https://edmtrain.com/members/sick6) |
 | [81.](https://edmtrain.com/members/titobuddy) | [titobuddy](https://edmtrain.com/members/titobuddy) | [41,716](https://edmtrain.com/members/titobuddy) |
 | [82.](https://edmtrain.com/members/givethanksfest) | [givethanksfest](https://edmtrain.com/members/givethanksfest) | [41,249](https://edmtrain.com/members/givethanksfest) |
-| [83.](https://edmtrain.com/members/webermusic) | [webermusic](https://edmtrain.com/members/webermusic) | [41,104](https://edmtrain.com/members/webermusic) |
+| [83.](https://edmtrain.com/members/webermusic) | [webermusic](https://edmtrain.com/members/webermusic) | [41,111](https://edmtrain.com/members/webermusic) |
 | [84.](https://edmtrain.com/members/dustingaronzik) | [dustingaronzik](https://edmtrain.com/members/dustingaronzik) | [40,630](https://edmtrain.com/members/dustingaronzik) |
 | [85.](https://edmtrain.com/members/atxlimodriver) | [atxlimodriver](https://edmtrain.com/members/atxlimodriver) | [40,607](https://edmtrain.com/members/atxlimodriver) |
 | [86.](https://edmtrain.com/members/lri) | [lri](https://edmtrain.com/members/lri) | [39,432](https://edmtrain.com/members/lri) |
-| [87.](https://edmtrain.com/members/lift4lfepatriot) | [lift4lfepatriot](https://edmtrain.com/members/lift4lfepatriot) | [39,009](https://edmtrain.com/members/lift4lfepatriot) |
-| [88.](https://edmtrain.com/members/gfin) | [gfin](https://edmtrain.com/members/gfin) | [38,996](https://edmtrain.com/members/gfin) |
+| [87.](https://edmtrain.com/members/gfin) | [gfin](https://edmtrain.com/members/gfin) | [39,075](https://edmtrain.com/members/gfin) |
+| [88.](https://edmtrain.com/members/lift4lfepatriot) | [lift4lfepatriot](https://edmtrain.com/members/lift4lfepatriot) | [39,009](https://edmtrain.com/members/lift4lfepatriot) |
 | [89.](https://edmtrain.com/members/yekcolb) | [yekcolb](https://edmtrain.com/members/yekcolb) | [38,916](https://edmtrain.com/members/yekcolb) |
 | [90.](https://edmtrain.com/members/necolie) | [necolie](https://edmtrain.com/members/necolie) | [38,850](https://edmtrain.com/members/necolie) |
 | [91.](https://edmtrain.com/members/lazertaco45) | [lazertaco45](https://edmtrain.com/members/lazertaco45) | [38,527](https://edmtrain.com/members/lazertaco45) |
 | [92.](https://edmtrain.com/members/xzacklypromos) | [xzacklypromos](https://edmtrain.com/members/xzacklypromos) | [38,396](https://edmtrain.com/members/xzacklypromos) |
-| [93.](https://edmtrain.com/members/changeover) | [changeover](https://edmtrain.com/members/changeover) | [38,024](https://edmtrain.com/members/changeover) |
-| [94.](https://edmtrain.com/members/arshia3112) | [arshia3112](https://edmtrain.com/members/arshia3112) | [38,010](https://edmtrain.com/members/arshia3112) |
+| [93.](https://edmtrain.com/members/arshia3112) | [arshia3112](https://edmtrain.com/members/arshia3112) | [38,049](https://edmtrain.com/members/arshia3112) |
+| [94.](https://edmtrain.com/members/changeover) | [changeover](https://edmtrain.com/members/changeover) | [38,024](https://edmtrain.com/members/changeover) |
 | [95.](https://edmtrain.com/members/mft) | [mft](https://edmtrain.com/members/mft) | [37,765](https://edmtrain.com/members/mft) |
-| [96.](https://edmtrain.com/members/antrex101) | [antrex101](https://edmtrain.com/members/antrex101) | [35,129](https://edmtrain.com/members/antrex101) |
+| [96.](https://edmtrain.com/members/antrex101) | [antrex101](https://edmtrain.com/members/antrex101) | [35,132](https://edmtrain.com/members/antrex101) |
 | [97.](https://edmtrain.com/members/technosloot) | [technosloot](https://edmtrain.com/members/technosloot) | [34,944](https://edmtrain.com/members/technosloot) |
 | [98.](https://edmtrain.com/members/theedmnotify) | [theedmnotify](https://edmtrain.com/members/theedmnotify) | [34,295](https://edmtrain.com/members/theedmnotify) |
-| [99.](https://edmtrain.com/members/bsplatbassbean) | [bsplatbassbean](https://edmtrain.com/members/bsplatbassbean) | [33,888](https://edmtrain.com/members/bsplatbassbean) |
-| [100.](https://edmtrain.com/members/bladerave) | [bladerave](https://edmtrain.com/members/bladerave) | [33,522](https://edmtrain.com/members/bladerave) |
+| [99.](https://edmtrain.com/members/bsplatbassbean) | [bsplatbassbean](https://edmtrain.com/members/bsplatbassbean) | [33,896](https://edmtrain.com/members/bsplatbassbean) |
+| [100.](https://edmtrain.com/members/bladerave) | [bladerave](https://edmtrain.com/members/bladerave) | [33,584](https://edmtrain.com/members/bladerave) |
 
 [|     |     |\
 | --- | --- |\
@@ -4048,14 +4052,14 @@ Top Michigan Members
 | --- | --- | --- |
 | [1.](https://edmtrain.com/members/rlosey13) | [rlosey13](https://edmtrain.com/members/rlosey13) | [82,690](https://edmtrain.com/members/rlosey13) |
 | [2.](https://edmtrain.com/members/jack-peltz) | [jack-peltz](https://edmtrain.com/members/jack-peltz) | [62,645](https://edmtrain.com/members/jack-peltz) |
-| [3.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [34,800](https://edmtrain.com/members/funkmeup) |
+| [3.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [35,086](https://edmtrain.com/members/funkmeup) |
 | [4.](https://edmtrain.com/members/sectionchad) | [sectionchad](https://edmtrain.com/members/sectionchad) | [32,858](https://edmtrain.com/members/sectionchad) |
 | [5.](https://edmtrain.com/members/hydrastic) | [hydrastic](https://edmtrain.com/members/hydrastic) | [24,923](https://edmtrain.com/members/hydrastic) |
 
 |     |     |     |
 | --- | --- | --- |
-| [6.](https://edmtrain.com/members/exodusenter) | [exodusenter](https://edmtrain.com/members/exodusenter) | [17,194](https://edmtrain.com/members/exodusenter) |
-| [7.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [14,192](https://edmtrain.com/members/itstucc) |
+| [6.](https://edmtrain.com/members/exodusenter) | [exodusenter](https://edmtrain.com/members/exodusenter) | [17,228](https://edmtrain.com/members/exodusenter) |
+| [7.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [14,195](https://edmtrain.com/members/itstucc) |
 | [8.](https://edmtrain.com/members/dddd) | [dddd](https://edmtrain.com/members/dddd) | [12,802](https://edmtrain.com/members/dddd) |
 | [9.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [11,208](https://edmtrain.com/members/basslineboston) |
 | [10.](https://edmtrain.com/members/bassfacecolle) | [bassfacecolle](https://edmtrain.com/members/bassfacecolle) | [10,009](https://edmtrain.com/members/bassfacecolle) |
@@ -4071,9 +4075,9 @@ Top Michigan Members
 |     |     |     |
 | --- | --- | --- |
 | [16.](https://edmtrain.com/members/pojoe) | [pojoe](https://edmtrain.com/members/pojoe) | [5,903](https://edmtrain.com/members/pojoe) |
-| [17.](https://edmtrain.com/members/nikkienocturnal) | [nikkienocturnal](https://edmtrain.com/members/nikkienocturnal) | [5,658](https://edmtrain.com/members/nikkienocturnal) |
-| [18.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [5,492](https://edmtrain.com/members/rotisserie) |
-| [19.](https://edmtrain.com/members/hiatus) | [hiatus](https://edmtrain.com/members/hiatus) | [5,309](https://edmtrain.com/members/hiatus) |
+| [17.](https://edmtrain.com/members/nikkienocturnal) | [nikkienocturnal](https://edmtrain.com/members/nikkienocturnal) | [5,663](https://edmtrain.com/members/nikkienocturnal) |
+| [18.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [5,524](https://edmtrain.com/members/rotisserie) |
+| [19.](https://edmtrain.com/members/hiatus) | [hiatus](https://edmtrain.com/members/hiatus) | [5,315](https://edmtrain.com/members/hiatus) |
 | [20.](https://edmtrain.com/members/mikesummit) | [mikesummit](https://edmtrain.com/members/mikesummit) | [5,226](https://edmtrain.com/members/mikesummit) |
 
 |     |     |     |
@@ -4088,145 +4092,145 @@ Top Members
 
 |     |     |     |
 | --- | --- | --- |
-| [1.](https://edmtrain.com/members/gio-dev) | [gio-dev](https://edmtrain.com/members/gio-dev) | [2,068,269](https://edmtrain.com/members/gio-dev) |
-| [2.](https://edmtrain.com/members/texasedmc) | [texasedmc](https://edmtrain.com/members/texasedmc) | [1,505,899](https://edmtrain.com/members/texasedmc) |
-| [3.](https://edmtrain.com/members/ravewavenyc) | [ravewavenyc](https://edmtrain.com/members/ravewavenyc) | [1,012,386](https://edmtrain.com/members/ravewavenyc) |
+| [1.](https://edmtrain.com/members/gio-dev) | [gio-dev](https://edmtrain.com/members/gio-dev) | [2,068,525](https://edmtrain.com/members/gio-dev) |
+| [2.](https://edmtrain.com/members/texasedmc) | [texasedmc](https://edmtrain.com/members/texasedmc) | [1,506,258](https://edmtrain.com/members/texasedmc) |
+| [3.](https://edmtrain.com/members/ravewavenyc) | [ravewavenyc](https://edmtrain.com/members/ravewavenyc) | [1,012,507](https://edmtrain.com/members/ravewavenyc) |
 | [4.](https://edmtrain.com/members/270yanks) | [270yanks](https://edmtrain.com/members/270yanks) | [996,852](https://edmtrain.com/members/270yanks) |
-| [5.](https://edmtrain.com/members/ditto) | [ditto](https://edmtrain.com/members/ditto) | [965,121](https://edmtrain.com/members/ditto) |
+| [5.](https://edmtrain.com/members/ditto) | [ditto](https://edmtrain.com/members/ditto) | [965,169](https://edmtrain.com/members/ditto) |
 
 |     |     |     |
 | --- | --- | --- |
-| [6.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [783,896](https://edmtrain.com/members/funkmeup) |
+| [6.](https://edmtrain.com/members/funkmeup) | [funkmeup](https://edmtrain.com/members/funkmeup) | [792,185](https://edmtrain.com/members/funkmeup) |
 | [7.](https://edmtrain.com/members/housecatnyc) | [housecatnyc](https://edmtrain.com/members/housecatnyc) | [674,177](https://edmtrain.com/members/housecatnyc) |
-| [8.](https://edmtrain.com/members/adoboraves) | [adoboraves](https://edmtrain.com/members/adoboraves) | [561,378](https://edmtrain.com/members/adoboraves) |
-| [9.](https://edmtrain.com/members/renz32) | [renz32](https://edmtrain.com/members/renz32) | [548,730](https://edmtrain.com/members/renz32) |
-| [10.](https://edmtrain.com/members/eppe-pen) | [eppe-pen](https://edmtrain.com/members/eppe-pen) | [530,600](https://edmtrain.com/members/eppe-pen) |
+| [8.](https://edmtrain.com/members/adoboraves) | [adoboraves](https://edmtrain.com/members/adoboraves) | [562,058](https://edmtrain.com/members/adoboraves) |
+| [9.](https://edmtrain.com/members/renz32) | [renz32](https://edmtrain.com/members/renz32) | [548,856](https://edmtrain.com/members/renz32) |
+| [10.](https://edmtrain.com/members/eppe-pen) | [eppe-pen](https://edmtrain.com/members/eppe-pen) | [530,772](https://edmtrain.com/members/eppe-pen) |
 
 |     |     |     |
 | --- | --- | --- |
-| [11.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [503,664](https://edmtrain.com/members/itstucc) |
-| [12.](https://edmtrain.com/members/hannahrose) | [hannahrose](https://edmtrain.com/members/hannahrose) | [341,399](https://edmtrain.com/members/hannahrose) |
+| [11.](https://edmtrain.com/members/itstucc) | [itstucc](https://edmtrain.com/members/itstucc) | [503,911](https://edmtrain.com/members/itstucc) |
+| [12.](https://edmtrain.com/members/hannahrose) | [hannahrose](https://edmtrain.com/members/hannahrose) | [341,524](https://edmtrain.com/members/hannahrose) |
 | [13.](https://edmtrain.com/members/dj-oliver) | [dj-oliver](https://edmtrain.com/members/dj-oliver) | [318,046](https://edmtrain.com/members/dj-oliver) |
-| [14.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [315,756](https://edmtrain.com/members/rotisserie) |
-| [15.](https://edmtrain.com/members/topiarysound) | [topiarysound](https://edmtrain.com/members/topiarysound) | [310,359](https://edmtrain.com/members/topiarysound) |
+| [14.](https://edmtrain.com/members/rotisserie) | [rotisserie](https://edmtrain.com/members/rotisserie) | [317,315](https://edmtrain.com/members/rotisserie) |
+| [15.](https://edmtrain.com/members/topiarysound) | [topiarysound](https://edmtrain.com/members/topiarysound) | [310,632](https://edmtrain.com/members/topiarysound) |
 
 |     |     |     |
 | --- | --- | --- |
 | [16.](https://edmtrain.com/members/s0phf) | [s0phf](https://edmtrain.com/members/s0phf) | [305,374](https://edmtrain.com/members/s0phf) |
 | [17.](https://edmtrain.com/members/tauruspixie) | [tauruspixie](https://edmtrain.com/members/tauruspixie) | [277,819](https://edmtrain.com/members/tauruspixie) |
-| [18.](https://edmtrain.com/members/thisislorex) | [thisislorex](https://edmtrain.com/members/thisislorex) | [265,312](https://edmtrain.com/members/thisislorex) |
+| [18.](https://edmtrain.com/members/thisislorex) | [thisislorex](https://edmtrain.com/members/thisislorex) | [266,274](https://edmtrain.com/members/thisislorex) |
 | [19.](https://edmtrain.com/members/jbarrio11) | [jbarrio11](https://edmtrain.com/members/jbarrio11) | [245,335](https://edmtrain.com/members/jbarrio11) |
-| [20.](https://edmtrain.com/members/tannathost) | [tannathost](https://edmtrain.com/members/tannathost) | [219,322](https://edmtrain.com/members/tannathost) |
+| [20.](https://edmtrain.com/members/tannathost) | [tannathost](https://edmtrain.com/members/tannathost) | [219,747](https://edmtrain.com/members/tannathost) |
 
 |     |     |     |
 | --- | --- | --- |
-| [21.](https://edmtrain.com/members/kittygarfunkle) | [kittygarfunkle](https://edmtrain.com/members/kittygarfunkle) | [216,920](https://edmtrain.com/members/kittygarfunkle) |
+| [21.](https://edmtrain.com/members/kittygarfunkle) | [kittygarfunkle](https://edmtrain.com/members/kittygarfunkle) | [217,029](https://edmtrain.com/members/kittygarfunkle) |
 | [22.](https://edmtrain.com/members/indigo) | [indigo](https://edmtrain.com/members/indigo) | [216,004](https://edmtrain.com/members/indigo) |
-| [23.](https://edmtrain.com/members/devinphilly) | [devinphilly](https://edmtrain.com/members/devinphilly) | [215,432](https://edmtrain.com/members/devinphilly) |
-| [24.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [209,299](https://edmtrain.com/members/basslineboston) |
-| [25.](https://edmtrain.com/members/johnnypopperss) | [johnnypopperss](https://edmtrain.com/members/johnnypopperss) | [195,987](https://edmtrain.com/members/johnnypopperss) |
+| [23.](https://edmtrain.com/members/devinphilly) | [devinphilly](https://edmtrain.com/members/devinphilly) | [215,448](https://edmtrain.com/members/devinphilly) |
+| [24.](https://edmtrain.com/members/basslineboston) | [basslineboston](https://edmtrain.com/members/basslineboston) | [209,456](https://edmtrain.com/members/basslineboston) |
+| [25.](https://edmtrain.com/members/johnnypopperss) | [johnnypopperss](https://edmtrain.com/members/johnnypopperss) | [196,111](https://edmtrain.com/members/johnnypopperss) |
 
 |     |     |     |
 | --- | --- | --- |
-| [26.](https://edmtrain.com/members/akatlas) | [akatlas](https://edmtrain.com/members/akatlas) | [189,346](https://edmtrain.com/members/akatlas) |
+| [26.](https://edmtrain.com/members/akatlas) | [akatlas](https://edmtrain.com/members/akatlas) | [189,358](https://edmtrain.com/members/akatlas) |
 | [27.](https://edmtrain.com/members/hughmungus) | [hughmungus](https://edmtrain.com/members/hughmungus) | [187,966](https://edmtrain.com/members/hughmungus) |
 | [28.](https://edmtrain.com/members/blnkcnvspres) | [blnkcnvspres](https://edmtrain.com/members/blnkcnvspres) | [168,382](https://edmtrain.com/members/blnkcnvspres) |
 | [29.](https://edmtrain.com/members/pojoe) | [pojoe](https://edmtrain.com/members/pojoe) | [159,661](https://edmtrain.com/members/pojoe) |
-| [30.](https://edmtrain.com/members/nextlvlevent) | [nextlvlevent](https://edmtrain.com/members/nextlvlevent) | [156,155](https://edmtrain.com/members/nextlvlevent) |
+| [30.](https://edmtrain.com/members/nextlvlevent) | [nextlvlevent](https://edmtrain.com/members/nextlvlevent) | [156,287](https://edmtrain.com/members/nextlvlevent) |
 
 |     |     |     |
 | --- | --- | --- |
 | [31.](https://edmtrain.com/members/mikesummit) | [mikesummit](https://edmtrain.com/members/mikesummit) | [155,715](https://edmtrain.com/members/mikesummit) |
-| [32.](https://edmtrain.com/members/peterdimov) | [peterdimov](https://edmtrain.com/members/peterdimov) | [150,033](https://edmtrain.com/members/peterdimov) |
-| [33.](https://edmtrain.com/members/ikicksg) | [ikicksg](https://edmtrain.com/members/ikicksg) | [146,055](https://edmtrain.com/members/ikicksg) |
-| [34.](https://edmtrain.com/members/mamasan) | [mamasan](https://edmtrain.com/members/mamasan) | [140,617](https://edmtrain.com/members/mamasan) |
+| [32.](https://edmtrain.com/members/peterdimov) | [peterdimov](https://edmtrain.com/members/peterdimov) | [150,644](https://edmtrain.com/members/peterdimov) |
+| [33.](https://edmtrain.com/members/ikicksg) | [ikicksg](https://edmtrain.com/members/ikicksg) | [146,075](https://edmtrain.com/members/ikicksg) |
+| [34.](https://edmtrain.com/members/mamasan) | [mamasan](https://edmtrain.com/members/mamasan) | [140,739](https://edmtrain.com/members/mamasan) |
 | [35.](https://edmtrain.com/members/sarasbrodir) | [sarasbrodir](https://edmtrain.com/members/sarasbrodir) | [133,842](https://edmtrain.com/members/sarasbrodir) |
 
 |     |     |     |
 | --- | --- | --- |
-| [36.](https://edmtrain.com/members/mat120) | [mat120](https://edmtrain.com/members/mat120) | [129,447](https://edmtrain.com/members/mat120) |
-| [37.](https://edmtrain.com/members/webelonghere) | [webelonghere](https://edmtrain.com/members/webelonghere) | [128,489](https://edmtrain.com/members/webelonghere) |
+| [36.](https://edmtrain.com/members/mat120) | [mat120](https://edmtrain.com/members/mat120) | [129,570](https://edmtrain.com/members/mat120) |
+| [37.](https://edmtrain.com/members/webelonghere) | [webelonghere](https://edmtrain.com/members/webelonghere) | [128,695](https://edmtrain.com/members/webelonghere) |
 | [38.](https://edmtrain.com/members/nichoffm) | [nichoffm](https://edmtrain.com/members/nichoffm) | [110,810](https://edmtrain.com/members/nichoffm) |
-| [39.](https://edmtrain.com/members/bozus) | [bozus](https://edmtrain.com/members/bozus) | [107,307](https://edmtrain.com/members/bozus) |
-| [40.](https://edmtrain.com/members/fullgrindtexas) | [fullgrindtexas](https://edmtrain.com/members/fullgrindtexas) | [105,942](https://edmtrain.com/members/fullgrindtexas) |
+| [39.](https://edmtrain.com/members/bozus) | [bozus](https://edmtrain.com/members/bozus) | [107,440](https://edmtrain.com/members/bozus) |
+| [40.](https://edmtrain.com/members/fullgrindtexas) | [fullgrindtexas](https://edmtrain.com/members/fullgrindtexas) | [106,028](https://edmtrain.com/members/fullgrindtexas) |
 
 |     |     |     |
 | --- | --- | --- |
 | [41.](https://edmtrain.com/members/cicada) | [cicada](https://edmtrain.com/members/cicada) | [105,368](https://edmtrain.com/members/cicada) |
 | [42.](https://edmtrain.com/members/jdubs) | [jdubs](https://edmtrain.com/members/jdubs) | [103,903](https://edmtrain.com/members/jdubs) |
-| [43.](https://edmtrain.com/members/biglexthaplug) | [biglexthaplug](https://edmtrain.com/members/biglexthaplug) | [102,306](https://edmtrain.com/members/biglexthaplug) |
+| [43.](https://edmtrain.com/members/biglexthaplug) | [biglexthaplug](https://edmtrain.com/members/biglexthaplug) | [102,312](https://edmtrain.com/members/biglexthaplug) |
 | [44.](https://edmtrain.com/members/rlosey13) | [rlosey13](https://edmtrain.com/members/rlosey13) | [102,159](https://edmtrain.com/members/rlosey13) |
 | [45.](https://edmtrain.com/members/manman) | [manman](https://edmtrain.com/members/manman) | [98,989](https://edmtrain.com/members/manman) |
 
 |     |     |     |
 | --- | --- | --- |
-| [46.](https://edmtrain.com/members/k-mart) | [k-mart](https://edmtrain.com/members/k-mart) | [96,360](https://edmtrain.com/members/k-mart) |
-| [47.](https://edmtrain.com/members/jessbob) | [jessbob](https://edmtrain.com/members/jessbob) | [85,308](https://edmtrain.com/members/jessbob) |
+| [46.](https://edmtrain.com/members/k-mart) | [k-mart](https://edmtrain.com/members/k-mart) | [96,365](https://edmtrain.com/members/k-mart) |
+| [47.](https://edmtrain.com/members/jessbob) | [jessbob](https://edmtrain.com/members/jessbob) | [85,547](https://edmtrain.com/members/jessbob) |
 | [48.](https://edmtrain.com/members/ian) | [ian](https://edmtrain.com/members/ian) | [80,022](https://edmtrain.com/members/ian) |
 | [49.](https://edmtrain.com/members/tyla) | [tyla](https://edmtrain.com/members/tyla) | [73,636](https://edmtrain.com/members/tyla) |
 | [50.](https://edmtrain.com/members/blindmaniacc) | [blindmaniacc](https://edmtrain.com/members/blindmaniacc) | [73,414](https://edmtrain.com/members/blindmaniacc) |
 
 |     |     |     |
 | --- | --- | --- |
-| [51.](https://edmtrain.com/members/vibesense) | [vibesense](https://edmtrain.com/members/vibesense) | [71,350](https://edmtrain.com/members/vibesense) |
+| [51.](https://edmtrain.com/members/vibesense) | [vibesense](https://edmtrain.com/members/vibesense) | [71,419](https://edmtrain.com/members/vibesense) |
 | [52.](https://edmtrain.com/members/katiebass) | [katiebass](https://edmtrain.com/members/katiebass) | [68,450](https://edmtrain.com/members/katiebass) |
-| [53.](https://edmtrain.com/members/jammon) | [jammon](https://edmtrain.com/members/jammon) | [68,079](https://edmtrain.com/members/jammon) |
-| [54.](https://edmtrain.com/members/defiantpresents) | [defiantpresents](https://edmtrain.com/members/defiantpresents) | [67,656](https://edmtrain.com/members/defiantpresents) |
-| [55.](https://edmtrain.com/members/drdance) | [drdance](https://edmtrain.com/members/drdance) | [66,927](https://edmtrain.com/members/drdance) |
+| [53.](https://edmtrain.com/members/jammon) | [jammon](https://edmtrain.com/members/jammon) | [68,179](https://edmtrain.com/members/jammon) |
+| [54.](https://edmtrain.com/members/defiantpresents) | [defiantpresents](https://edmtrain.com/members/defiantpresents) | [67,730](https://edmtrain.com/members/defiantpresents) |
+| [55.](https://edmtrain.com/members/drdance) | [drdance](https://edmtrain.com/members/drdance) | [66,957](https://edmtrain.com/members/drdance) |
 
 |     |     |     |
 | --- | --- | --- |
-| [56.](https://edmtrain.com/members/knyghts) | [knyghts](https://edmtrain.com/members/knyghts) | [66,549](https://edmtrain.com/members/knyghts) |
+| [56.](https://edmtrain.com/members/knyghts) | [knyghts](https://edmtrain.com/members/knyghts) | [66,619](https://edmtrain.com/members/knyghts) |
 | [57.](https://edmtrain.com/members/stephstarr) | [stephstarr](https://edmtrain.com/members/stephstarr) | [65,722](https://edmtrain.com/members/stephstarr) |
 | [58.](https://edmtrain.com/members/jack-peltz) | [jack-peltz](https://edmtrain.com/members/jack-peltz) | [62,948](https://edmtrain.com/members/jack-peltz) |
-| [59.](https://edmtrain.com/members/moeoeop) | [moeoeop](https://edmtrain.com/members/moeoeop) | [60,396](https://edmtrain.com/members/moeoeop) |
-| [60.](https://edmtrain.com/members/spaceyacht) | [spaceyacht](https://edmtrain.com/members/spaceyacht) | [60,119](https://edmtrain.com/members/spaceyacht) |
+| [59.](https://edmtrain.com/members/moeoeop) | [moeoeop](https://edmtrain.com/members/moeoeop) | [60,452](https://edmtrain.com/members/moeoeop) |
+| [60.](https://edmtrain.com/members/spaceyacht) | [spaceyacht](https://edmtrain.com/members/spaceyacht) | [60,123](https://edmtrain.com/members/spaceyacht) |
 
 |     |     |     |
 | --- | --- | --- |
-| [61.](https://edmtrain.com/members/am215) | [am215](https://edmtrain.com/members/am215) | [59,895](https://edmtrain.com/members/am215) |
+| [61.](https://edmtrain.com/members/am215) | [am215](https://edmtrain.com/members/am215) | [60,030](https://edmtrain.com/members/am215) |
 | [62.](https://edmtrain.com/members/djlazarus) | [djlazarus](https://edmtrain.com/members/djlazarus) | [59,266](https://edmtrain.com/members/djlazarus) |
 | [63.](https://edmtrain.com/members/eastcoast-udm) | [eastcoast-udm](https://edmtrain.com/members/eastcoast-udm) | [57,638](https://edmtrain.com/members/eastcoast-udm) |
 | [64.](https://edmtrain.com/members/sacredhive) | [sacredhive](https://edmtrain.com/members/sacredhive) | [55,735](https://edmtrain.com/members/sacredhive) |
-| [65.](https://edmtrain.com/members/uepresents) | [uepresents](https://edmtrain.com/members/uepresents) | [52,887](https://edmtrain.com/members/uepresents) |
+| [65.](https://edmtrain.com/members/uepresents) | [uepresents](https://edmtrain.com/members/uepresents) | [52,904](https://edmtrain.com/members/uepresents) |
 
 |     |     |     |
 | --- | --- | --- |
 | [66.](https://edmtrain.com/members/tropicalcharles) | [tropicalcharles](https://edmtrain.com/members/tropicalcharles) | [52,519](https://edmtrain.com/members/tropicalcharles) |
-| [67.](https://edmtrain.com/members/chrisandres23) | [chrisandres23](https://edmtrain.com/members/chrisandres23) | [52,296](https://edmtrain.com/members/chrisandres23) |
-| [68.](https://edmtrain.com/members/synovamusic) | [synovamusic](https://edmtrain.com/members/synovamusic) | [52,289](https://edmtrain.com/members/synovamusic) |
+| [67.](https://edmtrain.com/members/synovamusic) | [synovamusic](https://edmtrain.com/members/synovamusic) | [52,372](https://edmtrain.com/members/synovamusic) |
+| [68.](https://edmtrain.com/members/chrisandres23) | [chrisandres23](https://edmtrain.com/members/chrisandres23) | [52,296](https://edmtrain.com/members/chrisandres23) |
 | [69.](https://edmtrain.com/members/acg06c) | [acg06c](https://edmtrain.com/members/acg06c) | [52,180](https://edmtrain.com/members/acg06c) |
-| [70.](https://edmtrain.com/members/gorseevents420) | [gorseevents420](https://edmtrain.com/members/gorseevents420) | [52,105](https://edmtrain.com/members/gorseevents420) |
+| [70.](https://edmtrain.com/members/gorseevents420) | [gorseevents420](https://edmtrain.com/members/gorseevents420) | [52,130](https://edmtrain.com/members/gorseevents420) |
 
 |     |     |     |
 | --- | --- | --- |
 | [71.](https://edmtrain.com/members/benzqoa) | [benzqoa](https://edmtrain.com/members/benzqoa) | [51,514](https://edmtrain.com/members/benzqoa) |
 | [72.](https://edmtrain.com/members/mordy311) | [mordy311](https://edmtrain.com/members/mordy311) | [51,133](https://edmtrain.com/members/mordy311) |
 | [73.](https://edmtrain.com/members/shibashan) | [shibashan](https://edmtrain.com/members/shibashan) | [50,617](https://edmtrain.com/members/shibashan) |
-| [74.](https://edmtrain.com/members/eddiewrg) | [eddiewrg](https://edmtrain.com/members/eddiewrg) | [49,957](https://edmtrain.com/members/eddiewrg) |
-| [75.](https://edmtrain.com/members/onlyoneantidote) | [onlyoneantidote](https://edmtrain.com/members/onlyoneantidote) | [49,754](https://edmtrain.com/members/onlyoneantidote) |
+| [74.](https://edmtrain.com/members/eddiewrg) | [eddiewrg](https://edmtrain.com/members/eddiewrg) | [50,005](https://edmtrain.com/members/eddiewrg) |
+| [75.](https://edmtrain.com/members/onlyoneantidote) | [onlyoneantidote](https://edmtrain.com/members/onlyoneantidote) | [49,836](https://edmtrain.com/members/onlyoneantidote) |
 
 |     |     |     |
 | --- | --- | --- |
-| [76.](https://edmtrain.com/members/anakin) | [anakin](https://edmtrain.com/members/anakin) | [44,653](https://edmtrain.com/members/anakin) |
-| [77.](https://edmtrain.com/members/djchenofficial) | [djchenofficial](https://edmtrain.com/members/djchenofficial) | [43,737](https://edmtrain.com/members/djchenofficial) |
+| [76.](https://edmtrain.com/members/anakin) | [anakin](https://edmtrain.com/members/anakin) | [44,701](https://edmtrain.com/members/anakin) |
+| [77.](https://edmtrain.com/members/djchenofficial) | [djchenofficial](https://edmtrain.com/members/djchenofficial) | [43,740](https://edmtrain.com/members/djchenofficial) |
 | [78.](https://edmtrain.com/members/edmpunk) | [edmpunk](https://edmtrain.com/members/edmpunk) | [42,610](https://edmtrain.com/members/edmpunk) |
 | [79.](https://edmtrain.com/members/tlkeller) | [tlkeller](https://edmtrain.com/members/tlkeller) | [42,491](https://edmtrain.com/members/tlkeller) |
-| [80.](https://edmtrain.com/members/sick6) | [sick6](https://edmtrain.com/members/sick6) | [42,091](https://edmtrain.com/members/sick6) |
+| [80.](https://edmtrain.com/members/sick6) | [sick6](https://edmtrain.com/members/sick6) | [42,097](https://edmtrain.com/members/sick6) |
 
 |     |     |     |
 | --- | --- | --- |
 | [81.](https://edmtrain.com/members/titobuddy) | [titobuddy](https://edmtrain.com/members/titobuddy) | [41,716](https://edmtrain.com/members/titobuddy) |
 | [82.](https://edmtrain.com/members/givethanksfest) | [givethanksfest](https://edmtrain.com/members/givethanksfest) | [41,249](https://edmtrain.com/members/givethanksfest) |
-| [83.](https://edmtrain.com/members/webermusic) | [webermusic](https://edmtrain.com/members/webermusic) | [41,104](https://edmtrain.com/members/webermusic) |
+| [83.](https://edmtrain.com/members/webermusic) | [webermusic](https://edmtrain.com/members/webermusic) | [41,111](https://edmtrain.com/members/webermusic) |
 | [84.](https://edmtrain.com/members/dustingaronzik) | [dustingaronzik](https://edmtrain.com/members/dustingaronzik) | [40,630](https://edmtrain.com/members/dustingaronzik) |
 | [85.](https://edmtrain.com/members/atxlimodriver) | [atxlimodriver](https://edmtrain.com/members/atxlimodriver) | [40,607](https://edmtrain.com/members/atxlimodriver) |
 
 |     |     |     |
 | --- | --- | --- |
 | [86.](https://edmtrain.com/members/lri) | [lri](https://edmtrain.com/members/lri) | [39,432](https://edmtrain.com/members/lri) |
-| [87.](https://edmtrain.com/members/lift4lfepatriot) | [lift4lfepatriot](https://edmtrain.com/members/lift4lfepatriot) | [39,009](https://edmtrain.com/members/lift4lfepatriot) |
-| [88.](https://edmtrain.com/members/gfin) | [gfin](https://edmtrain.com/members/gfin) | [38,996](https://edmtrain.com/members/gfin) |
+| [87.](https://edmtrain.com/members/gfin) | [gfin](https://edmtrain.com/members/gfin) | [39,075](https://edmtrain.com/members/gfin) |
+| [88.](https://edmtrain.com/members/lift4lfepatriot) | [lift4lfepatriot](https://edmtrain.com/members/lift4lfepatriot) | [39,009](https://edmtrain.com/members/lift4lfepatriot) |
 | [89.](https://edmtrain.com/members/yekcolb) | [yekcolb](https://edmtrain.com/members/yekcolb) | [38,916](https://edmtrain.com/members/yekcolb) |
 | [90.](https://edmtrain.com/members/necolie) | [necolie](https://edmtrain.com/members/necolie) | [38,850](https://edmtrain.com/members/necolie) |
 
@@ -4234,17 +4238,17 @@ Top Members
 | --- | --- | --- |
 | [91.](https://edmtrain.com/members/lazertaco45) | [lazertaco45](https://edmtrain.com/members/lazertaco45) | [38,527](https://edmtrain.com/members/lazertaco45) |
 | [92.](https://edmtrain.com/members/xzacklypromos) | [xzacklypromos](https://edmtrain.com/members/xzacklypromos) | [38,396](https://edmtrain.com/members/xzacklypromos) |
-| [93.](https://edmtrain.com/members/changeover) | [changeover](https://edmtrain.com/members/changeover) | [38,024](https://edmtrain.com/members/changeover) |
-| [94.](https://edmtrain.com/members/arshia3112) | [arshia3112](https://edmtrain.com/members/arshia3112) | [38,010](https://edmtrain.com/members/arshia3112) |
+| [93.](https://edmtrain.com/members/arshia3112) | [arshia3112](https://edmtrain.com/members/arshia3112) | [38,049](https://edmtrain.com/members/arshia3112) |
+| [94.](https://edmtrain.com/members/changeover) | [changeover](https://edmtrain.com/members/changeover) | [38,024](https://edmtrain.com/members/changeover) |
 | [95.](https://edmtrain.com/members/mft) | [mft](https://edmtrain.com/members/mft) | [37,765](https://edmtrain.com/members/mft) |
 
 |     |     |     |
 | --- | --- | --- |
-| [96.](https://edmtrain.com/members/antrex101) | [antrex101](https://edmtrain.com/members/antrex101) | [35,129](https://edmtrain.com/members/antrex101) |
+| [96.](https://edmtrain.com/members/antrex101) | [antrex101](https://edmtrain.com/members/antrex101) | [35,132](https://edmtrain.com/members/antrex101) |
 | [97.](https://edmtrain.com/members/technosloot) | [technosloot](https://edmtrain.com/members/technosloot) | [34,944](https://edmtrain.com/members/technosloot) |
 | [98.](https://edmtrain.com/members/theedmnotify) | [theedmnotify](https://edmtrain.com/members/theedmnotify) | [34,295](https://edmtrain.com/members/theedmnotify) |
-| [99.](https://edmtrain.com/members/bsplatbassbean) | [bsplatbassbean](https://edmtrain.com/members/bsplatbassbean) | [33,888](https://edmtrain.com/members/bsplatbassbean) |
-| [100.](https://edmtrain.com/members/bladerave) | [bladerave](https://edmtrain.com/members/bladerave) | [33,522](https://edmtrain.com/members/bladerave) |
+| [99.](https://edmtrain.com/members/bsplatbassbean) | [bsplatbassbean](https://edmtrain.com/members/bsplatbassbean) | [33,896](https://edmtrain.com/members/bsplatbassbean) |
+| [100.](https://edmtrain.com/members/bladerave) | [bladerave](https://edmtrain.com/members/bladerave) | [33,584](https://edmtrain.com/members/bladerave) |
 
 [Report Issue](https://edmtrain.com/michigan) [Promote Your Event](https://docs.google.com/forms/d/e/1FAIpQLSfNNNBvqD3KMKcjm_uvkQFVLVFsbf6xq-KXcu8w68x0yrrhCA/viewform)
 

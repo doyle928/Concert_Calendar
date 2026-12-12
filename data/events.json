@@ -1,68 +1,5 @@
 [
   {
-    "date": "Fri, Dec 11",
-    "artists": "RAVECLUB",
-    "venue": "Orchid Theatre",
-    "city": "Ferndale, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/raveclub-548423",
-    "event_id": "548423"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "The Nightmare Before GRiZMAS: GRiZ, HerShe",
-    "venue": "Russell Industrial Center",
-    "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/the-nightmare-before-grizmas-griz-552220",
-    "event_id": "552220"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "GOTH GALA - WINTER SOLSTICE: Kaskka, Psymothic, bassdrip, Shakti, Ghoztbomb",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/goth-gala-winter-solstice-kaskka-553671",
-    "event_id": "553671"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "Deep Dark & Dangerous: Truth, Medicine Place, Dr. Ush\u016bu, JoeBig",
-    "venue": "Elevation at The Intersection",
-    "city": "Grand Rapids, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/grand-rapids-mi/deep-dark-and-dangerous-truth-554515",
-    "event_id": "554515"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "OG's Present - BASS BRATZ",
-    "venue": "Papa Pete's",
-    "city": "Kalamazoo, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/ogs-present-bass-bratz-557077",
-    "event_id": "557077"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "Andrew S., Project 313, The AM/AMX, KARUTH, Nick Burgess",
-    "venue": "8850 Joseph Campau Ave",
-    "city": "Hamtramck, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/andrew-s-project-313-558156",
-    "event_id": "558156"
-  },
-  {
-    "date": "Fri, Dec 11",
-    "artists": "Panic! At The Last Minute / Emo Night DJs: Obi-Wan Shinobi, Defect-51n, Mortala.",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/panic-at-the-last-minute-emo-night-djs-obi-wan-shinobi-558526",
-    "event_id": "558526"
-  },
-  {
     "date": "Sat, Dec 12",
     "artists": "RIOT, VLCN, C.A.M, Pandalicious, RE:CVLEBRVTE",
     "venue": "Elektricity",
@@ -100,21 +37,21 @@
   },
   {
     "date": "Sat, Dec 12",
+    "artists": "House Werk 001: Joshua Tree, K-Lala, Werkout Plan, DJ Girl Wunder, FOOD FIGHT",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358",
+    "event_id": "552358"
+  },
+  {
+    "date": "Sat, Dec 12",
     "artists": "Powder - A Winter Apr\u00e8s-Ski Party",
     "venue": "Brooklyn Detroit",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/powder-a-winter-apres-ski-party-555858",
     "event_id": "555858"
-  },
-  {
-    "date": "Sat, Dec 12",
-    "artists": "Drift Signal Presents - Static Signal",
-    "venue": "Old Dog Tavern",
-    "city": "Kalamazoo, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136",
-    "event_id": "558136"
   },
   {
     "date": "Sat, Dec 12",
@@ -136,21 +73,21 @@
   },
   {
     "date": "Sat, Dec 12",
-    "artists": "House Werk 001: Joshua Tree, K-Lala, Werkout Plan, DJ Girl Wunder, FOOD FIGHT",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/house-werk-001-joshua-tree-552358",
-    "event_id": "552358"
-  },
-  {
-    "date": "Sat, Dec 12",
     "artists": "DJ Swisha, Dru Allan, AK",
     "venue": "Northern Lights Lounge",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/dj-swisha-dru-allan-556023",
     "event_id": "556023"
+  },
+  {
+    "date": "Sat, Dec 12",
+    "artists": "Drift Signal Presents - Static Signal",
+    "venue": "Old Dog Tavern",
+    "city": "Kalamazoo, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/michigan/drift-signal-presents-static-signal-558136",
+    "event_id": "558136"
   },
   {
     "date": "Sun, Dec 13",
@@ -169,6 +106,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/griz-and-friends-552090",
     "event_id": "552090"
+  },
+  {
+    "date": "Thu, Dec 17",
+    "artists": "THURSDAY CONFIDENTIAL: J!MM b2b Steel",
+    "venue": "Level Two Bar & Rooftop",
+    "city": "Detroit, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101",
+    "event_id": "560101"
   },
   {
     "date": "Fri, Dec 18",
@@ -340,6 +286,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
     "event_id": "557891"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "Carl Craig, Stacey Pullen",
+    "venue": "The Lincoln Factory",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250",
+    "event_id": "560250"
   },
   {
     "date": "Thu, Dec 31",
@@ -739,21 +694,21 @@
   },
   {
     "date": "Fri, Mar 5",
-    "artists": "Femtronica Music & Arts Festival: Ganja Girl, K-Lala",
-    "venue": "The Loft Lansing",
-    "city": "Lansing, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108",
-    "event_id": "545108"
-  },
-  {
-    "date": "Fri, Mar 5",
     "artists": "Taiki Nulight, Nash Rly",
     "venue": "Magic Stick",
     "city": "Detroit, MI",
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/taiki-nulight-nash-rly-558198",
     "event_id": "558198"
+  },
+  {
+    "date": "Fri, Mar 5",
+    "artists": "Femtronica Music & Arts Festival: Ganja Girl, K-Lala",
+    "venue": "The Loft Lansing",
+    "city": "Lansing, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108",
+    "event_id": "545108"
   },
   {
     "date": "Fri, Mar 5",
