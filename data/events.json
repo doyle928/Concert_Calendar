@@ -1,14 +1,5 @@
 [
   {
-    "date": "Sun, Dec 13",
-    "artists": "Industry Sundays: Nikkie Nocturnal",
-    "venue": "Garden Bowl",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551663",
-    "event_id": "551663"
-  },
-  {
     "date": "Thu, Dec 17",
     "artists": "GRiZ, & Friends",
     "venue": "El Club",
@@ -73,6 +64,15 @@
   },
   {
     "date": "Fri, Dec 18",
+    "artists": "The BIG FAMily Christmas: Sunsquabi, Wave Magnetik, Tr\u00efb\u016b, Stuttastep Live Band, Ushall Bewell",
+    "venue": "Tangent Gallery & Hastings",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-sunsquabi-560356",
+    "event_id": "560356"
+  },
+  {
+    "date": "Fri, Dec 18",
     "artists": "Keep The Dream Alive",
     "venue": "",
     "city": "",
@@ -106,6 +106,33 @@
     "age": "21+",
     "url": "https://edmtrain.com/michigan/nocturnal-nights-gettoblaster-557962",
     "event_id": "557962"
+  },
+  {
+    "date": "Sat, Dec 19",
+    "artists": "Red Velvet Underground",
+    "venue": "Level Two Bar & Rooftop",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/red-velvet-underground-560304",
+    "event_id": "560304"
+  },
+  {
+    "date": "Sat, Dec 19",
+    "artists": "The BIG FAMily Christmas: Cool Customer, Lowcation, Stupid Fried, Grapefruit Stew, Danii, Gar Den Boi",
+    "venue": "Tangent Gallery & Hastings",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-cool-customer-560368",
+    "event_id": "560368"
+  },
+  {
+    "date": "Sat, Dec 19",
+    "artists": "The BIG FAMily Christmas - Disco Brunch: No Suits, Drop Catch, A Tropical Martian, Mz North, DISCOBOT, Dragon Fairy",
+    "venue": "Tangent Gallery & Hastings",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-disco-brunch-no-suits-560369",
+    "event_id": "560369"
   },
   {
     "date": "Sat, Dec 19",
@@ -252,6 +279,24 @@
     "event_id": "560250"
   },
   {
+    "date": "Thu, Dec 31",
+    "artists": "NYE",
+    "venue": "Encore, The Nightclub",
+    "city": "Mount Pleasant, MI",
+    "age": "",
+    "url": "https://edmtrain.com/michigan/nye-560306",
+    "event_id": "560306"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "Disco Below",
+    "venue": "Rabbit Hole Ann Arbor",
+    "city": "Ann Arbor, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
+    "event_id": "560310"
+  },
+  {
     "date": "Fri, Jan 1",
     "artists": "Nora En Pure",
     "venue": "Russell Industrial Center",
@@ -376,6 +421,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/boogie-t-maddy-oneal-551280",
     "event_id": "551280"
+  },
+  {
+    "date": "Fri, Jan 22",
+    "artists": "CHOPHOUSE VOL.1: Rane, Negat1ve5pace, 3DEN Dubz, Six Paths, Pain, Uhclipze",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/chophouse-vol-1-rane-560357",
+    "event_id": "560357"
   },
   {
     "date": "Sat, Jan 23",
