@@ -1,32 +1,5 @@
 [
   {
-    "date": "Thu, Dec 17",
-    "artists": "GRiZ, & Friends",
-    "venue": "El Club",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/griz-and-friends-552090",
-    "event_id": "552090"
-  },
-  {
-    "date": "Thu, Dec 17",
-    "artists": "THURSDAY CONFIDENTIAL: J!MM b2b Steel",
-    "venue": "Level Two Bar & Rooftop",
-    "city": "Detroit, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101",
-    "event_id": "560101"
-  },
-  {
-    "date": "Thu, Dec 17",
-    "artists": "Keep The Dream Alive: Mr. Bill, pheel., Phyphr, ProleteR, Chris Karns, Digital Love Joint, Homemade Spaceship, Kinetik Groove, Dreamers Delight, Pure Colors, Abby Vice, Bemah, BLOSSM, Brotha Nature, buGATTI, Casual Commander, Choppy Oppy, Daytime Dan, dewpoint, Dizzlephunk, Float Like A Buffalo, Kiana Nadine, Krispee Biscuits, McWavy, Munchkin Kat, Noize Complaint, Philia, ROHAN SOLO, Sugar Nova, Spaceship Earth, StrykerSteele, TheBusiness., Woofax",
-    "venue": "",
-    "city": "",
-    "age": "",
-    "url": "https://edmtrain.com/live-streams/keep-the-dream-alive-560285",
-    "event_id": "560285"
-  },
-  {
     "date": "Fri, Dec 18",
     "artists": "GRiZMAS: SIPPY, Noetika, GRiZ",
     "venue": "Detroit Masonic Temple",
@@ -70,6 +43,24 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-sunsquabi-560356",
     "event_id": "560356"
+  },
+  {
+    "date": "Fri, Dec 18",
+    "artists": "Sheefy McFly, DJ PHATS, SWDEJAY, we1sman",
+    "venue": "The Lincoln Factory",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/sheefy-mcfly-dj-phats-560937",
+    "event_id": "560937"
+  },
+  {
+    "date": "Fri, Dec 18",
+    "artists": "Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla",
+    "venue": "",
+    "city": "",
+    "age": "",
+    "url": "https://edmtrain.com/live-streams/phanosity-presents-holiday-for-charity-booger-560768",
+    "event_id": "560768"
   },
   {
     "date": "Fri, Dec 18",
@@ -136,6 +127,15 @@
   },
   {
     "date": "Sat, Dec 19",
+    "artists": "Mira, Drivetrain, MOSES",
+    "venue": "SPKRBOX",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/mira-drivetrain-560920",
+    "event_id": "560920"
+  },
+  {
+    "date": "Sat, Dec 19",
     "artists": "Keep The Dream Alive",
     "venue": "",
     "city": "",
@@ -178,6 +178,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/dilemma-perish-559594",
     "event_id": "559594"
+  },
+  {
+    "date": "Tue, Dec 22",
+    "artists": "TECHNO TUESDAY",
+    "venue": "Marble Bar",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/techno-tuesday-560873",
+    "event_id": "560873"
   },
   {
     "date": "Sat, Dec 26",
@@ -835,6 +844,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/twofaced-554346",
     "event_id": "554346"
+  },
+  {
+    "date": "Sat, Apr 3",
+    "artists": "HEATED RIVAL RAVE",
+    "venue": "Token Lounge",
+    "city": "Westland, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/heated-rival-rave-560953",
+    "event_id": "560953"
   },
   {
     "date": "Fri, Apr 9",
