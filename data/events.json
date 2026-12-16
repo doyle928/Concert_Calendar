@@ -55,12 +55,12 @@
   },
   {
     "date": "Fri, Dec 18",
-    "artists": "Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla",
-    "venue": "",
-    "city": "",
+    "artists": "Naughty-er list: Freddy Todd, Bass Pharohz, SLOTH, Stoned Ghost, Dynja, Mortala.",
+    "venue": "Detroit",
+    "city": "Detroit, MI",
     "age": "",
-    "url": "https://edmtrain.com/live-streams/phanosity-presents-holiday-for-charity-booger-560768",
-    "event_id": "560768"
+    "url": "https://edmtrain.com/detroit-mi/naughty-er-list-freddy-todd-561608",
+    "event_id": "561608"
   },
   {
     "date": "Fri, Dec 18",
@@ -70,6 +70,15 @@
     "age": "",
     "url": "https://edmtrain.com/live-streams/keep-the-dream-alive-560286",
     "event_id": "560286"
+  },
+  {
+    "date": "Fri, Dec 18",
+    "artists": "Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla",
+    "venue": "",
+    "city": "",
+    "age": "",
+    "url": "https://edmtrain.com/live-streams/phanosity-presents-holiday-for-charity-booger-560768",
+    "event_id": "560768"
   },
   {
     "date": "Sat, Dec 19",
@@ -133,6 +142,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/mira-drivetrain-560920",
     "event_id": "560920"
+  },
+  {
+    "date": "Sat, Dec 19",
+    "artists": "Naughty-er list",
+    "venue": "Detroit",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/naughty-er-list-561609",
+    "event_id": "561609"
   },
   {
     "date": "Sat, Dec 19",
@@ -477,6 +495,15 @@
     "event_id": "560357"
   },
   {
+    "date": "Fri, Jan 22",
+    "artists": "VAMPA",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/vampa-561604",
+    "event_id": "561604"
+  },
+  {
     "date": "Sat, Jan 23",
     "artists": "SPOOKY RIDDIM RETURNS: Hi I'm Ghost, M?STIC, P\u00d8P\u00d8FF, S'moores, Ivy Drip",
     "venue": "Elektricity",
@@ -538,6 +565,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/grand-rapids-mi/cyclops-st-mary-544981",
     "event_id": "544981"
+  },
+  {
+    "date": "Sat, Jan 30",
+    "artists": "Desert Hearts: Mikey Lion, Marbs, Andrea Ghita",
+    "venue": "TV Lounge",
+    "city": "Detroit, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/desert-hearts-mikey-lion-561524",
+    "event_id": "561524"
   },
   {
     "date": "Fri, Feb 5",
@@ -775,21 +811,21 @@
   },
   {
     "date": "Sat, Mar 6",
-    "artists": "Femtronica Music & Arts Festival",
-    "venue": "The Loft Lansing",
-    "city": "Lansing, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109",
-    "event_id": "545109"
-  },
-  {
-    "date": "Sat, Mar 6",
     "artists": "Silva Bumpa",
     "venue": "Magic Stick",
     "city": "Detroit, MI",
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/silva-bumpa-559063",
     "event_id": "559063"
+  },
+  {
+    "date": "Sat, Mar 6",
+    "artists": "Femtronica Music & Arts Festival",
+    "venue": "The Loft Lansing",
+    "city": "Lansing, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109",
+    "event_id": "545109"
   },
   {
     "date": "Fri, Mar 12",
@@ -964,21 +1000,21 @@
   },
   {
     "date": "Sat, May 1",
-    "artists": "Trixie Mattel, Avery Cochrane",
-    "venue": "Royal Oak Theatre",
-    "city": "Royal Oak, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598",
-    "event_id": "558598"
-  },
-  {
-    "date": "Sat, May 1",
     "artists": "Hippie Sabotage",
     "venue": "Saint Andrew's Hall",
     "city": "Detroit, MI",
     "age": "All Ages",
     "url": "https://edmtrain.com/detroit-mi/hippie-sabotage-559078",
     "event_id": "559078"
+  },
+  {
+    "date": "Sat, May 1",
+    "artists": "Trixie Mattel, Avery Cochrane",
+    "venue": "Royal Oak Theatre",
+    "city": "Royal Oak, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-558598",
+    "event_id": "558598"
   },
   {
     "date": "Fri, May 7",

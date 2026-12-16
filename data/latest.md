@@ -78,21 +78,61 @@ Miami, FL](https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559704?get=tic
 
 [Get Tickets](https://edmtrain.com/miami-fl/groove-cruise-miami-2028-559704?get=tickets)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/feature/2635.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/feature/2787.webp?v=1)\
 \
-Unplugs Hearing Protection. Click to protect, click to chat!](https://edmtrain.com/?feature=2635)
+Unplugs Hearing Protection. Click to protect, click to chat!](https://edmtrain.com/?feature=2787)
 
-[See Details](https://edmtrain.com/?feature=2635)
+[See Details](https://edmtrain.com/?feature=2787)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/feature/1744.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/feature/1754.webp?v=2)\
 \
-Why is Rave Doctor is the #1 Selling EDM Supplement in the World? It Works.](https://www.amazon.com/dp/B08P9VS99Z)
+Rave healthy. Trusted by 100,000+ EDM lovers around the world. Your body will thank you!](https://www.amazon.com/dp/B08P9VS99Z)
 
 [See Details](https://www.amazon.com/dp/B08P9VS99Z)
 
 Recently Added
 
 [Candlelight](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561608-large.webp?v=1)\
+\
+Naughty-er list: Freddy Todd, Bass Pharohz, SLOTH, Stoned Ghost, Dynja, Mortala.\
+\
+Detroit\
+\
+Fri, Dec 18](https://edmtrain.com/detroit-mi/naughty-er-list-freddy-todd-561608)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561609-large.webp?v=1)\
+\
+Naughty-er list\
+\
+Detroit\
+\
+Sat, Dec 19](https://edmtrain.com/detroit-mi/naughty-er-list-561609)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/11408-large.webp?v=4)\
+\
+VAMPA\
+\
+Elektricity\
+\
+Fri, Jan 22](https://edmtrain.com/detroit-mi/vampa-561604)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561524-large.webp?v=1)\
+\
+Desert Hearts: Mikey Lion, Marbs, Andrea Ghita\
+\
+TV Lounge\
+\
+Sat, Jan 30](https://edmtrain.com/detroit-mi/desert-hearts-mikey-lion-561524)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/3885-large.webp?v=1)\
+\
+DJ Spen, sillygirlcarmen, JMT, Disc Jockey George\
+\
+TV Lounge\
+\
+Thu, Dec 17](https://edmtrain.com/detroit-mi/dj-spen-sillygirlcarmen-561521)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/561487-large.webp?v=1)\
 \
@@ -294,46 +334,6 @@ The Lincoln Factory\
 \
 Thu, Dec 31](https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/560101-large.webp?v=1)\
-\
-THURSDAY CONFIDENTIAL: J!MM b2b Steel\
-\
-Level Two Bar & Rooftop\
-\
-Thu, Dec 17](https://edmtrain.com/detroit-mi/thursday-confidential-j-mm-560101)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/559855-large.webp?v=1)\
-\
-The Hellp\
-\
-Saint Andrew's Hall\
-\
-Sat, May 8](https://edmtrain.com/detroit-mi/the-hellp-559855)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)\
-\
-DØMINA, Capozzi, Raedy Lex, Justina\
-\
-Elektricity\
-\
-Sat, Feb 27](https://edmtrain.com/detroit-mi/domina-capozzi-559790)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/559788-large.webp?v=1)\
-\
-TDJ, Cult Member\
-\
-El Club\
-\
-Sat, Jan 16](https://edmtrain.com/detroit-mi/tdj-cult-member-559788)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/559736-large.webp?v=1)\
-\
-NO LOVE LOST: noyse, Degen, Pol!, Homisui, Toxic Reality, Claumatic, Sergaveli\
-\
-Amplify\
-\
-Sat, Feb 13](https://edmtrain.com/detroit-mi/no-love-lost-noyse-559736)
-
 Jan
 
 Feb
@@ -395,6 +395,37 @@ J!MM
 
 [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/3885.webp?v=1)\
+\
+DJ Spen, sillygirlcarmen, JMT, Disc Jockey George\
+\
+TV Lounge \- Detroit, MI\
+\
+\
+new](https://edmtrain.com/detroit-mi/dj-spen-sillygirlcarmen-561521)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/dj-spen-sillygirlcarmen-561521?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/561521&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F561521%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/3885.webp?v=1)](https://edmtrain.com/tours/dj-spen-3885)
+
+[DJ Spen](https://edmtrain.com/tours/dj-spen-3885)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/artist/23005.webp?v=1)
+
+sillygirlcarmen
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+JMT
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+Disc Jockey George
+
+[chicago house](https://open.spotify.com/playlist/6Wel9lJLvOpiZHBJNF19jn) [deep house](https://open.spotify.com/playlist/4ZRv1fFjjwpgAcosytT3bd) [disco house](https://open.spotify.com/playlist/7tW3eTmzzYNNyEmi9qHdQC) [funky house](https://open.spotify.com/playlist/1ZwOZItEvdtWZuTVFQfwJs) [uk funky](https://open.spotify.com/playlist/4lK54lu5nxD3iMlCXMIQwx)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/560285.webp?v=1)\
 \
 Keep The Dream Alive: Mr. Bill, pheel., Phyphr, ProleteR, Chris Karns, Digital Love Joint, Homemade Spaceship, Kinetik Groove, Dreamers Delight, Pure Colors, Abby Vice, Bemah, BLOSSM, Brotha Nature, buGATTI, Casual Commander, Choppy Oppy, Daytime Dan, dewpoint, Dizzlephunk, Float Like A Buffalo, Kiana Nadine, Krispee Biscuits, McWavy, Munchkin Kat, Noize Complaint, Philia, ROHAN SOLO, Sugar Nova, Spaceship Earth, StrykerSteele, TheBusiness., Woofax\
@@ -404,9 +435,7 @@ Charity stream benefitting Asheville Music School & YEAH! Rocks\
 Live Stream\
 \
 Added by\
-ditto967,676\
-\
-new](https://edmtrain.com/live-streams/keep-the-dream-alive-560285)
+ditto967,676](https://edmtrain.com/live-streams/keep-the-dream-alive-560285)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/560285-large.webp?v=1)
 
@@ -563,10 +592,7 @@ Deluxx Fluxx Detroit \- Detroit, MI21+](https://edmtrain.com/detroit-mi/no-serv
 \
 SONIC SÉANCE: BMG, AIDEL, DR. Disko Dust, DJ Sphinx\
 \
-Northern Lights Lounge \- Detroit, MI\
-\
-\
-new](https://edmtrain.com/detroit-mi/sonic-seance-bmg-558918)
+Northern Lights Lounge \- Detroit, MI](https://edmtrain.com/detroit-mi/sonic-seance-bmg-558918)
 
 [Get Tickets](https://edmtrain.com/detroit-mi/sonic-seance-bmg-558918?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/558918&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F558918%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
@@ -662,6 +688,53 @@ we1sman
 
 [footwork](https://open.spotify.com/playlist/2TGq3rEqYHLaHh8cFyg8vm) [miami bass](https://open.spotify.com/playlist/6eYnoJVvfS5mnh53jWRcVC)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561608.webp?v=1)\
+\
+Naughty-er list: Freddy Todd, Bass Pharohz, SLOTH, Stoned Ghost, Dynja, Mortala.\
+\
+DM BFC on FB Instagram for details 1230-LATE tiered door tickets 20/25/30\
+\
+Detroit \- Detroit, MI\
+\
+\
+Added by\
+bassfacecolle16,039\
+\
+new](https://edmtrain.com/detroit-mi/naughty-er-list-freddy-todd-561608)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/561608-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/naughty-er-list-freddy-todd-561608?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/561608&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F561608%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/1964.webp?v=4)](https://edmtrain.com/tours/freddy-todd-1964)
+
+[Freddy Todd](https://edmtrain.com/tours/freddy-todd-1964)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/artist/8672.webp?v=1)
+
+SLOTH
+
+[bass music](https://open.spotify.com/playlist/3fva5PDy3o8ewFmo0zHBLY)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/560286.webp?v=1)\
+\
+Keep The Dream Alive\
+\
+Charity stream benefitting Asheville Music School & YEAH! Rocks\
+\
+Live Stream\
+\
+Added by\
+ditto967,676](https://edmtrain.com/live-streams/keep-the-dream-alive-560286)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/560286-large.webp?v=1)
+
+[Watch Stream](https://edmtrain.com/live-streams/keep-the-dream-alive-560286?get=tickets) [Instagram](https://www.instagram.com/keepthedreamalivecharitystream)
+
+[Share](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/560768.webp?v=1)\
 \
 Phanosity Presents - Holiday for Charity: Booger, 2svcio, 91Octane, ChaosDubz, Cutgutz, Drench dubz, Ezy, Ginza Line, Jumbee, M:CASS, Notorious Nick, Oxys, Vengeance Dub, Verisa, Vyrus, Yilla\
@@ -710,25 +783,6 @@ Oxys
 Verisa
 
 [dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [riddim](https://open.spotify.com/playlist/5JemXUnCO5ULaqdFJG6d67)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/560286.webp?v=1)\
-\
-Keep The Dream Alive\
-\
-Charity stream benefitting Asheville Music School & YEAH! Rocks\
-\
-Live Stream\
-\
-Added by\
-ditto967,676\
-\
-new](https://edmtrain.com/live-streams/keep-the-dream-alive-560286)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/560286-large.webp?v=1)
-
-[Watch Stream](https://edmtrain.com/live-streams/keep-the-dream-alive-560286?get=tickets) [Instagram](https://www.instagram.com/keepthedreamalivecharitystream)
-
-[Share](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
 
 Sat, Dec 19
 
@@ -915,6 +969,26 @@ new](https://edmtrain.com/detroit-mi/mira-drivetrain-560920)
 
 [downtempo](https://open.spotify.com/playlist/5zxj55xrB53As97uvt5x8x) [organic house](https://open.spotify.com/playlist/73NvmzII2ExqKUR9iliJdQ) [tribal house](https://open.spotify.com/playlist/28k2EefJC3hIfubtmcQrIW)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561609.webp?v=1)\
+\
+Naughty-er list\
+\
+DM BFC on FB Instagram for details 1230am-LATE tiered door tickets 20/25/30\
+\
+Detroit \- Detroit, MI\
+\
+\
+Added by\
+bassfacecolle16,039\
+\
+new](https://edmtrain.com/detroit-mi/naughty-er-list-561609)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/561609-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/naughty-er-list-561609?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/561609&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F561609%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/560287.webp?v=1)\
 \
 Keep The Dream Alive\
@@ -924,9 +998,7 @@ Charity stream benefitting Asheville Music School & YEAH! Rocks\
 Live Stream\
 \
 Added by\
-ditto967,676\
-\
-new](https://edmtrain.com/live-streams/keep-the-dream-alive-560287)
+ditto967,676](https://edmtrain.com/live-streams/keep-the-dream-alive-560287)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/560287-large.webp?v=1)
 
@@ -987,9 +1059,7 @@ Charity stream benefitting Asheville Music School & YEAH! Rocks\
 Live Stream\
 \
 Added by\
-ditto967,676\
-\
-new](https://edmtrain.com/live-streams/keep-the-dream-alive-560288)
+ditto967,676](https://edmtrain.com/live-streams/keep-the-dream-alive-560288)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/560288-large.webp?v=1)
 
@@ -1863,6 +1933,28 @@ Six Paths
 
 [dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [riddim](https://open.spotify.com/playlist/5JemXUnCO5ULaqdFJG6d67)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/11408.webp?v=4)\
+\
+VAMPA\
+\
+Elektricity \- Pontiac, MI\
+\
+\
+Added by\
+funkmeup823,780\
+\
+new](https://edmtrain.com/detroit-mi/vampa-561604)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/vampa-561604?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/561604&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F561604%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/11408.webp?v=4)](https://edmtrain.com/tours/vampa-11408)
+
+[VAMPA](https://edmtrain.com/tours/vampa-11408)
+
+[dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt) [riddim](https://open.spotify.com/playlist/5JemXUnCO5ULaqdFJG6d67)
+
 Sat, Jan 23
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/artist/8540.webp?v=2)\
@@ -2078,6 +2170,34 @@ RØNAN
 
 [bass music](https://open.spotify.com/playlist/3fva5PDy3o8ewFmo0zHBLY) [deathstep](https://open.spotify.com/playlist/0muM3KbvGflibIopOxuKVa) [dubstep](https://open.spotify.com/playlist/0ZYFF9tPuPq2YNMRNhQZJt)melodic bass [riddim](https://open.spotify.com/playlist/5JemXUnCO5ULaqdFJG6d67)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/561524.webp?v=1)\
+\
+Desert Hearts: Mikey Lion, Marbs, Andrea Ghita\
+\
+TV Lounge \- Detroit, MI21+\
+\
+new](https://edmtrain.com/detroit-mi/desert-hearts-mikey-lion-561524)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/561524-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/desert-hearts-mikey-lion-561524?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/561524&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F561524%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/4805.webp?v=3)](https://edmtrain.com/tours/mikey-lion-4805)
+
+[Mikey Lion](https://edmtrain.com/tours/mikey-lion-4805)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/6868.webp?v=1)](https://edmtrain.com/tours/marbs-6868)
+
+[Marbs](https://edmtrain.com/tours/marbs-6868)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+Andrea Ghita
+
+[tech house](https://open.spotify.com/playlist/7HxEKL4NF7ZKakfTZiekTr)
+
 Fri, Feb 5
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/545871.webp?v=1)\
@@ -2203,9 +2323,7 @@ Lil Texas, E\*Tank, Arlee, Andromeda Colt\
 Magic Stick \- Detroit, MI18+\
 \
 Added by\
-funkmeup823,780\
-\
-new](https://edmtrain.com/detroit-mi/lil-texas-e-tank-559188)
+funkmeup823,780](https://edmtrain.com/detroit-mi/lil-texas-e-tank-559188)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/559188-large.webp?v=1)
 
@@ -2630,7 +2748,7 @@ Brooklyn Detroit \- Detroit, MI](https://edmtrain.com/detroit-mi/powder-a-winte
 
 [Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/61429.webp?v=1)\
 \
 DØMINA, Capozzi, Raedy Lex, Justina\
 \
@@ -2642,13 +2760,13 @@ funkmeup823,780\
 \
 new](https://edmtrain.com/detroit-mi/domina-capozzi-559790)
 
-[Get Tickets](https://edmtrain.com/detroit-mi/domina-capozzi-559790?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559790&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559790%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
+[Get Tickets](https://edmtrain.com/detroit-mi/domina-capozzi-559790?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559790&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559790%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/domina-capozzi-559790?get=stubhub)
 
 [Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
 
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/61429.webp?v=1)](https://edmtrain.com/tours/domina-61429)
 
-DØMINA
+[DØMINA](https://edmtrain.com/tours/domina-61429)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/artist/20307.webp?v=1)](https://edmtrain.com/tours/capozzi-20307)
 
@@ -2735,6 +2853,27 @@ funkmeup823,780](https://edmtrain.com/detroit-mi/bommer-yunit-558619)
 
 Sat, Mar 6
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/559063.webp?v=1)\
+\
+Silva Bumpa\
+\
+Magic Stick \- Detroit, MI18+\
+\
+Added by\
+rotisserie322,339](https://edmtrain.com/detroit-mi/silva-bumpa-559063)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/559063-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/silva-bumpa-559063?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559063&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559063%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/silva-bumpa-559063?get=stubhub)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/96052.webp?v=1)](https://edmtrain.com/tours/silva-bumpa-96052)
+
+[Silva Bumpa](https://edmtrain.com/tours/silva-bumpa-96052)
+
+[bassline](https://open.spotify.com/playlist/6FOwXg5jZLFmTSokaSrPRb) [hard house](https://open.spotify.com/playlist/19VC4dfHWpoxgPGLQtqLxN) [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0) [uk garage](https://open.spotify.com/playlist/62PxpGVt45pYZ8O66VVZWP)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/545109.webp?v=1)\
 \
 Femtronica Music & Arts Festival\
@@ -2751,29 +2890,6 @@ ganjagirl651](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-5
 [Get Tickets](https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/545109&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F545109%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0)
 
 [Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/559063.webp?v=1)\
-\
-Silva Bumpa\
-\
-Magic Stick \- Detroit, MI18+\
-\
-Added by\
-rotisserie322,339\
-\
-new](https://edmtrain.com/detroit-mi/silva-bumpa-559063)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/559063-large.webp?v=1)
-
-[Get Tickets](https://edmtrain.com/detroit-mi/silva-bumpa-559063?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559063&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559063%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/silva-bumpa-559063?get=stubhub)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/artist/96052.webp?v=1)](https://edmtrain.com/tours/silva-bumpa-96052)
-
-[Silva Bumpa](https://edmtrain.com/tours/silva-bumpa-96052)
-
-[bassline](https://open.spotify.com/playlist/6FOwXg5jZLFmTSokaSrPRb) [hard house](https://open.spotify.com/playlist/19VC4dfHWpoxgPGLQtqLxN) [house](https://open.spotify.com/playlist/6AzCASXpbvX5o3F8yaj1y0) [uk garage](https://open.spotify.com/playlist/62PxpGVt45pYZ8O66VVZWP)
 
 Fri, Mar 12
 
@@ -2822,9 +2938,7 @@ The Intersection \- Grand Rapids, MI18+](https://edmtrain.com/grand-rapids-mi/e
 \
 underscores\
 \
-Royal Oak Theatre \- Royal Oak, MIAll Ages\
-\
-new](https://edmtrain.com/detroit-mi/underscores-558930)
+Royal Oak Theatre \- Royal Oak, MIAll Ages](https://edmtrain.com/detroit-mi/underscores-558930)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/558930-large.webp?v=1)
 
@@ -3222,9 +3336,7 @@ Hippie Sabotage\
 The Intersection \- Grand Rapids, MIAll Ages\
 \
 Added by\
-drdance67,031\
-\
-new](https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076)
+drdance67,031](https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076)
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/event/559076-large.webp?v=1)
 
@@ -3237,6 +3349,25 @@ new](https://edmtrain.com/grand-rapids-mi/hippie-sabotage-559076)
 [Hippie Sabotage](https://edmtrain.com/tours/hippie-sabotage-4606)
 
 Sat, May 1
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/event/559078.webp?v=1)\
+\
+Hippie Sabotage\
+\
+Saint Andrew's Hall \- Detroit, MIAll Ages\
+\
+Added by\
+drdance67,031](https://edmtrain.com/detroit-mi/hippie-sabotage-559078)
+
+![](https://d2po6uops3e7id.cloudfront.net/img/event/559078-large.webp?v=1)
+
+[Get Tickets](https://edmtrain.com/detroit-mi/hippie-sabotage-559078?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559078&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559078%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/hippie-sabotage-559078?get=stubhub)
+
+[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/artist/4606.webp?v=4)](https://edmtrain.com/tours/hippie-sabotage-4606)
+
+[Hippie Sabotage](https://edmtrain.com/tours/hippie-sabotage-4606)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/event/558598.webp?v=1)\
 \
@@ -3260,27 +3391,6 @@ funkmeup823,780](https://edmtrain.com/detroit-mi/trixie-mattel-avery-cochrane-55
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Avery Cochrane
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/event/559078.webp?v=1)\
-\
-Hippie Sabotage\
-\
-Saint Andrew's Hall \- Detroit, MIAll Ages\
-\
-Added by\
-drdance67,031\
-\
-new](https://edmtrain.com/detroit-mi/hippie-sabotage-559078)
-
-![](https://d2po6uops3e7id.cloudfront.net/img/event/559078-large.webp?v=1)
-
-[Get Tickets](https://edmtrain.com/detroit-mi/hippie-sabotage-559078?get=tickets) [View Event Chat](https://radiate.app.link/?$deeplink_path=edmtrainevents/559078&$fallback_url=https%3A%2F%2Fwww.radiatetheworld.com%2Fedmtrainevent%2F559078%3Futm_source%3Dedmtrain%26utm_content%3DView_Event_Chat&~channel=edmtrain&~tags=partner_referral&~tags=edmtrain&~tags=cta:View_Event_Chat&$uri_redirect_mode=0) [StubHub Tickets](https://edmtrain.com/detroit-mi/hippie-sabotage-559078?get=stubhub)
-
-[Share](https://edmtrain.com/michigan) [Directions](https://edmtrain.com/michigan) [Edit](https://edmtrain.com/michigan)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/artist/4606.webp?v=4)](https://edmtrain.com/tours/hippie-sabotage-4606)
-
-[Hippie Sabotage](https://edmtrain.com/tours/hippie-sabotage-4606)
 
 Fri, May 7
 
@@ -3740,47 +3850,47 @@ Like artists by connecting your music, browsing popular artists, and looking up 
 
 Latest News
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7e243dff-7bfb-4b84-a031-61d52af83380-small.webp?v=1)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18135768403845206-small.webp)\
 \
-Edmtrain's Top Tracks of 2026 - Part I](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-i-1045)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18168169615499190-small.webp)\
-\
-When rock meets pure dubstep euphoria 🤘 micahmartinmusic and fluxpavilion really took “Never Meant”](https://www.instagram.com/reel/Dg_DTsyJGHa/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/17925287886525760-small.webp)\
-\
-What a night with Oden & Fatzo in a Brooklyn warehouse 🪩\
-\
-oden.music fatzo\_music brought non-stop g](https://www.instagram.com/reel/Dg8mzrIPsD-/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/5da4d907-c2d3-4c9c-871b-0a3f301fb011-small.webp?v=4)\
-\
-INTERVIEW: A glimpse into Sullivan King's mind heading into 'Anthems of the Afterlife' album tour](https://edmtrain.com/news/interview-a-glimpse-into-sullivan-kings-mind-heading-into-anthems-of-the-afterlife-album-tour-1046)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7f345d5f-5847-456a-9617-9d6bb0465b61-small.webp?v=2)\
-\
-Field Day returns on New Year's Day 2027 with Mall Grab, Major Lazer and more](https://edmtrain.com/news/field-day-returns-on-new-years-day-2027-with-mall-grab-major-lazer-and-more-1042)
+spherevegas is planning its next U.S. venue, right next to Universal Epic Universe at universalorlan](https://www.instagram.com/p/DhA1mVxpUb3/)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/post/17926071321530851-small.webp)\
 \
 Continuing with our top tracks of 2026, this year saw numerous massive two and three-way collaborati](https://www.instagram.com/p/Dg77tcXJfmD/)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18121590125108156-small.webp)\
+\
+Miami, are you ready?! 🌴🔥\
+\
+Ultra Music Festival has officially unveiled its Phase 2 lineup for 202](https://www.instagram.com/p/DhBIFa2JWh4/)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/post/18117267239336823-small.webp)\
 \
 As 2026 draws to a close, so does another year of dance music hits that colored our days and powered](https://www.instagram.com/p/Dg7ugwiJeIG/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18235559113329585-small.webp)\
+\
+johnsummit A legendary venue for a generational run🏟️ John Summit takes on night two in LA for an u](https://www.instagram.com/p/Dg5hsv6Es7i/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7a04e83e-f911-47cb-8ba4-ae7236530f6e-small.webp?v=2)\
+\
+UNITY by Insomniac and Tomorrowland returning to Sphere Las Vegas with ZHU, Alok and Maddix](https://edmtrain.com/news/unity-by-insomniac-and-tomorrowland-returning-to-sphere-las-vegas-with-zhu-alok-and-maddix-1047)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18168169615499190-small.webp)\
+\
+When rock meets pure dubstep euphoria 🤘 micahmartinmusic and fluxpavilion really took “Never Meant”](https://www.instagram.com/reel/Dg_DTsyJGHa/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/72a7d7f9-bdb9-4fee-b26e-e92f94ad39ae-small.webp?v=1)\
+\
+Edmtrain's Top Tracks of 2026 - Part II](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-ii-1048)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/c6b7f132-e685-4667-8d91-82c48d2ef0e5-small.webp?v=2)\
 \
 NO IDEA nightlife brand by Teksupport founder to debut in New York City on New Year's Day](https://edmtrain.com/news/no-idea-nightlife-brand-by-teksupport-founder-to-debut-in-new-york-city-on-new-years-day-1043)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18122087086965530-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/af602959-16f9-41a8-bf4e-c9e7251ce839-small.webp?v=1)\
 \
-Closing out our top tracks of 2026 is a final batch of dream collaborations, timeless melodies and l](https://www.instagram.com/p/Dg8QixoCTAF/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18235559113329585-small.webp)\
-\
-johnsummit A legendary venue for a generational run🏟️ John Summit takes on night two in LA for an u](https://www.instagram.com/p/Dg5hsv6Es7i/)
+Edmtrain's Top Tracks of 2026 - Part III](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-iii-1049)
 
 No matching posts found
 
@@ -3796,75 +3906,81 @@ Book NOW! Promo code EDMTRAIN for up to $200 off! It will SELL OUT!
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
-Added Lilly Palmer, Wuki, Ravenscoon, CYCLOPS, Shaun Reeves, Stacey Hotwaxx Hale, Ganja Girl, NOW THATS WHAT I CALL..
+Added Freddy Todd, VAMPA, Naughty-er list
 
 today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+Added Lilly Palmer, Wuki, Ravenscoon, CYCLOPS, DJ Spen, Mikey Lion, Shaun Reeves, Stacey Hotwaxx Hale, Ganja Girl, NOW THATS WHAT I CALL..
+
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Judas Priest, Mayday Parade, Dixon's Violin
 
-today
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: KN¿WHERE Music Festival, Give Thanks Festival
 
-today
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Mira, Sheefy McFly, TECHNO TUESDAY, HEATED RIVAL RAVE
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Earth Wind & Fire, BlaaqGold, Valentine's Day Special, Tribute to Taylor Swift, Tribute to Michael.., The Lord of the Rings
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
 
 Added Festivals: Mental Awakening Music..
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Sunsquabi, No Suits, Cool Customer, Rane, Red Velvet Underground, NYE, Disco Below
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Carl Craig, J!MM
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added HO HO HO! Big Pink..
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: ELEVATION, Movement Music Festival, Keep The Dream Alive, Groove Cruise Miami 2028, Freaky Deaky New Orleans, Austin City Limits
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added The Hellp, INFEKT, TDJ, noyse, DØMINA
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Boosie Badazz
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -3924,13 +4040,13 @@ Added Taiki Nulight, ANAYA
 
 Added ATLiens, Forever Grey, Gettoblaster, Wenzday
 
-1w ago
+2w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Dixon's Violin
 
-1w ago
+2w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -3974,50 +4090,11 @@ Added Anime Soundtracks, Tribute to Juan..
 
 2w ago
 
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
-
-Added Stevie Wonder & Ray.., Mozart vs Beethoven
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
-
-Added Festivals: Electric Forest, Zamna Tulum, Let It Roll Winter, Let It Roll, PlayThink Festival, T.O.F.T.U., Kentucky Yoga Festival, Zamna Phuket, Zamna Andorra, Zamna Colombia, Wobbleland, Ember Shores, Zamna Giza, Dreamstate SoCal
-
-2w ago
-
 Latest News
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/c6b7f132-e685-4667-8d91-82c48d2ef0e5-small.webp?v=2)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/87ed2e56-f58d-4188-9f7f-bb3f8832323e-small.webp?v=3)\
 \
-NO IDEA nightlife brand by Teksupport founder to debut in New York City on New Year's Day](https://edmtrain.com/news/no-idea-nightlife-brand-by-teksupport-founder-to-debut-in-new-york-city-on-new-years-day-1043)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/5da4d907-c2d3-4c9c-871b-0a3f301fb011-small.webp?v=4)\
-\
-INTERVIEW: A glimpse into Sullivan King's mind heading into 'Anthems of the Afterlife' album tour](https://edmtrain.com/news/interview-a-glimpse-into-sullivan-kings-mind-heading-into-anthems-of-the-afterlife-album-tour-1046)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/af602959-16f9-41a8-bf4e-c9e7251ce839-small.webp?v=1)\
-\
-Edmtrain's Top Tracks of 2026 - Part III](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-iii-1049)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18119710364174477-small.webp)\
-\
-New ofthetreesmusic x zedsdead ID rips at brooklynparamount 🌲🌲🌲\
-\
-Lasers: frank\_stirr \
-🎥 dagate.e](https://www.instagram.com/reel/Dg4NpbKP0sV/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7f345d5f-5847-456a-9617-9d6bb0465b61-small.webp?v=2)\
-\
-Field Day returns on New Year's Day 2027 with Mall Grab, Major Lazer and more](https://edmtrain.com/news/field-day-returns-on-new-years-day-2027-with-mall-grab-major-lazer-and-more-1042)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18146192605619277-small.webp)\
-\
-johnsummit WHERE DO WE GO WHEN THE LIGHTS GO OUT!!!🤯 Night 2 lacoliseum is where the parties at!🔥](https://www.instagram.com/reel/Dg4WpPMpsyy/)
-
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18168169615499190-small.webp)\
-\
-When rock meets pure dubstep euphoria 🤘 micahmartinmusic and fluxpavilion really took “Never Meant”](https://www.instagram.com/reel/Dg_DTsyJGHa/)
+Deathpact descending on Brooklyn with 'From Darkness, Comes Light: Eclipsed' tour finale](https://edmtrain.com/news/deathpact-descending-on-brooklyn-with-from-darkness-comes-light-eclipsed-tour-finale-1052)
 
 [![](https://d2po6uops3e7id.cloudfront.net/img/post/17925287886525760-small.webp)\
 \
@@ -4025,14 +4102,39 @@ What a night with Oden & Fatzo in a Brooklyn warehouse 🪩\
 \
 oden.music fatzo\_music brought non-stop g](https://www.instagram.com/reel/Dg8mzrIPsD-/)
 
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/7e243dff-7bfb-4b84-a031-61d52af83380-small.webp?v=1)\
+\
+Edmtrain's Top Tracks of 2026 - Part I](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-i-1045)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18119234546591419-small.webp)\
+\
+A proper night of house music with nicfanciulli at officialbrooklynpacha last night! 🪩🕺](https://www.instagram.com/reel/Dg5rYsTvtNa/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/c6b7f132-e685-4667-8d91-82c48d2ef0e5-small.webp?v=2)\
+\
+NO IDEA nightlife brand by Teksupport founder to debut in New York City on New Year's Day](https://edmtrain.com/news/no-idea-nightlife-brand-by-teksupport-founder-to-debut-in-new-york-city-on-new-years-day-1043)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18235559113329585-small.webp)\
+\
+johnsummit A legendary venue for a generational run🏟️ John Summit takes on night two in LA for an u](https://www.instagram.com/p/Dg5hsv6Es7i/)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/news-cover/af602959-16f9-41a8-bf4e-c9e7251ce839-small.webp?v=1)\
+\
+Edmtrain's Top Tracks of 2026 - Part III](https://edmtrain.com/news/edmtrains-top-tracks-of-2026-part-iii-1049)
+
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18168169615499190-small.webp)\
+\
+When rock meets pure dubstep euphoria 🤘 micahmartinmusic and fluxpavilion really took “Never Meant”](https://www.instagram.com/reel/Dg_DTsyJGHa/)
+
 [![](https://d2po6uops3e7id.cloudfront.net/img/post/18122087086965530-small.webp)\
 \
 Closing out our top tracks of 2026 is a final batch of dream collaborations, timeless melodies and l](https://www.instagram.com/p/Dg8QixoCTAF/)
 
-[![](https://d2po6uops3e7id.cloudfront.net/img/post/18083243345737870-small.webp)\
+[![](https://d2po6uops3e7id.cloudfront.net/img/post/18123513103956949-small.webp)\
 \
-ofthetreesmusic at Brooklyn Paramount threw down at the free show tonight. \
-Everyone who bought tick](https://www.instagram.com/reel/Dg4FKC5Paid/)
+ILLFEST is bringing the heat to Austin, Texas, from June 4–6, 2027! 🔥\
+\
+The lineup features Excision](https://www.instagram.com/p/Dg-qOgxJc5r/)
 
 Close
 
@@ -4048,75 +4150,81 @@ Book NOW! Promo code EDMTRAIN for up to $200 off! It will SELL OUT!
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
-Added Lilly Palmer, Wuki, Ravenscoon, CYCLOPS, Shaun Reeves, Stacey Hotwaxx Hale, Ganja Girl, NOW THATS WHAT I CALL..
+Added Freddy Todd, VAMPA, Naughty-er list
 
 today
+
+![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
+
+Added Lilly Palmer, Wuki, Ravenscoon, CYCLOPS, DJ Spen, Mikey Lion, Shaun Reeves, Stacey Hotwaxx Hale, Ganja Girl, NOW THATS WHAT I CALL..
+
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Judas Priest, Mayday Parade, Dixon's Violin
 
-today
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: KN¿WHERE Music Festival, Give Thanks Festival
 
-today
+1d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Mira, Sheefy McFly, TECHNO TUESDAY, HEATED RIVAL RAVE
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Earth Wind & Fire, BlaaqGold, Valentine's Day Special, Tribute to Taylor Swift, Tribute to Michael.., The Lord of the Rings
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-other-genre-web.svg?v=3)
 
 Added Festivals: Mental Awakening Music..
 
-1d ago
+2d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Sunsquabi, No Suits, Cool Customer, Rane, Red Velvet Underground, NYE, Disco Below
 
-2d ago
+3d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added Carl Craig, J!MM
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added HO HO HO! Big Pink..
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
 
 Added Festivals: ELEVATION, Movement Music Festival, Keep The Dream Alive, Groove Cruise Miami 2028, Freaky Deaky New Orleans, Austin City Limits
 
-4d ago
+5d ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
 Added The Hellp, INFEKT, TDJ, noyse, DØMINA
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Boosie Badazz
 
-6d ago
+1w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -4176,13 +4284,13 @@ Added Taiki Nulight, ANAYA
 
 Added ATLiens, Forever Grey, Gettoblaster, Wenzday
 
-1w ago
+2w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Dixon's Violin
 
-1w ago
+2w ago
 
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-web.svg)
 
@@ -4223,18 +4331,6 @@ Added Festivals: EDSea
 ![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
 
 Added Anime Soundtracks, Tribute to Juan..
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/icon-square-transparent-bg-other-genre-web.svg?v=7)
-
-Added Stevie Wonder & Ray.., Mozart vs Beethoven
-
-2w ago
-
-![](https://d2po6uops3e7id.cloudfront.net/img/logo/festivals-square-transparent-bg-web.svg?v=2)
-
-Added Festivals: Electric Forest, Zamna Tulum, Let It Roll Winter, Let It Roll, PlayThink Festival, T.O.F.T.U., Kentucky Yoga Festival, Zamna Phuket, Zamna Andorra, Zamna Colombia, Wobbleland, Ember Shores, Zamna Giza, Dreamstate SoCal
 
 2w ago
 
@@ -4768,7 +4864,6 @@ Top Members
 [San Jose, CA](https://edmtrain.com/san-jose-ca)
 [Santa Barbara, CA](https://edmtrain.com/santa-barbara-ca)
 [Seattle, WA](https://edmtrain.com/seattle-wa)
-[St. Louis, MO](https://edmtrain.com/st.-louis-mo)
 [Tampa, FL](https://edmtrain.com/tampa-fl)
 [Tucson, AZ](https://edmtrain.com/tucson-az)
 [Virginia Beach, VA](https://edmtrain.com/virginia-beach-va)
