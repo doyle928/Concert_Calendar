@@ -80,6 +80,16 @@
     "venue_detail": ""
   },
   {
+    "date": "Fri, Jan 15",
+    "artists": "NOW THATS WHAT I CALL BASS",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/now-thats-what-i-call-bass-561232",
+    "event_id": "561232",
+    "venue_detail": ""
+  },
+  {
     "date": "Sat, Jan 16",
     "artists": "Krewella",
     "venue": "Elektricity",
@@ -340,6 +350,16 @@
     "venue_detail": ""
   },
   {
+    "date": "Sat, Mar 13",
+    "artists": "Wuki, Qlank, QURL, Gina Maria",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/wuki-qlank-561074",
+    "event_id": "561074",
+    "venue_detail": ""
+  },
+  {
     "date": "Thu, Mar 18",
     "artists": "Sullivan King, TYNAN, Benda",
     "venue": "The Intersection",
@@ -438,6 +458,16 @@
     "url": "https://edmtrain.com/grand-rapids-mi/infekt-warlord-559674",
     "event_id": "559674",
     "venue_detail": "Elevation at The Intersection"
+  },
+  {
+    "date": "Fri, May 14",
+    "artists": "Ravenscoon, Thought Process, Jiqui",
+    "venue": "Majestic Theatre Detroit",
+    "city": "Detroit, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/ravenscoon-thought-process-561010",
+    "event_id": "561010",
+    "venue_detail": ""
   },
   {
     "date": "Fri, May 21",
