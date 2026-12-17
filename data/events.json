@@ -64,7 +64,16 @@
   },
   {
     "date": "Fri, Dec 18",
-    "artists": "Keep The Dream Alive",
+    "artists": "EMO RAVE",
+    "venue": "Orchid Theatre",
+    "city": "Ferndale, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/detroit-mi/emo-rave-561664",
+    "event_id": "561664"
+  },
+  {
+    "date": "Fri, Dec 18",
+    "artists": "Keep The Dream Alive: Mr. Bill, Phyphr, MAX V.K, buGATTI, DreamLake, Nimbo, Brotha Nature, Louie Letdown, StrykerSteele, dewpoint, Abby Vice, twoleggedzoo, Choppy Oppy, Missing Reflections, HR Shovenstuff, gruvami, Gibbs, Mayple, Bro Short, Mithridates, Dizzlephunk, KrisNova, HOLOWATTS, R!Aht",
     "venue": "",
     "city": "",
     "age": "",
@@ -154,7 +163,7 @@
   },
   {
     "date": "Sat, Dec 19",
-    "artists": "Keep The Dream Alive",
+    "artists": "Keep The Dream Alive: Chris Karns, Digital Love Joint, Dreamers Delight, Yilo, Thai Jesus, Butl3r, D0min0, Polly Hocket, asoluna, Bemah, Kiana Nadine, Philia, Jaspr, Just Walt, JVICE MUZIK, Journey., Krispee Biscuits, AliV, Munchkin Kat, Anozira, Croozshipp, Loop Story, Mondokoosh, Sassfactory, Slob Gnarly, Spaceship Earth, Frankly Dope, CAVED, Evening Bass, Thvggernaut, Techtonic",
     "venue": "",
     "city": "",
     "age": "",
@@ -181,7 +190,7 @@
   },
   {
     "date": "Sun, Dec 20",
-    "artists": "Keep The Dream Alive",
+    "artists": "Keep The Dream Alive: pheel., Pure Colors, ProleteR, BLOSSM, Buttonz, Woofax, Daytime Dan, ROHAN SOLO, TheBusiness., Butl3r, Casual Commander, 4th Kind, Kidkayd3, Sugar Nova, Ennote, Mikey Thunder, McWavy, FRKTAL",
     "venue": "",
     "city": "",
     "age": "",
@@ -250,6 +259,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551665",
     "event_id": "551665"
+  },
+  {
+    "date": "Sun, Dec 27",
+    "artists": "Pinball Disco: Drop Catch, The DJ Bob Marino, Slim Buddha, THE SEVENth",
+    "venue": "The Pyramid Scheme",
+    "city": "Grand Rapids, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/grand-rapids-mi/pinball-disco-drop-catch-561671",
+    "event_id": "561671"
   },
   {
     "date": "Tue, Dec 29",
@@ -487,7 +505,7 @@
   },
   {
     "date": "Fri, Jan 22",
-    "artists": "CHOPHOUSE VOL.1: Rane, Negat1ve5pace, 3DEN Dubz, Six Paths, Pain, Uhclipze",
+    "artists": "CHOPHOUSE VOL.1: RANE, Negat1ve5pace, 3DEN Dubz, Six Paths, Pain, Uhclipze",
     "venue": "Amplify",
     "city": "Hamtramck, MI",
     "age": "",
@@ -793,21 +811,21 @@
   },
   {
     "date": "Fri, Mar 5",
-    "artists": "Femtronica Music & Arts Festival: Ganja Girl, K-Lala",
-    "venue": "The Loft Lansing",
-    "city": "Lansing, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108",
-    "event_id": "545108"
-  },
-  {
-    "date": "Fri, Mar 5",
     "artists": "Bommer, YUNIT.",
     "venue": "Elektricity",
     "city": "Pontiac, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/bommer-yunit-558619",
     "event_id": "558619"
+  },
+  {
+    "date": "Fri, Mar 5",
+    "artists": "Femtronica Music & Arts Festival: Ganja Girl, K-Lala",
+    "venue": "The Loft Lansing",
+    "city": "Lansing, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-ganja-girl-545108",
+    "event_id": "545108"
   },
   {
     "date": "Sat, Mar 6",
