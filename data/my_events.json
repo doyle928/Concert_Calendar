@@ -1,15 +1,5 @@
 [
   {
-    "date": "Fri, Dec 18",
-    "artists": "GRiZMAS: SIPPY, Noetika, GRiZ",
-    "venue": "Detroit Masonic Temple",
-    "city": "Detroit, MI",
-    "age": "16+",
-    "url": "https://edmtrain.com/detroit-mi/grizmas-sippy-538830",
-    "event_id": "538830",
-    "venue_detail": ""
-  },
-  {
     "date": "Sat, Dec 19",
     "artists": "GRiZ, Ravenscoon, JiLLi",
     "venue": "Detroit Masonic Temple",
@@ -51,11 +41,11 @@
   },
   {
     "date": "Sat, Jan 9",
-    "artists": "The Dark Harvest II: PhaseOne b2b Calcium, Dion Timmer, Ruvlo, Gateway Division, RipOff, Watch Party, ZTJ, LEVEE BANKS, Jitter, 808BUMPIN b2b Park Attendant",
+    "artists": "PhaseOne b2b Calcium, Dion Timmer, Ruvlo, Gateway Division, RipOff, Watch Party, ZTJ, LEVEE BANKS, Jitter, 808BUMPIN b2b Park Attendant",
     "venue": "Crofoot Ballroom",
     "city": "Pontiac, MI",
     "age": "All Ages",
-    "url": "https://edmtrain.com/detroit-mi/the-dark-harvest-ii-phaseone-545104",
+    "url": "https://edmtrain.com/detroit-mi/phaseone-calcium-545104",
     "event_id": "545104",
     "venue_detail": ""
   },
@@ -111,7 +101,7 @@
   },
   {
     "date": "Sat, Jan 16",
-    "artists": "ATLiens, Hostage Situation",
+    "artists": "ATLiens, Hostage Situation, R\u00d8NAN, Astral Descent",
     "venue": "Royal Oak Theatre",
     "city": "Royal Oak, MI",
     "age": "18+",
@@ -331,7 +321,7 @@
   },
   {
     "date": "Fri, Mar 12",
-    "artists": "ALLEYCVT, YDG, MACHAKI",
+    "artists": "ALLEYCVT, YDG, MACHAKI, WRON",
     "venue": "Detroit Masonic Temple",
     "city": "Detroit, MI",
     "age": "16+",
@@ -388,6 +378,16 @@
     "url": "https://edmtrain.com/detroit-mi/sullivan-king-tynan-552599",
     "event_id": "552599",
     "venue_detail": ""
+  },
+  {
+    "date": "Sat, Mar 20",
+    "artists": "rSUN, Whereami, Bassurgence, N3on Tiger, Lu.P",
+    "venue": "Crofoot Ballroom",
+    "city": "Pontiac, MI",
+    "age": "All Ages",
+    "url": "https://edmtrain.com/detroit-mi/rsun-whereami-562116",
+    "event_id": "562116",
+    "venue_detail": "Pike Room at Crofoot"
   },
   {
     "date": "Fri, Mar 26",
