@@ -1,86 +1,5 @@
 [
   {
-    "date": "Sat, Dec 19",
-    "artists": "GRiZ, Ravenscoon, JiLLi",
-    "venue": "Detroit Masonic Temple",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/griz-ravenscoon-538831",
-    "event_id": "538831"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Audiojack",
-    "venue": "El Club",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/audiojack-555387",
-    "event_id": "555387"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Nocturnal Nights: Gettoblaster",
-    "venue": "Nocturnal Bloom Brewing",
-    "city": "Traverse City, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/nocturnal-nights-gettoblaster-557962",
-    "event_id": "557962"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Red Velvet Underground",
-    "venue": "Level Two Bar & Rooftop",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/red-velvet-underground-560304",
-    "event_id": "560304"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "The BIG FAMily Christmas: Cool Customer, Lowcation, Stupid Fried, Grapefruit Stew, Danii, Gar Den Boi",
-    "venue": "Tangent Gallery & Hastings",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-cool-customer-560368",
-    "event_id": "560368"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "The BIG FAMily Christmas - Disco Brunch: No Suits, Drop Catch, A Tropical Martian, Mz North, DISCOBOT, Dragon Fairy",
-    "venue": "Tangent Gallery & Hastings",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/the-big-family-christmas-disco-brunch-no-suits-560369",
-    "event_id": "560369"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Mira, Drivetrain, MOSES",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/mira-drivetrain-560920",
-    "event_id": "560920"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Naughty-er list",
-    "venue": "Detroit",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/naughty-er-list-561609",
-    "event_id": "561609"
-  },
-  {
-    "date": "Sat, Dec 19",
-    "artists": "Keep The Dream Alive: Chris Karns, Digital Love Joint, Dreamers Delight, Yilo, Thai Jesus, Butl3r, D0min0, Polly Hocket, asoluna, Bemah, Kiana Nadine, Philia, Jaspr, Just Walt, JVICE MUZIK, Journey., Krispee Biscuits, AliV, Munchkin Kat, Anozira, Croozshipp, Loop Story, Mondokoosh, Sassfactory, Slob Gnarly, Spaceship Earth, Frankly Dope, CAVED, Evening Bass, Thvggernaut, Techtonic",
-    "venue": "",
-    "city": "",
-    "age": "",
-    "url": "https://edmtrain.com/live-streams/keep-the-dream-alive-560287",
-    "event_id": "560287"
-  },
-  {
     "date": "Sun, Dec 20",
     "artists": "Industry Sundays: Nikkie Nocturnal",
     "venue": "Garden Bowl",
@@ -126,6 +45,15 @@
     "event_id": "560873"
   },
   {
+    "date": "Wed, Dec 23",
+    "artists": "Santa's House Vol 3: ARCS, L\u00fcmix, HD, Justina",
+    "venue": "Bosco Lounge",
+    "city": "Ferndale, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/santas-house-vol-3-arcs-562436",
+    "event_id": "562436"
+  },
+  {
     "date": "Sat, Dec 26",
     "artists": "Jantsen, Star Monster, BA1i, bl\u00fcejay, Devon Rexx",
     "venue": "Elektricity",
@@ -160,6 +88,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/anaya-558055",
     "event_id": "558055"
+  },
+  {
+    "date": "Sat, Dec 26",
+    "artists": "Jeffrey Sfire, Father Dukes, Duck Trash, Boyfriend Dick",
+    "venue": "Olympus Theater",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/jeffrey-sfire-father-dukes-562563",
+    "event_id": "562563"
   },
   {
     "date": "Sun, Dec 27",
@@ -304,6 +241,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/grand-rapids-mi/fiesta-house-559568",
     "event_id": "559568"
+  },
+  {
+    "date": "Fri, Jan 1",
+    "artists": "Big Pink NYE AFTER PARTY: Fullbodydurag",
+    "venue": "Big Pink",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/big-pink-nye-after-party-fullbodydurag-562462",
+    "event_id": "562462"
   },
   {
     "date": "Sat, Jan 2",
@@ -576,15 +522,6 @@
     "event_id": "559188"
   },
   {
-    "date": "Sat, Feb 6",
-    "artists": "World Of Winter - DJ Night",
-    "venue": "Calder Plaza",
-    "city": "Grand Rapids, MI",
-    "age": "",
-    "url": "https://edmtrain.com/grand-rapids-mi/world-of-winter-dj-night-562251",
-    "event_id": "562251"
-  },
-  {
     "date": "Fri, Feb 12",
     "artists": "2hollis, Lucy Bedroque",
     "venue": "Detroit Masonic Temple",
@@ -616,7 +553,7 @@
     "artists": "Star Monster",
     "venue": "Papa Pete's",
     "city": "Kalamazoo, MI",
-    "age": "",
+    "age": "21+",
     "url": "https://edmtrain.com/michigan/star-monster-562202",
     "event_id": "562202"
   },
@@ -808,6 +745,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109",
     "event_id": "545109"
+  },
+  {
+    "date": "Sat, Mar 6",
+    "artists": "Cofresi",
+    "venue": "The Pyramid Scheme",
+    "city": "Grand Rapids, MI",
+    "age": "",
+    "url": "https://edmtrain.com/grand-rapids-mi/cofresi-562686",
+    "event_id": "562686"
   },
   {
     "date": "Fri, Mar 12",
