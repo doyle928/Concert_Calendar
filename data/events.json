@@ -1,32 +1,5 @@
 [
   {
-    "date": "Sun, Dec 20",
-    "artists": "Industry Sundays: Nikkie Nocturnal",
-    "venue": "Garden Bowl",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551664",
-    "event_id": "551664"
-  },
-  {
-    "date": "Sun, Dec 20",
-    "artists": "Tammy Lakkis, Shigeto",
-    "venue": "El Club",
-    "city": "Detroit, MI",
-    "age": "All Ages",
-    "url": "https://edmtrain.com/detroit-mi/tammy-lakkis-shigeto-559343",
-    "event_id": "559343"
-  },
-  {
-    "date": "Sun, Dec 20",
-    "artists": "Keep The Dream Alive: pheel., Pure Colors, ProleteR, BLOSSM, Buttonz, Woofax, Daytime Dan, ROHAN SOLO, TheBusiness., Butl3r, Casual Commander, 4th Kind, Kidkayd3, Sugar Nova, Ennote, Mikey Thunder, McWavy, FRKTAL",
-    "venue": "",
-    "city": "",
-    "age": "",
-    "url": "https://edmtrain.com/live-streams/keep-the-dream-alive-560288",
-    "event_id": "560288"
-  },
-  {
     "date": "Tue, Dec 22",
     "artists": "Dilemma, Perish, Garrison XR, Sinistarr, Ronin Selecta, Milan Ariel Atkins, Jason Kendig",
     "venue": "TV Lounge",
@@ -154,21 +127,21 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
-    "event_id": "543373"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "Carl Craig, Stacey Pullen",
     "venue": "The Lincoln Factory",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250",
     "event_id": "560250"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
+    "event_id": "543373"
   },
   {
     "date": "Thu, Dec 31",
