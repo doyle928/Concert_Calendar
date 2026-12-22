@@ -145,12 +145,12 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "NYE",
-    "venue": "Encore, The Nightclub",
-    "city": "Mount Pleasant, MI",
+    "artists": "Disco Below",
+    "venue": "Rabbit Hole Ann Arbor",
+    "city": "Ann Arbor, MI",
     "age": "",
-    "url": "https://edmtrain.com/michigan/nye-560306",
-    "event_id": "560306"
+    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
+    "event_id": "560310"
   },
   {
     "date": "Thu, Dec 31",
@@ -181,12 +181,12 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "Disco Below",
-    "venue": "Rabbit Hole Ann Arbor",
-    "city": "Ann Arbor, MI",
+    "artists": "NYE",
+    "venue": "Encore, The Nightclub",
+    "city": "Mount Pleasant, MI",
     "age": "",
-    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
-    "event_id": "560310"
+    "url": "https://edmtrain.com/michigan/nye-560306",
+    "event_id": "560306"
   },
   {
     "date": "Fri, Jan 1",
