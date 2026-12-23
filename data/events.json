@@ -1,14 +1,5 @@
 [
   {
-    "date": "Wed, Dec 23",
-    "artists": "Santa's House Vol 3: ARCS, L\u00fcmix, HD, Justina",
-    "venue": "Bosco Lounge",
-    "city": "Ferndale, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/santas-house-vol-3-arcs-562436",
-    "event_id": "562436"
-  },
-  {
     "date": "Sat, Dec 26",
     "artists": "Jantsen, Star Monster, BA1i, bl\u00fcejay, Devon Rexx",
     "venue": "Elektricity",
@@ -52,6 +43,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/jeffrey-sfire-father-dukes-562563",
     "event_id": "562563"
+  },
+  {
+    "date": "Sat, Dec 26",
+    "artists": "thrg pres. all local, all live: Fudz, Tamper Evident, Venn Diagramm, a jaske, craftmatik, sts_sts_sts",
+    "venue": "Marble Bar",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/thrg-pres-all-local-all-live-fudz-563475",
+    "event_id": "563475"
   },
   {
     "date": "Sun, Dec 27",
@@ -621,6 +621,15 @@
     "event_id": "554624"
   },
   {
+    "date": "Sat, Feb 20",
+    "artists": "Anime Night feat. Shadow Realm",
+    "venue": "The Pyramid Scheme",
+    "city": "Grand Rapids, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/grand-rapids-mi/anime-night-feat-shadow-realm-563537",
+    "event_id": "563537"
+  },
+  {
     "date": "Fri, Feb 26",
     "artists": "Swimming Paul",
     "venue": "Russell Industrial Center",
@@ -781,6 +790,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/grand-rapids-mi/sullivan-king-tynan-552597",
     "event_id": "552597"
+  },
+  {
+    "date": "Fri, Mar 19",
+    "artists": "Yosuf",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/yosuf-563437",
+    "event_id": "563437"
   },
   {
     "date": "Sat, Mar 20",
