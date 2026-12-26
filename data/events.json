@@ -82,6 +82,15 @@
   },
   {
     "date": "Thu, Dec 31",
+    "artists": "Wenzday",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
+    "event_id": "557891"
+  },
+  {
+    "date": "Thu, Dec 31",
     "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
     "venue": "Tangent Gallery & Hastings",
     "city": "Detroit, MI",
@@ -100,15 +109,6 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "House Coffee x Visionquest NYE: Shaun Reeves, Curmudgeon, Jorissen, Vermilion",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/house-coffee-x-visionquest-nye-shaun-reeves-561432",
-    "event_id": "561432"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "Astral Alignment - A NYE Celebration: bl\u00fcejay, Sweet Moses, Calv, Beardie",
     "venue": "Two Sons Pizza",
     "city": "Grand Rapids, MI",
@@ -118,21 +118,21 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "Wenzday",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
-    "event_id": "557891"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "NYE",
     "venue": "Encore, The Nightclub",
     "city": "Mount Pleasant, MI",
     "age": "",
     "url": "https://edmtrain.com/michigan/nye-560306",
     "event_id": "560306"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "House Coffee x Visionquest NYE: Shaun Reeves, Curmudgeon, Jorissen, Vermilion",
+    "venue": "SPKRBOX",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/house-coffee-x-visionquest-nye-shaun-reeves-561432",
+    "event_id": "561432"
   },
   {
     "date": "Fri, Jan 1",
