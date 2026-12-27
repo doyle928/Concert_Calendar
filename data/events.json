@@ -1,23 +1,5 @@
 [
   {
-    "date": "Sun, Dec 27",
-    "artists": "Industry Sundays: Nikkie Nocturnal",
-    "venue": "Garden Bowl",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/industry-sundays-nikkie-nocturnal-551665",
-    "event_id": "551665"
-  },
-  {
-    "date": "Sun, Dec 27",
-    "artists": "Pinball Disco: Drop Catch, The DJ Bob Marino, Slim Buddha, THE SEVENth",
-    "venue": "The Pyramid Scheme",
-    "city": "Grand Rapids, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/grand-rapids-mi/pinball-disco-drop-catch-561671",
-    "event_id": "561671"
-  },
-  {
     "date": "Mon, Dec 28",
     "artists": "END ZONE: Disc Jockey George",
     "venue": "SPKRBOX",
@@ -82,21 +64,21 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "Wenzday",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
-    "event_id": "557891"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
     "venue": "Tangent Gallery & Hastings",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/ccl-octo-octa-558454",
     "event_id": "558454"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "NYE",
+    "venue": "Encore, The Nightclub",
+    "city": "Mount Pleasant, MI",
+    "age": "",
+    "url": "https://edmtrain.com/michigan/nye-560306",
+    "event_id": "560306"
   },
   {
     "date": "Thu, Dec 31",
@@ -118,12 +100,12 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "NYE",
-    "venue": "Encore, The Nightclub",
-    "city": "Mount Pleasant, MI",
-    "age": "",
-    "url": "https://edmtrain.com/michigan/nye-560306",
-    "event_id": "560306"
+    "artists": "Wenzday",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
+    "event_id": "557891"
   },
   {
     "date": "Thu, Dec 31",
@@ -667,21 +649,21 @@
   },
   {
     "date": "Sat, Mar 6",
-    "artists": "Femtronica Music & Arts Festival",
-    "venue": "The Loft Lansing",
-    "city": "Lansing, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109",
-    "event_id": "545109"
-  },
-  {
-    "date": "Sat, Mar 6",
     "artists": "Cofresi",
     "venue": "The Pyramid Scheme",
     "city": "Grand Rapids, MI",
     "age": "",
     "url": "https://edmtrain.com/grand-rapids-mi/cofresi-562686",
     "event_id": "562686"
+  },
+  {
+    "date": "Sat, Mar 6",
+    "artists": "Femtronica Music & Arts Festival",
+    "venue": "The Loft Lansing",
+    "city": "Lansing, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/michigan/femtronica-music-and-arts-festival-545109",
+    "event_id": "545109"
   },
   {
     "date": "Fri, Mar 12",
