@@ -1,14 +1,5 @@
 [
   {
-    "date": "Mon, Dec 28",
-    "artists": "END ZONE: Disc Jockey George",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/end-zone-disc-jockey-george-562753",
-    "event_id": "562753"
-  },
-  {
     "date": "Tue, Dec 29",
     "artists": "Fundraiser for Deep Space Radio: Stacey Hotwaxx Hale, Darryl G, Lolo Knows, Santonio Echols",
     "venue": "SPKRBOX",
@@ -25,6 +16,15 @@
     "age": "21+",
     "url": "https://edmtrain.com/detroit-mi/tuesday-teardown-562234",
     "event_id": "562234"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
+    "venue": "Elektricity",
+    "city": "Pontiac, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
+    "event_id": "543373"
   },
   {
     "date": "Thu, Dec 31",
@@ -55,30 +55,12 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
-    "event_id": "543373"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
     "venue": "Tangent Gallery & Hastings",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/ccl-octo-octa-558454",
     "event_id": "558454"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "NYE",
-    "venue": "Encore, The Nightclub",
-    "city": "Mount Pleasant, MI",
-    "age": "",
-    "url": "https://edmtrain.com/michigan/nye-560306",
-    "event_id": "560306"
   },
   {
     "date": "Thu, Dec 31",
@@ -100,12 +82,30 @@
   },
   {
     "date": "Thu, Dec 31",
+    "artists": "Midnight Disco NYE",
+    "venue": "Club Rush",
+    "city": "East Lansing, MI",
+    "age": "",
+    "url": "https://edmtrain.com/michigan/midnight-disco-nye-564447",
+    "event_id": "564447"
+  },
+  {
+    "date": "Thu, Dec 31",
     "artists": "Wenzday",
     "venue": "Amplify",
     "city": "Hamtramck, MI",
     "age": "21+",
     "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
     "event_id": "557891"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "NYE",
+    "venue": "Encore, The Nightclub",
+    "city": "Mount Pleasant, MI",
+    "age": "",
+    "url": "https://edmtrain.com/michigan/nye-560306",
+    "event_id": "560306"
   },
   {
     "date": "Thu, Dec 31",
@@ -178,6 +178,15 @@
     "age": "All Ages",
     "url": "https://edmtrain.com/detroit-mi/phaseone-calcium-545104",
     "event_id": "545104"
+  },
+  {
+    "date": "Sat, Jan 9",
+    "artists": "Sanctuary - Intimate Vol. 1: autogyro, Amino, Hypemelo, TYLR_",
+    "venue": "SOS Detroit",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/sanctuary-intimate-vol-1-autogyro-564465",
+    "event_id": "564465"
   },
   {
     "date": "Fri, Jan 15",
@@ -352,21 +361,21 @@
   },
   {
     "date": "Sat, Jan 30",
-    "artists": "CYCLOPS, St. Mary, R\u00d8NAN, Fludder",
-    "venue": "Elevation at The Intersection",
-    "city": "Grand Rapids, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/grand-rapids-mi/cyclops-st-mary-544981",
-    "event_id": "544981"
-  },
-  {
-    "date": "Sat, Jan 30",
     "artists": "Desert Hearts: Mikey Lion, Marbs, Andrea Ghita",
     "venue": "TV Lounge",
     "city": "Detroit, MI",
     "age": "21+",
     "url": "https://edmtrain.com/detroit-mi/desert-hearts-mikey-lion-561524",
     "event_id": "561524"
+  },
+  {
+    "date": "Sat, Jan 30",
+    "artists": "CYCLOPS, St. Mary, R\u00d8NAN, Fludder",
+    "venue": "Elevation at The Intersection",
+    "city": "Grand Rapids, MI",
+    "age": "18+",
+    "url": "https://edmtrain.com/grand-rapids-mi/cyclops-st-mary-544981",
+    "event_id": "544981"
   },
   {
     "date": "Fri, Feb 5",
