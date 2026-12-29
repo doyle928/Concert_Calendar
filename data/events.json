@@ -1,23 +1,5 @@
 [
   {
-    "date": "Tue, Dec 29",
-    "artists": "Fundraiser for Deep Space Radio: Stacey Hotwaxx Hale, Darryl G, Lolo Knows, Santonio Echols",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/fundraiser-for-deep-space-radio-stacey-hotwaxx-hale-561431",
-    "event_id": "561431"
-  },
-  {
-    "date": "Tue, Dec 29",
-    "artists": "Tuesday Teardown",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/tuesday-teardown-562234",
-    "event_id": "562234"
-  },
-  {
     "date": "Thu, Dec 31",
     "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
     "venue": "Elektricity",
@@ -55,21 +37,21 @@
   },
   {
     "date": "Thu, Dec 31",
+    "artists": "Wenzday",
+    "venue": "Amplify",
+    "city": "Hamtramck, MI",
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
+    "event_id": "557891"
+  },
+  {
+    "date": "Thu, Dec 31",
     "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
     "venue": "Tangent Gallery & Hastings",
     "city": "Detroit, MI",
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/ccl-octo-octa-558454",
     "event_id": "558454"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Disco Below",
-    "venue": "Rabbit Hole Ann Arbor",
-    "city": "Ann Arbor, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
-    "event_id": "560310"
   },
   {
     "date": "Thu, Dec 31",
@@ -91,21 +73,21 @@
   },
   {
     "date": "Thu, Dec 31",
-    "artists": "Wenzday",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
-    "event_id": "557891"
-  },
-  {
-    "date": "Thu, Dec 31",
     "artists": "NYE",
     "venue": "Encore, The Nightclub",
     "city": "Mount Pleasant, MI",
     "age": "",
     "url": "https://edmtrain.com/michigan/nye-560306",
     "event_id": "560306"
+  },
+  {
+    "date": "Thu, Dec 31",
+    "artists": "Disco Below",
+    "venue": "Rabbit Hole Ann Arbor",
+    "city": "Ann Arbor, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
+    "event_id": "560310"
   },
   {
     "date": "Thu, Dec 31",
@@ -160,6 +142,15 @@
     "age": "",
     "url": "https://edmtrain.com/detroit-mi/madam-x-beatloaf-562794",
     "event_id": "562794"
+  },
+  {
+    "date": "Sat, Jan 2",
+    "artists": "Spkr People",
+    "venue": "SPKRBOX",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/spkr-people-564638",
+    "event_id": "564638"
   },
   {
     "date": "Fri, Jan 8",
