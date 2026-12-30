@@ -1,104 +1,5 @@
 [
   {
-    "date": "Thu, Dec 31",
-    "artists": "ZERO HOUR - NEW YEARS EVE 2027: Space Wizard, PROSECUTE, MYTHM, Drippy, SouthPaw b2b Melt, Due Dilla Gents",
-    "venue": "Elektricity",
-    "city": "Pontiac, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/zero-hour-new-years-eve-2027-space-wizard-543373",
-    "event_id": "543373"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Reptant, Pearson Sound, Roman Fl\u00fcgel, DJ Pierre, mirepoix, Eddie Fowlkes, Norm Talley, Whodat",
-    "venue": "Marble Bar",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/reptant-pearson-sound-551344",
-    "event_id": "551344"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Joshwa, ARCS, Nayt",
-    "venue": "Magic Stick",
-    "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/joshwa-arcs-551383",
-    "event_id": "551383"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Carl Craig, Stacey Pullen",
-    "venue": "The Lincoln Factory",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/carl-craig-stacey-pullen-560250",
-    "event_id": "560250"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Wenzday",
-    "venue": "Amplify",
-    "city": "Hamtramck, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/detroit-mi/wenzday-557891",
-    "event_id": "557891"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "CCL, Octo Octa, Eris Drew, DJ Sphinx, Craig Gonzalez, Ectomorph, BMG, Clarisa Kimskii, Lauren Flax",
-    "venue": "Tangent Gallery & Hastings",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/ccl-octo-octa-558454",
-    "event_id": "558454"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Astral Alignment - A NYE Celebration: bl\u00fcejay, Sweet Moses, Calv, Beardie",
-    "venue": "Two Sons Pizza",
-    "city": "Grand Rapids, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/grand-rapids-mi/astral-alignment-a-nye-celebration-bluejay-562230",
-    "event_id": "562230"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Midnight Disco NYE",
-    "venue": "Club Rush",
-    "city": "East Lansing, MI",
-    "age": "",
-    "url": "https://edmtrain.com/michigan/midnight-disco-nye-564447",
-    "event_id": "564447"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "NYE",
-    "venue": "Encore, The Nightclub",
-    "city": "Mount Pleasant, MI",
-    "age": "",
-    "url": "https://edmtrain.com/michigan/nye-560306",
-    "event_id": "560306"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "Disco Below",
-    "venue": "Rabbit Hole Ann Arbor",
-    "city": "Ann Arbor, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/disco-below-560310",
-    "event_id": "560310"
-  },
-  {
-    "date": "Thu, Dec 31",
-    "artists": "House Coffee x Visionquest NYE: Shaun Reeves, Curmudgeon, Jorissen, Vermilion",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/house-coffee-x-visionquest-nye-shaun-reeves-561432",
-    "event_id": "561432"
-  },
-  {
     "date": "Fri, Jan 1",
     "artists": "Nora En Pure",
     "venue": "Russell Industrial Center",
@@ -423,6 +324,15 @@
     "event_id": "559188"
   },
   {
+    "date": "Sat, Feb 6",
+    "artists": "Anatomy Presents: Henry Brooks, KARUTH, Tormented, LOFILA",
+    "venue": "Detroit Warehouse",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/anatomy-presents-henry-brooks-564761",
+    "event_id": "564761"
+  },
+  {
     "date": "Fri, Feb 12",
     "artists": "2hollis, Lucy Bedroque",
     "venue": "Detroit Masonic Temple",
@@ -725,8 +635,8 @@
     "venue": "Elektricity",
     "city": "Pontiac, MI",
     "age": "",
-    "url": "https://edmtrain.com/detroit-mi/yosuf-563437",
-    "event_id": "563437"
+    "url": "https://edmtrain.com/detroit-mi/yosuf-564840",
+    "event_id": "564840"
   },
   {
     "date": "Sat, Mar 20",
