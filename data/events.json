@@ -1,32 +1,5 @@
 [
   {
-    "date": "Fri, Jan 1",
-    "artists": "Nora En Pure",
-    "venue": "Russell Industrial Center",
-    "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/nora-en-pure-553552",
-    "event_id": "553552"
-  },
-  {
-    "date": "Fri, Jan 1",
-    "artists": "Fiesta House",
-    "venue": "The Pyramid Scheme",
-    "city": "Grand Rapids, MI",
-    "age": "21+",
-    "url": "https://edmtrain.com/grand-rapids-mi/fiesta-house-559568",
-    "event_id": "559568"
-  },
-  {
-    "date": "Fri, Jan 1",
-    "artists": "Big Pink NYE AFTER PARTY: Fullbodydurag",
-    "venue": "Big Pink",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/big-pink-nye-after-party-fullbodydurag-562462",
-    "event_id": "562462"
-  },
-  {
     "date": "Sat, Jan 2",
     "artists": "CYCLOPS",
     "venue": "El Club",
@@ -214,6 +187,15 @@
     "age": "All Ages",
     "url": "https://edmtrain.com/detroit-mi/hiatus-x-wub-street-present-blossm-blossm-540490",
     "event_id": "540490"
+  },
+  {
+    "date": "Thu, Jan 28",
+    "artists": "LSB + DRS at The Occasional SPACE AGE PARTY: LSB, DRS, Dave Shichman, Beatnok",
+    "venue": "Marble Bar",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/lsb-drs-at-the-occasional-space-age-party-lsb-565245",
+    "event_id": "565245"
   },
   {
     "date": "Fri, Jan 29",
