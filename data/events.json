@@ -1,30 +1,12 @@
 [
   {
-    "date": "Sat, Jan 2",
-    "artists": "CYCLOPS",
-    "venue": "El Club",
+    "date": "Thu, Jan 7",
+    "artists": "Friends & Family - An R&B Night: J House",
+    "venue": "Deluxx Fluxx Detroit",
     "city": "Detroit, MI",
-    "age": "18+",
-    "url": "https://edmtrain.com/detroit-mi/cyclops-561026",
-    "event_id": "561026"
-  },
-  {
-    "date": "Sat, Jan 2",
-    "artists": "Madam X, BeatLoaf",
-    "venue": "The Lincoln Factory",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/madam-x-beatloaf-562794",
-    "event_id": "562794"
-  },
-  {
-    "date": "Sat, Jan 2",
-    "artists": "Spkr People",
-    "venue": "SPKRBOX",
-    "city": "Detroit, MI",
-    "age": "",
-    "url": "https://edmtrain.com/detroit-mi/spkr-people-564638",
-    "event_id": "564638"
+    "age": "21+",
+    "url": "https://edmtrain.com/detroit-mi/friends-and-family-an-r-and-b-night-j-house-565349",
+    "event_id": "565349"
   },
   {
     "date": "Fri, Jan 8",
@@ -700,6 +682,15 @@
     "age": "18+",
     "url": "https://edmtrain.com/detroit-mi/heated-rival-rave-560953",
     "event_id": "560953"
+  },
+  {
+    "date": "Sat, Apr 3",
+    "artists": "Lars Huismann, Connor Wall, Redax",
+    "venue": "Tangent Gallery & Hastings",
+    "city": "Detroit, MI",
+    "age": "",
+    "url": "https://edmtrain.com/detroit-mi/lars-huismann-connor-wall-565370",
+    "event_id": "565370"
   },
   {
     "date": "Fri, Apr 9",
